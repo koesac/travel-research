@@ -12,6 +12,8 @@
   --purple: #a78bfa;
 }
 
+[hidden] { display: none !important; }
+
 * { box-sizing: border-box; }
 body {
   margin: 0;
