@@ -1,0 +1,41 @@
+# Agent & Research Instructions (`AGENTS.md`)
+
+Use this file whenever adding destinations, filling research gaps, or updating rankings in `data/destinations.json`.
+
+## 1. Traveller Profile & Hard Constraints
+
+- **Origin:** London, UK (LHR / LGW).
+- **Party:** Married couple (late 30s), enjoys long walks, beaches, countryside, local culture, and independent exploration.
+- **Reference trips loved:**
+  - **Zanzibar (Dec 2026):** Based in **Jambiani** (loved the warm people, Swahili culture, unbuilt/less touristy feel, quiet beaches) + Stone Town. *Note:* Jambiani is very different from Nungwi — always break destinations down into **micro-destinations / sub-regions**.
+  - **Azores (São Miguel):** Loved volcanic scenery, green walking country, hot springs, and slow pace.
+- **Budget goal:** Lower total trip cost and cheaper hotels than Zanzibar (Zanzibar was slightly more than desired).
+- **Trip style:** Usually wants a **mix of beach + activity** (e.g. city, safari, volcano, hiking, cultural town).
+- **Airline status:** **Virgin Atlantic Flying Club Gold** (SkyTeam Elite Plus).
+  - Direct Virgin routes + SkyTeam partners (Air France, KLM, Delta, Kenya Airways, Garuda Indonesia, Vietnam Airlines, Saudia, Korean Air, etc.) + non-alliance partners (IndiGo earn-only, Air New Zealand, ANA, LATAM, South African Airways).
+  - Always note whether Gold benefits (lounge access, priority check-in/boarding, extra bag, tier/Virgin points) apply on the realistic routing from London.
+- **Food & Drink:**
+  - Strong preference for a **good local, non-hotel restaurant scene**.
+  - **Alcohol & wine:** Easy, affordable alcohol and **easy access to good cheap wine** are major pluses. Flag Muslim-majority licensing rules, high import taxes, or Ramadan restrictions.
+- **Medical / Allergy (CRITICAL):**
+  - **Severe allergy to BOTH peanuts AND tree nuts.**
+  - Never assume a destination is safe. Always separate **peanut risk** vs **tree nut risk** (e.g. almonds in Portuguese sweets, candlenut/kemiri and peanut sauce in Indonesia, peanut oil/garnishes in Vietnam/SE Asia).
+  - Note EU/local allergen labelling laws, language barriers, and proximity to emergency medical care.
+
+## 2. Data Model & Editing Rules
+
+- All destination data lives in `data/destinations.json` and must conform to `data/schema.json`.
+- **Never delete discounted destinations.** Keep them with `"status": "discounted"` so the rationale for ruling them out is preserved.
+- **Be honest about gaps.** If a field has not been researched or verified, set it to `"Not researched"` (or `"unknown"` for enums) and list the missing item in the destination's `gaps` array.
+- **Micro-destinations matter.** Populate `sub_destinations` with distinct towns/islands/coasts and contrast their vibes (like Jambiani vs Nungwi).
+- **Seasons & cultural calendar.** Always check:
+  - High vs low/shoulder seasons (weather + price).
+  - Cyclone, monsoon, or trade-wind windows.
+  - Religious/cultural events that affect alcohol, dining, or crowds (especially **Ramadan 2027**, expected roughly mid-February to mid-March 2027; Carnival; local holidays).
+
+## 3. Workflow for Agents
+
+1. Read `data/destinations.json` and check the `gaps` array for the target destination(s).
+2. Research missing fields using current, reputable sources (official travel advisories like FCDO, airline route maps, recent 2026–2027 hotel/restaurant pricing).
+3. Update `data/destinations.json`, remove resolved items from `gaps`, update `last_updated` (YYYY-MM-DD), and adjust `rank` if warranted.
+4. Keep `index.html`, `styles.css`, and `app.js` zero-build (vanilla HTML/CSS/JS) so GitHub Pages deploys directly from `main`.

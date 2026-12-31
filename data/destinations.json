@@ -1,0 +1,1440 @@
+{
+  "meta": {
+    "title": "Holiday Destination Research (2027+)",
+    "last_updated": "2026-12-31",
+    "traveller_profile": {
+      "origin": "London, UK",
+      "airline_status": "Virgin Atlantic Flying Club Gold (SkyTeam Elite Plus)",
+      "allergy": "Severe peanut AND tree nut allergy",
+      "loved_benchmarks": ["Zanzibar (Jambiani + Stone Town)", "Azores (São Miguel)"],
+      "priorities": [
+        "Lower total cost & cheaper hotels than Zanzibar",
+        "Warm local culture & non-hotel restaurant scene",
+        "Easy, affordable alcohol & good cheap wine",
+        "Mix of beach + activity (city, safari, hiking, volcano)",
+        "Ocean snorkelling / water activities",
+        "Manageable peanut + tree nut allergy risk"
+      ]
+    }
+  },
+  "destinations": [
+    {
+      "id": "azores-other",
+      "name": "Azores (Terceira, Pico, Flores, São Jorge, Santa Maria)",
+      "country": "Portugal",
+      "region": "North Atlantic",
+      "rank": 1,
+      "status": "top_pick",
+      "summary": "Volcanic islands building on your love of São Miguel: hiking, wine landscapes, whales, local culture, and cheap Portuguese wine.",
+      "why_ranked": "Matches your São Miguel taste with strong local tascas, cheap wine, EU allergen labelling, and short flights from London.",
+      "sub_destinations": [
+        { "name": "Terceira", "vibe": "Culture + easy evenings", "notes": "Best blend of local culture, historic Angra do Heroísmo, and accessible day hikes." },
+        { "name": "Pico", "vibe": "Volcanic + wine", "notes": "Climb Mount Pico (2,351 m), UNESCO vineyards, lava tubes (Gruta das Torres), whale watching." },
+        { "name": "Flores", "vibe": "Remote + waterfalls", "notes": "Small (~4,000 residents), lush walking paths; SATA flights from Ponta Delgada Tue/Thu (~1h40); build in a weather buffer." },
+        { "name": "São Jorge", "vibe": "Hikers' island", "notes": "Fajãs, hiking, cheese-making, canyoning." },
+        { "name": "Santa Maria", "vibe": "Sunniest + beaches", "notes": "Driest island with white sand beaches and fewer tourists." }
+      ],
+      "pairings": ["Lisbon or Porto city break + 2 Azores islands", "Central group island-hop by ferry: Pico + Faial + São Jorge (11–12 days)"],
+      "costs": {
+        "hotel_nightly": "Not researched",
+        "eating_out": "Genuinely affordable for eating well; local tascas and prato do dia lunches",
+        "daily_budget": "Not researched",
+        "flights_from_london": "Not researched",
+        "vs_zanzibar": "Likely cheaper overall on flights and dining"
+      },
+      "alcohol_wine": {
+        "availability": "Widely available everywhere",
+        "beer_price": "Not researched (low European prices)",
+        "wine_price": "Cheap Portuguese & local Pico wines",
+        "good_cheap_wine": "yes",
+        "notes": "Portugal produces abundant local wine; Pico has UNESCO-listed vineyards."
+      },
+      "flights_status": {
+        "virgin_skyteam": "none",
+        "airlines": "TAP Air Portugal / SATA Azores Airlines / Ryanair / BA (via Lisbon or direct seasonal)",
+        "gold_benefits": "No Virgin/SkyTeam coverage",
+        "routing_from_london": "London to Ponta Delgada or Lisbon + onward SATA flight / ferry",
+        "visa_entry": "Visa-free for UK passports (Schengen 90/180 days)"
+      },
+      "ocean_activities": {
+        "snorkelling_quality": "limited",
+        "snorkelling_notes": "Cooler Atlantic water; better for whale watching and coastal swimming pools than tropical coral snorkelling.",
+        "other_attractions": "Mount Pico, lava tubes, geothermal springs, whale watching, UNESCO vineyards."
+      },
+      "food_dining": {
+        "local_restaurant_scene": "strong",
+        "notes": "Plentiful local tascas and village restaurants outside hotels."
+      },
+      "nut_allergy": {
+        "risk_level": "moderate",
+        "peanut_risk": "Low — peanuts are not structural in Portuguese cuisine.",
+        "tree_nut_risk": "Moderate — almonds are common in traditional sweets/pastries; watch pesto and sauces.",
+        "notes": "EU 14-allergen labelling applies on packaged food. Carry a Portuguese allergy card (amendoins + frutos de casca rija). Emergency: 112; Azores health line: 808 24 60 24."
+      },
+      "weather_seasons": {
+        "best_months": "May to October",
+        "avoid_months": "Winter (changeable, wet, flight weather disruptions to Flores)",
+        "high_season": "July to August",
+        "low_shoulder_season": "May–June, September–October",
+        "weather_patterns": "Maritime, changeable; Santa Maria is sunniest/driest.",
+        "festivals_religious": "Not researched (check Festas do Espírito Santo / Sanjoaninas on Terceira)"
+      },
+      "safety_logistics": {
+        "safety_notes": "Very safe, European healthcare.",
+        "infrastructure": "Good roads, ferries between Pico/Faial/São Jorge; SATA flights can be weather-delayed."
+      },
+      "gaps": [
+        "Exact hotel nightly rates for Terceira, Pico, and Flores",
+        "London flight prices for target travel month",
+        "Exact festival dates (e.g. Sanjoaninas on Terceira)"
+      ]
+    },
+    {
+      "id": "madeira",
+      "name": "Madeira",
+      "country": "Portugal",
+      "region": "North Atlantic",
+      "rank": 2,
+      "status": "top_pick",
+      "summary": "Lush volcanic peaks, levada walks, natural lava pools, cheap Portuguese wine, and warmer/sunnier weather than the Azores.",
+      "why_ranked": "Very affordable local dining and supermarket wine (€1.60–€10), great walking, and manageable EU allergen standards.",
+      "sub_destinations": [
+        { "name": "Funchal", "vibe": "Historic city + food/wine", "notes": "Widest restaurant choice, Blandy's Wine Lodge, markets; pricier on the waterfront." },
+        { "name": "Porto Moniz / North Coast", "vibe": "Wild + lava pools", "notes": "Natural volcanic swimming pools, dramatic cliffs, quieter villages." },
+        { "name": "Porto Santo (nearby island)", "vibe": "Beach", "notes": "Not researched in detail yet — known for long sandy beach." }
+      ],
+      "pairings": ["Funchal city + levada/ridge hiking + Porto Santo beach hop", "Lisbon stopover + Madeira"],
+      "costs": {
+        "hotel_nightly": "Not researched (economy 7-day all-in estimate ~£2,000–2,500 solo in one guide)",
+        "eating_out": "Menu do dia lunch €10–16; dinner with drinks €20–35 pp; daily food ~€30–45 pp",
+        "daily_budget": "€30–70 pp for food & drinks",
+        "flights_from_london": "Direct flights from London (~3h45) or via Lisbon (1.5h)",
+        "vs_zanzibar": "Cheaper flights and dining"
+      },
+      "alcohol_wine": {
+        "availability": "Widely available everywhere",
+        "beer_price": "€1.50–3 (local Coral lager); €1–1.50 in supermarkets",
+        "wine_price": "Supermarket wine from €1.60 (decent €5–10); restaurant house wine €4–7/glass, bottles ~€16–20",
+        "good_cheap_wine": "yes",
+        "notes": "Poncha (€3.50–6) and Madeira fortified wine tastings at Blandy's (€15 standard)."
+      },
+      "flights_status": {
+        "virgin_skyteam": "none",
+        "airlines": "BA, easyJet, Jet2, TAP (no Virgin/SkyTeam direct)",
+        "gold_benefits": "No Virgin/SkyTeam coverage",
+        "routing_from_london": "Direct from London airports",
+        "visa_entry": "Visa-free for UK passports (Schengen 90/180 days)"
+      },
+      "ocean_activities": {
+        "snorkelling_quality": "limited",
+        "snorkelling_notes": "Rocky volcanic coast with lava pools (Porto Moniz) rather than tropical coral reefs.",
+        "other_attractions": "Pico do Arieiro to Pico Ruivo ridge hike, levada walks, laurel forests, whale watching, wine lodges."
+      },
+      "food_dining": {
+        "local_restaurant_scene": "strong",
+        "notes": "Excellent local tascas, espetada, bolo do caco, and Pingo Doce supermarket buffets."
+      },
+      "nut_allergy": {
+        "risk_level": "moderate",
+        "peanut_risk": "Low — peanuts rarely structural in Portuguese cooking.",
+        "tree_nut_risk": "Moderate — almonds in traditional sweets/bakeries; check sauces/pesto.",
+        "notes": "EU 14-allergen rules; tourist-corridor restaurants in Madeira generally handle allergies well in English. Carry Portuguese card. Emergency: 112; Madeira health line: 800 24 24 20."
+      },
+      "weather_seasons": {
+        "best_months": "Year-round mild; spring & autumn ideal for hiking",
+        "avoid_months": "None strictly (winter has more rain on north coast)",
+        "high_season": "Summer + Christmas/New Year",
+        "low_shoulder_season": "April–June, September–November",
+        "weather_patterns": "Subtropical microclimates; south coast (Funchal) sunnier than north.",
+        "festivals_religious": "Not researched (check Madeira Flower Festival in spring & Wine Festival in Sept)"
+      },
+      "safety_logistics": {
+        "safety_notes": "Very safe, modern European infrastructure.",
+        "infrastructure": "Good roads (steep/tunnels); easy car hire."
+      },
+      "gaps": [
+        "Boutique/mid-range hotel nightly prices",
+        "Porto Santo beach details & ferry schedule",
+        "Direct London flight prices for target month"
+      ]
+    },
+    {
+      "id": "cabo-verde",
+      "name": "Cabo Verde (Mindelo & Santo Antão + Boa Vista)",
+      "country": "Cabo Verde",
+      "region": "West Africa / Atlantic",
+      "rank": 3,
+      "status": "top_pick",
+      "summary": "Warm Creole hospitality ('morabeza'), live music in Mindelo, dramatic hiking on Santo Antão, and quiet dunes on Boa Vista.",
+      "why_ranked": "Strong culture, great walking, affordable local food and wine, and much closer to London than East Africa or Asia.",
+      "sub_destinations": [
+        { "name": "Mindelo (São Vicente)", "vibe": "Cultural port city + music", "notes": "Colonial streets, morna/funaná bars, fish market, Laginha urban beach; quieter São Pedro & Salamansa." },
+        { "name": "Santo Antão", "vibe": "Walkers' paradise", "notes": "Green valleys, cobbled trails, cliffside villages, eco-lodges. Reliable 1h ferry (~€15) from Mindelo." },
+        { "name": "Boa Vista", "vibe": "Quiet dunes + beaches", "notes": "18 km Santa Monica beach, loggerhead turtles (Jun–Oct); quieter than Sal." },
+        { "name": "Fogo", "vibe": "Volcano + wine/coffee", "notes": "Active volcano climb, local Fogo wine and coffee." }
+      ],
+      "pairings": ["Mindelo city/music + Santo Antão hiking (1 week)", "Add Boa Vista beach for a 10–14 day trip"],
+      "costs": {
+        "hotel_nightly": "€35–55/night for simple room/residencial in Mindelo/Santo Antão",
+        "eating_out": "Cheap meal ~$4.60; casual cachupa/fish lunch €6–10 in Mindelo (€12–18 on Sal); mid-range meal for 2 ~5,250 CVE (~£45)",
+        "daily_budget": "€50–70/day solo mid-range (excl. inter-island flights)",
+        "flights_from_london": "Not researched",
+        "vs_zanzibar": "Noticeably cheaper hotels and food"
+      },
+      "alcohol_wine": {
+        "availability": "Widely available",
+        "beer_price": "~$2.40 local beer",
+        "wine_price": "~$6.50–7.00 mid-range bottle (Portuguese & local Fogo wine)",
+        "good_cheap_wine": "yes",
+        "notes": "Easy access to affordable Portuguese wine plus local grogue rum and Fogo wines."
+      },
+      "flights_status": {
+        "virgin_skyteam": "none",
+        "airlines": "TUI (direct to Sal/Boa Vista), TAP via Lisbon to São Vicente",
+        "gold_benefits": "No Virgin/SkyTeam coverage",
+        "routing_from_london": "Direct to Sal/Boa Vista or 1-stop via Lisbon to Mindelo",
+        "visa_entry": "Not researched (check current UK airport security tax / visa-free rules)"
+      },
+      "ocean_activities": {
+        "snorkelling_quality": "unknown",
+        "snorkelling_notes": "Atlantic swells and trade winds (Nov–Mar); diving exists on São Vicente, but snorkelling quality not yet verified.",
+        "other_attractions": "Live music bars, Santo Antão mountain trails, Fogo volcano, turtle nesting (Jun–Oct)."
+      },
+      "food_dining": {
+        "local_restaurant_scene": "strong",
+        "notes": "Lively independent restaurants and music bars in Mindelo; village eateries on Santo Antão."
+      },
+      "nut_allergy": {
+        "risk_level": "unknown",
+        "peanut_risk": "Not researched (check cachupa/stews & West African influences)",
+        "tree_nut_risk": "Not researched",
+        "notes": "Portuguese/Creole spoken; English less common outside Sal/Boa Vista. Needs dedicated allergy research."
+      },
+      "weather_seasons": {
+        "best_months": "April to June (easing winds, clear skies, fewer crowds) or Oct–Dec (greenest for hiking)",
+        "avoid_months": "Aug–Oct (warmer, humid, scattered showers); Nov–Mar has strong trade winds",
+        "high_season": "November to March",
+        "low_shoulder_season": "May–June, October–November (best value)",
+        "weather_patterns": "22–28°C in Mindelo; dry most of the year.",
+        "festivals_religious": "Mindelo Carnival in February (biggest in the country)."
+      },
+      "safety_logistics": {
+        "safety_notes": "Generally safe; standard city awareness in Mindelo/Praia.",
+        "infrastructure": "Mindelo–Santo Antão ferry is reliable; inter-island flights/ferries between other islands can be patchy."
+      },
+      "gaps": [
+        "Peanut and tree nut allergy risk in Cabo Verdean cuisine",
+        "UK entry/visa rules and London flight prices",
+        "Snorkelling quality and sea conditions in Apr–Jun"
+      ]
+    },
+    {
+      "id": "andamans",
+      "name": "Andaman Islands (Neil & Havelock)",
+      "country": "India",
+      "region": "Indian Ocean / Bay of Bengal",
+      "rank": 4,
+      "status": "good",
+      "summary": "Very cheap village-pace beaches on Neil Island paired with coral snorkelling on Havelock, reachable via Virgin Atlantic to mainland India.",
+      "why_ranked": "Cheapest hotels found so far, Virgin Atlantic Gold direct to India, and good shore snorkelling, though long travel time and untested allergy risk.",
+      "sub_destinations": [
+        { "name": "Neil Island (Shaheed Dweep)", "vibe": "Quiet village + walkable beaches", "notes": "Closest match to Jambiani's slow pace; flat, rural, fruit orchards, minimal internet." },
+        { "name": "Havelock (Swaraj Dweep)", "vibe": "Main hub + coral + diving", "notes": "Radhanagar Beach, Elephant Beach shore snorkelling; busier in Dec–Jan." },
+        { "name": "Little Andaman", "vibe": "Remote", "notes": "Fewer facilities, no RAP needed." }
+      ],
+      "pairings": ["Mainland India city/culture (Delhi, Mumbai, or Bengaluru via Virgin) + Havelock & Neil (10–14 days)"],
+      "costs": {
+        "hotel_nightly": "£22–32/night budget on Neil; £80–107 pool resorts",
+        "eating_out": "Budget ~₹800/day pp (~£8)",
+        "daily_budget": "6-day couple budget ~₹54,000 (~£500) incl. Indian domestic flights",
+        "flights_from_london": "Virgin Atlantic direct LHR to DEL/BOM/BLR + IndiGo to Port Blair",
+        "vs_zanzibar": "Much cheaper on the ground"
+      },
+      "alcohol_wine": {
+        "availability": "Not researched",
+        "beer_price": "Not researched",
+        "wine_price": "Not researched",
+        "good_cheap_wine": "unknown",
+        "notes": "Need to check alcohol licensing and wine availability on Neil/Havelock."
+      },
+      "flights_status": {
+        "virgin_skyteam": "direct_virgin",
+        "airlines": "Virgin Atlantic (LHR–DEL/BOM/BLR) + IndiGo partner (earn Virgin Points only) to Port Blair",
+        "gold_benefits": "Full Virgin Gold perks (Clubhouse, priority, extra bag) on UK–India leg",
+        "routing_from_london": "London → Delhi/Mumbai/Bengaluru → Port Blair → Ferry to Havelock/Neil",
+        "visa_entry": "Indian e-Visa required; 30-day island stay permit on arrival (RAP waived for main islands until 31 Dec 2027 — verify UK rules)."
+      },
+      "ocean_activities": {
+        "snorkelling_quality": "good",
+        "snorkelling_notes": "Elephant Beach (Havelock) has shallow coral reefs right off the shore (best 8–11am before crowds).",
+        "other_attractions": "Radhanagar Beach, Baratang limestone caves & mangroves, Port Blair colonial/prison history."
+      },
+      "food_dining": {
+        "local_restaurant_scene": "unknown",
+        "notes": "Needs research on independent cafes/restaurants on Neil vs Havelock."
+      },
+      "nut_allergy": {
+        "risk_level": "unknown",
+        "peanut_risk": "Not researched (Indian cuisine uses cashews, almonds, peanuts in curries/gravies)",
+        "tree_nut_risk": "High potential — cashews and almonds are common in Indian gravies and sweets",
+        "notes": "Needs thorough research, plus emergency medical access on Neil/Havelock."
+      },
+      "weather_seasons": {
+        "best_months": "November, February, March (calm seas, fewer crowds)",
+        "avoid_months": "June to September (monsoon — boats suspended, murky water)",
+        "high_season": "December to January (book ferries 1+ week ahead)",
+        "low_shoulder_season": "April (cheapest hotels, still mostly dry)",
+        "weather_patterns": "Jan–Apr averages 26–28 dry days/month.",
+        "festivals_religious": "Not researched (check Diwali / Indian holiday peaks)"
+      },
+      "safety_logistics": {
+        "safety_notes": "Generally safe; very limited mobile/internet on Neil & Havelock.",
+        "infrastructure": "High-speed ferries (1h between Havelock & Neil); book ahead in peak season."
+      },
+      "gaps": [
+        "Peanut & tree nut (cashew/almond) allergy safety and hospital access on Havelock/Neil",
+        "Alcohol & wine availability and pricing",
+        "Local non-hotel restaurant scene on Neil Island"
+      ]
+    },
+    {
+      "id": "pemba",
+      "name": "Pemba Island",
+      "country": "Tanzania",
+      "region": "East Africa / Indian Ocean",
+      "rank": 5,
+      "status": "strong",
+      "summary": "Zanzibar's quieter, greener sister island with world-class coral reefs at Misali Island and deep Swahili culture.",
+      "why_ranked": "Closest cultural match to Jambiani with the best snorkelling reef of the shortlist, but dropped from #2 because hotels aren't much cheaper, alcohol is restricted, and local dining outside lodges is limited.",
+      "sub_destinations": [
+        { "name": "West Coast / Misali Island area", "vibe": "Reefs + eco-lodges", "notes": "Access to Misali marine sanctuary (20–40 m visibility, 300+ fish species, turtles)." },
+        { "name": "Chake Chake / Mkoani", "vibe": "Local towns", "notes": "Main airport (PMA) and ferry port (Mkoani)." }
+      ],
+      "pairings": ["Tanzanian mainland safari (Selous/Nyerere or Serengeti) + Pemba", "Stone Town + Pemba"],
+      "costs": {
+        "hotel_nightly": "€61–136/night sampled on Hotels.com (close to Zanzibar prices)",
+        "eating_out": "Mostly lodge-based; limited independent restaurants",
+        "daily_budget": "Not researched",
+        "flights_from_london": "Via Dar es Salaam or Zanzibar (+ $85–310 ZNZ–PMA hop)",
+        "vs_zanzibar": "Similar cost to Zanzibar, not significantly cheaper"
+      },
+      "alcohol_wine": {
+        "availability": "Restricted — licensed hotels/bars only; rare in villages",
+        "beer_price": "Volatile (2024 shortage doubled prices)",
+        "wine_price": "Imported, expensive",
+        "good_cheap_wine": "no",
+        "notes": "Overwhelmingly Muslim island. March 2026 ban on alcohol outside tourist areas during Ramadan."
+      },
+      "flights_status": {
+        "virgin_skyteam": "skyteam_partner",
+        "airlines": "Kenya Airways (SkyTeam) to Nairobi/Zanzibar + Auric Air / Coastal / Air Tanzania to PMA",
+        "gold_benefits": "SkyTeam Elite Plus on Kenya Airways leg (verify KQ routing)",
+        "routing_from_london": "London → Nairobi or Dar/Zanzibar → 25–40 min flight (or 2h ferry) to Pemba",
+        "visa_entry": "Tanzania visa required for UK passports"
+      },
+      "ocean_activities": {
+        "snorkelling_quality": "excellent",
+        "snorkelling_notes": "Misali Island inner lagoon & Coral Gardens: 20–40 m visibility, green turtles, 40+ coral species ($40–100 day trips). Best June–Oct.",
+        "other_attractions": "Clove plantations, Ngezi Forest, Swahili ruins, dhow trips."
+      },
+      "food_dining": {
+        "local_restaurant_scene": "limited",
+        "notes": "Far fewer independent non-hotel restaurants than Jambiani or Stone Town."
+      },
+      "nut_allergy": {
+        "risk_level": "unknown",
+        "peanut_risk": "Not researched (groundnuts used in some East African dishes)",
+        "tree_nut_risk": "Not researched (cashews/coconuts common in Zanzibar archipelago)",
+        "notes": "Lodge-based dining allows direct chef communication, but remote medical care is a factor."
+      },
+      "weather_seasons": {
+        "best_months": "June to October (best diving/snorkelling visibility 20–35 m, calm seas)",
+        "avoid_months": "March–May (long rains)",
+        "high_season": "July–Oct, Dec–Feb",
+        "low_shoulder_season": "April, May, November (lower hotel rates)",
+        "weather_patterns": "Tropical; calmer and clearer June–Oct.",
+        "festivals_religious": "Ramadan 2027 (approx. mid-Feb to mid-Mar 2027) — expect strict alcohol bans outside tourist hotels and daytime dining limits."
+      },
+      "safety_logistics": {
+        "safety_notes": "Quiet and safe; soft bags required for light aircraft.",
+        "infrastructure": "Basic; ferry can cancel in rough weather."
+      },
+      "gaps": [
+        "Budget guesthouse options on Pemba",
+        "Exact Kenya Airways SkyTeam routing from LHR",
+        "Peanut & tree nut allergy protocols at Pemba lodges"
+      ]
+    },
+    {
+      "id": "indonesia-beyond-bali",
+      "name": "Indonesia beyond Bali (Flores, Sumba, Lombok & Gilis)",
+      "country": "Indonesia",
+      "region": "Southeast Asia",
+      "rank": 6,
+      "status": "good",
+      "summary": "Quiet islands, warm Muslim-majority hospitality, guaranteed turtles on the Gilis, Komodo trips from Flores, and very cheap rooms.",
+      "why_ranked": "Great value, SkyTeam Garuda link, and top snorkelling, but heavily penalised by high peanut + candlenut allergy risk and 2–4× taxed wine.",
+      "sub_destinations": [
+        { "name": "Flores (Labuan Bajo, Bajawa, Maumere)", "vibe": "Volcanoes + Komodo gateway", "notes": "No big resorts; rooms from $26–57/night; warungs very cheap outside Labuan Bajo waterfront." },
+        { "name": "Lombok & SW Gilis / Gili Meno", "vibe": "Uncrowded beaches + turtles", "notes": "Homestays from $12/night; Gili Meno & Air offer shore snorkelling with green & hawksbill turtles." },
+        { "name": "Sumba", "vibe": "Secluded beaches", "notes": "Weekuri Lagoon, stays from ~$23/night." }
+      ],
+      "pairings": ["Komodo National Park boat trip + Flores volcanoes", "Lombok beaches + Gili Meno snorkelling"],
+      "costs": {
+        "hotel_nightly": "$12–57/night (homestays to 3-star)",
+        "eating_out": "Very cheap at local warungs (Rp 50,000 / ~$3); pricier on Labuan Bajo waterfront",
+        "daily_budget": "$20–50/day pp shoestring",
+        "flights_from_london": "Long haul (Garuda / KLM SkyTeam via Amsterdam/Jakarta)",
+        "vs_zanzibar": "Much cheaper on the ground"
+      },
+      "alcohol_wine": {
+        "availability": "Open in tourist areas (Gilis, Kuta Lombok, Labuan Bajo); discreet elsewhere",
+        "beer_price": "IDR 20,000–45,000 (~£1–2.50 for Bintang)",
+        "wine_price": "IDR 350,000–900,000/bottle (~£18–45+) — 2–4× European prices due to heavy import tax",
+        "good_cheap_wine": "no",
+        "notes": "Bring duty-free if you want wine/spirits. Spirits on Gilis carry up to 300% tax."
+      },
+      "flights_status": {
+        "virgin_skyteam": "skyteam_partner",
+        "airlines": "Garuda Indonesia + KLM (SkyTeam)",
+        "gold_benefits": "SkyTeam Elite Plus lounges, priority, extra bag on KLM/Garuda",
+        "routing_from_london": "London → Amsterdam (KLM) → Jakarta/Bali (Garuda) → Lombok/Flores",
+        "visa_entry": "Not researched (check UK Visa on Arrival / e-VOA)"
+      },
+      "ocean_activities": {
+        "snorkelling_quality": "excellent",
+        "snorkelling_notes": "Gilis have near-guaranteed turtles straight off the beach (27–29°C water); Komodo has world-class reefs/mantas (some dead coral near busy Gili spots).",
+        "other_attractions": "Komodo dragons, Kelimutu crater lakes, traditional villages, surfing."
+      },
+      "food_dining": {
+        "local_restaurant_scene": "strong",
+        "notes": "Abundant local warungs and beach cafes outside hotels."
+      },
+      "nut_allergy": {
+        "risk_level": "high",
+        "peanut_risk": "HIGH — peanut sauce is central (satay, gado-gado, snacks); 'kacang' covers peanuts, beans, and nuts.",
+        "tree_nut_risk": "HIGH — kemiri (candlenut) is ground into spice pastes and sauces invisibly.",
+        "notes": "High cross-contact risk in warungs/street stalls. Requires Bahasa Indonesia allergy card, strict avoidance of sauces, and careful hospital planning."
+      },
+      "weather_seasons": {
+        "best_months": "May to October (dry season, calmest crossings, clearest water)",
+        "avoid_months": "December to March (wet season)",
+        "high_season": "July to August",
+        "low_shoulder_season": "May–June, September–October",
+        "weather_patterns": "Dry May–Oct; warm water year-round (27–29°C).",
+        "festivals_religious": "Ramadan 2027 (approx. mid-Feb to mid-Mar 2027) — affects Muslim-majority Lombok more than Christian-majority Flores."
+      },
+      "safety_logistics": {
+        "safety_notes": "Generally safe; watch currents when snorkelling; limited medical care on smaller islands.",
+        "infrastructure": "Good tourist transport in Lombok/Gilis/Labuan Bajo; basic in Sumba/rural Flores."
+      },
+      "gaps": [
+        "Exact KLM + Garuda LHR flight costs",
+        "UK e-VOA current fees",
+        "Whether Christian-majority Flores is easier than Lombok during Ramadan"
+      ]
+    },
+    {
+      "id": "vietnam",
+      "name": "Vietnam (Quy Nhon, An Bang / Hoi An, Phu Quoc)",
+      "country": "Vietnam",
+      "region": "Southeast Asia",
+      "rank": 7,
+      "status": "maybe",
+      "summary": "Very cheap coastal towns and food, 45-day UK visa-free entry, and SkyTeam Vietnam Airlines direct/partner links.",
+      "why_ranked": "Great value and SkyTeam coverage, but peanut garnishes/oils raise allergy risk and wine/snorkelling details are still unverified.",
+      "sub_destinations": [
+        { "name": "Quy Nhon & Phu Yen", "vibe": "Quiet coast", "notes": "120 km of near-empty beaches; simple rooms 150k–400k VND; Ky Co beach ~$15/night." },
+        { "name": "An Bang Beach (Hoi An)", "vibe": "Beach + historic town", "notes": "Quiet beach 10–15 mins from Hoi An old town." },
+        { "name": "Phu Quoc (Ong Lang / Cua Can) & Con Dao", "vibe": "Islands", "notes": "Ong Lang ($18–59/night) quieter for couples; Con Dao has nature/diving & prison history." }
+      ],
+      "pairings": ["Hanoi or Ho Chi Minh City + Hoi An/An Bang or Quy Nhon", "Hoi An culture + quiet central beaches"],
+      "costs": {
+        "hotel_nightly": "$18–59/night (central mid-range $35–50)",
+        "eating_out": "Very cheap street food & local restaurants",
+        "daily_budget": "$30–45 pp backpacker; $60–90 pp mid-range",
+        "flights_from_london": "Vietnam Airlines (SkyTeam) flies LHR–HAN/SGN",
+        "vs_zanzibar": "Much cheaper on the ground"
+      },
+      "alcohol_wine": {
+        "availability": "Widely available",
+        "beer_price": "Not researched (known to be very cheap)",
+        "wine_price": "Not researched",
+        "good_cheap_wine": "unknown",
+        "notes": "Local Dalat wine exists; imported wine prices need checking."
+      },
+      "flights_status": {
+        "virgin_skyteam": "skyteam_partner",
+        "airlines": "Vietnam Airlines (SkyTeam)",
+        "gold_benefits": "SkyTeam Elite Plus lounges, priority, extra bag on Vietnam Airlines",
+        "routing_from_london": "Direct LHR to Hanoi or Ho Chi Minh City + short domestic flight",
+        "visa_entry": "UK passports 45 days visa-free (valid until 14 March 2028); 6 months passport validity + 2 blank pages."
+      },
+      "ocean_activities": {
+        "snorkelling_quality": "unknown",
+        "snorkelling_notes": "Con Dao has diving/nature; central coast snorkelling not yet researched.",
+        "other_attractions": "Hoi An old town, Phong Nha caves, street food, temples."
+      },
+      "food_dining": {
+        "local_restaurant_scene": "strong",
+        "notes": "World-class street food and independent local restaurants."
+      },
+      "nut_allergy": {
+        "risk_level": "high",
+        "peanut_risk": "HIGH — peanuts used in garnishes (vermicelli salads), dipping sauces (spring rolls/satay), and some kitchens cook in peanut oil.",
+        "tree_nut_risk": "Moderate — cashews used in some dishes/snacks.",
+        "notes": "Carry Vietnamese allergy card; ask about cooking oil before ordering and request sauces on the side."
+      },
+      "weather_seasons": {
+        "best_months": "South (Phu Quoc) dry from Dec; Central coast (Hoi An/Quy Nhon) best from Feb onwards",
+        "avoid_months": "Oct–Dec on central coast (heavy rain)",
+        "high_season": "Dec–Apr (south); Feb–Aug (central)",
+        "low_shoulder_season": "Not researched",
+        "weather_patterns": "Distinct north/central/south climate zones.",
+        "festivals_religious": "Tet (Lunar New Year, early Feb 2027) — major domestic travel peak, many local businesses close."
+      },
+      "safety_logistics": {
+        "safety_notes": "Generally very safe; watch traffic.",
+        "infrastructure": "Good domestic flights, trains, and Grab taxis."
+      },
+      "gaps": [
+        "Wine prices and quality",
+        "Snorkelling quality at Con Dao / Phu Quoc / Cham Islands",
+        "Exact Vietnam Airlines LHR return fares"
+      ]
+    },
+    {
+      "id": "comoros",
+      "name": "Comoros (Grande Comore, Anjouan, Mohéli)",
+      "country": "Comoros",
+      "region": "East Africa / Indian Ocean",
+      "rank": 8,
+      "status": "strong",
+      "summary": "Deep Swahili sultanate culture, Mount Karthala volcano, ylang-ylang stills, and Mohéli turtle/whale marine park — almost no tourism.",
+      "why_ranked": "Strongest cultural echo of Zanzibar, but rough inter-island logistics, cash-only economy, and unresearched wine/allergy/restaurant details.",
+      "sub_destinations": [
+        { "name": "Grande Comore (Ngazidja)", "vibe": "Capital + volcano", "notes": "Moroni medina, Mount Karthala hike, northern pale-sand beaches." },
+        { "name": "Anjouan (Ndzuani)", "vibe": "Lush + perfume", "notes": "Ylang-ylang dawn distilleries, historic medinas (Mutsamudu, Domoni)." },
+        { "name": "Mohéli (Mwali)", "vibe": "Marine park + wildlife", "notes": "Least developed; UNESCO biosphere reserve, green turtle nesting, humpback whales (Jul–Sep)." }
+      ],
+      "pairings": ["8-day 3-island circuit (volcano + sultanate towns + Mohéli marine park)", "Pair with Nairobi / Kenya safari via Kenya Airways"],
+      "costs": {
+        "hotel_nightly": "Not researched",
+        "eating_out": "Not researched",
+        "daily_budget": "Not researched",
+        "flights_from_london": "Via Nairobi (Kenya Airways) or Addis Ababa (Ethiopian)",
+        "vs_zanzibar": "Not researched"
+      },
+      "alcohol_wine": {
+        "availability": "Not researched (Muslim-majority; expect limited availability)",
+        "beer_price": "Not researched",
+        "wine_price": "Not researched",
+        "good_cheap_wine": "unknown",
+        "notes": "Needs research on alcohol rules and Ramadan impact."
+      },
+      "flights_status": {
+        "virgin_skyteam": "skyteam_partner",
+        "airlines": "Kenya Airways (SkyTeam) via Nairobi to Moroni (HAH)",
+        "gold_benefits": "SkyTeam Elite Plus on Kenya Airways leg",
+        "routing_from_london": "London → Nairobi → Moroni (thin schedules; missed connection can cost a day)",
+        "visa_entry": "UK visa on arrival (€30 cash in EUR/USD, up to 45 days; 6 months passport validity)."
+      },
+      "ocean_activities": {
+        "snorkelling_quality": "good",
+        "snorkelling_notes": "Mohéli marine park has reefs, green turtles, and Jul–Sep humpback whales.",
+        "other_attractions": "Mount Karthala volcano, UNESCO sultanate cities, ylang-ylang distilleries."
+      },
+      "food_dining": {
+        "local_restaurant_scene": "unknown",
+        "notes": "Not researched."
+      },
+      "nut_allergy": {
+        "risk_level": "unknown",
+        "peanut_risk": "Not researched",
+        "tree_nut_risk": "Not researched",
+        "notes": "Healthcare is limited in Moroni and very limited in rural areas — major factor for severe anaphylaxis."
+      },
+      "weather_seasons": {
+        "best_months": "June to October (cool dry season); July–Sept for whales at Mohéli",
+        "avoid_months": "Cyclone/rainy season (Nov–Apr)",
+        "high_season": "June to October",
+        "low_shoulder_season": "Not researched",
+        "weather_patterns": "Dry Jun–Oct; wet/humid Nov–Apr.",
+        "festivals_religious": "Ramadan 2027 (approx. mid-Feb to mid-Mar 2027) — Muslim-majority country."
+      },
+      "safety_logistics": {
+        "safety_notes": "US Level 2; occasional protests can block airport road. Avoid inter-island boats (overloaded, no life jackets).",
+        "infrastructure": "Very few ATMs (bring cash); unreliable inter-island flight schedules (AB Aviation, R'Komor)."
+      },
+      "gaps": [
+        "Hotel, food, and flight prices",
+        "Alcohol availability and local restaurant scene",
+        "Nut allergy risk & medical evacuation considerations"
+      ]
+    },
+    {
+      "id": "malaysia",
+      "name": "Malaysia (Penang, Langkawi, Perhentians / Tioman)",
+      "country": "Malaysia",
+      "region": "Southeast Asia",
+      "rank": 9,
+      "status": "good",
+      "summary": "Easy winter-sun west coast (Penang heritage & food + Langkawi beaches) or summer east-coast islands, very affordable.",
+      "why_ranked": "Easy, cheap, and great food, but no Virgin/SkyTeam direct partner, alcohol is taxed on mainland (though duty-free on Langkawi), and peanut/satay allergy risk needs checking.",
+      "sub_destinations": [
+        { "name": "Penang (George Town)", "vibe": "Heritage city + food", "notes": "UNESCO colonial architecture, temples, legendary street food (~RM120–160/day)." },
+        { "name": "Langkawi", "vibe": "Beach island + duty-free", "notes": "Muslim Malay majority, Tanjung Rhu quiet beach, RM150–280/day thrifty." },
+        { "name": "Perhentians / Redang / Tioman", "vibe": "East coast snorkelling", "notes": "Best March–Oct; mostly closed in Oct–Mar monsoon." }
+      ],
+      "pairings": ["Penang heritage/food city + Langkawi beaches (winter)", "Kuala Lumpur + Perhentians/Tioman (summer)"],
+      "costs": {
+        "hotel_nightly": "Not researched in detail",
+        "eating_out": "Very cheap hawker/local food",
+        "daily_budget": "$30–40/day budget",
+        "flights_from_london": "Not researched (KLM flies AMS–KUL via SkyTeam)",
+        "vs_zanzibar": "Much cheaper on the ground"
+      },
+      "alcohol_wine": {
+        "availability": "Available in non-Muslim venues; Langkawi is duty-free",
+        "beer_price": "Not researched",
+        "wine_price": "Not researched (high tax on mainland, cheaper on duty-free Langkawi)",
+        "good_cheap_wine": "unknown",
+        "notes": "Langkawi's duty-free status makes alcohol noticeably cheaper than mainland Malaysia."
+      },
+      "flights_status": {
+        "virgin_skyteam": "skyteam_partner",
+        "airlines": "KLM (SkyTeam) via Amsterdam to Kuala Lumpur (verify current schedule)",
+        "gold_benefits": "SkyTeam Elite Plus on KLM leg",
+        "routing_from_london": "London → Kuala Lumpur → short hop to Penang/Langkawi",
+        "visa_entry": "Not researched (typically 90 days visa-free for UK passports — verify MDAC)"
+      },
+      "ocean_activities": {
+        "snorkelling_quality": "unknown",
+        "snorkelling_notes": "East coast (Perhentians/Redang) known for snorkelling; Langkawi water is less clear.",
+        "other_attractions": "George Town UNESCO heritage, rainforests, night markets."
+      },
+      "food_dining": {
+        "local_restaurant_scene": "strong",
+        "notes": "Penang is one of Asia's top independent food destinations."
+      },
+      "nut_allergy": {
+        "risk_level": "high",
+        "peanut_risk": "HIGH — satay, rojak, nasi lemak peanuts, and hawker cross-contact.",
+        "tree_nut_risk": "Moderate — cashews/candlenuts in some curries/pastes.",
+        "notes": "English is widely spoken, which helps, but hawker cross-contact requires caution."
+      },
+      "weather_seasons": {
+        "best_months": "Dec–Mar for west coast (Penang/Langkawi); Mar–Oct for east coast (Perhentians/Tioman)",
+        "avoid_months": "Oct–Mar on east coast (monsoon closures)",
+        "high_season": "Dec–Feb (west); Jun–Aug (east)",
+        "low_shoulder_season": "Not researched",
+        "weather_patterns": "Opposite monsoon coasts allow year-round planning.",
+        "festivals_religious": "Ramadan 2027 (mid-Feb to mid-Mar 2027) & Chinese New Year (Feb 2027)."
+      },
+      "safety_logistics": {
+        "safety_notes": "Very safe and easy to navigate.",
+        "infrastructure": "Excellent roads, Grab taxis, modern healthcare."
+      },
+      "gaps": [
+        "Langkawi duty-free wine prices",
+        "KLM SkyTeam routing & fares to KUL",
+        "Detailed peanut/tree nut dining guide for Penang & Langkawi"
+      ]
+    },
+    {
+      "id": "reunion",
+      "name": "Réunion Island",
+      "country": "France",
+      "region": "Indian Ocean",
+      "rank": 10,
+      "status": "good",
+      "summary": "Dramatic volcanic cirques, roadless Mafate hiking, French/Creole culture, and easy European infrastructure — weaker on beaches.",
+      "why_ranked": "Great for your walking side with French wine and Air France SkyTeam access, but limited beaches/swimming rules.",
+      "sub_destinations": [
+        { "name": "West Coast (Saint-Gilles / Saint-Leu)", "vibe": "Lagoon + sunsets", "notes": "Easiest base; swimming only in lagoon/designated zones due to sharks." },
+        { "name": "Cirque de Mafate / Cilaos / Salazie", "vibe": "Mountain hiking", "notes": "Mafate is roadless (foot-only, gîtes); Cilaos has thermal springs & Piton des Neiges." },
+        { "name": "Saint-Denis", "vibe": "Creole capital", "notes": "Creole houses, markets, seafront." }
+      ],
+      "pairings": ["Mountain cirque hiking + West Coast lagoon", "Pair with Mauritius for beaches"],
+      "costs": {
+        "hotel_nightly": "Not researched (French/Euro pricing)",
+        "eating_out": "Not researched",
+        "daily_budget": "Not researched",
+        "flights_from_london": "Via Paris (Air France — SkyTeam)",
+        "vs_zanzibar": "Not researched"
+      },
+      "alcohol_wine": {
+        "availability": "Widely available (France)",
+        "beer_price": "Not researched",
+        "wine_price": "Not researched (French supermarket wine)",
+        "good_cheap_wine": "yes",
+        "notes": "French overseas department — good wine and local rum widely available."
+      },
+      "flights_status": {
+        "virgin_skyteam": "skyteam_partner",
+        "airlines": "Air France (SkyTeam) via Paris CDG/ORY",
+        "gold_benefits": "Full Virgin Gold / SkyTeam Elite Plus perks on Air France (lounge, priority, extra bag, 60% tier bonus)",
+        "routing_from_london": "London → Paris → Saint-Denis (RUN)",
+        "visa_entry": "Verify UK passport rules (French overseas department, non-Schengen; usually 90 days visa-free)."
+      },
+      "ocean_activities": {
+        "snorkelling_quality": "limited",
+        "snorkelling_notes": "Swimming/board sports banned in 300 m coastal strip except lagoon & designated zones due to sharks.",
+        "other_attractions": "Piton de la Fournaise active volcano, Mafate/Cilaos/Salazie cirques, Tamil temples, vanilla plantations."
+      },
+      "food_dining": {
+        "local_restaurant_scene": "strong",
+        "notes": "French-Creole bistros, markets, and mountain gîtes."
+      },
+      "nut_allergy": {
+        "risk_level": "moderate",
+        "peanut_risk": "Low–moderate (EU allergen laws apply as France)",
+        "tree_nut_risk": "Moderate (French pastries/desserts)",
+        "notes": "EU 14-allergen regulations and French hospital standards make this much safer than SE Asia or remote Indian Ocean."
+      },
+      "weather_seasons": {
+        "best_months": "May to November (cool, dry hiking season)",
+        "avoid_months": "December to April (hot, wet, cyclone risk)",
+        "high_season": "July–Nov",
+        "low_shoulder_season": "May–June",
+        "weather_patterns": "Mountain microclimates; check ONF for trail closures.",
+        "festivals_religious": "Not researched"
+      },
+      "safety_logistics": {
+        "safety_notes": "Level 1 (normal precautions); occasional demonstrations.",
+        "infrastructure": "Modern French roads (steep/hairpins), hospitals, car hire easy."
+      },
+      "gaps": [
+        "Hotel, car hire, and Air France flight costs",
+        "Exact UK entry confirmation for Réunion"
+      ]
+    },
+    {
+      "id": "mafia-island",
+      "name": "Mafia Island",
+      "country": "Tanzania",
+      "region": "East Africa / Indian Ocean",
+      "rank": 11,
+      "status": "maybe",
+      "summary": "Quiet mainland-Tanzania island famous for snorkelling with whale sharks (Oct–Feb) and sheltered Chole Bay diving.",
+      "why_ranked": "Amazing marine wildlife, but mangrove-heavy beaches, lodge-centric dining, and unresearched costs/wine/allergy.",
+      "sub_destinations": [
+        { "name": "Kilindoni", "vibe": "Whale shark hub + airstrip", "notes": "Shallow bay where whale sharks feed close to shore (Nov–Jan core, 80–90% success)." },
+        { "name": "Chole Bay / Chole Mjini / Juani", "vibe": "Marine park + ruins", "notes": "Sheltered diving, 19th-century ruins, Kua Shirazi ruins, turtle nesting." },
+        { "name": "Ras Mbisi", "vibe": "Quiet beach", "notes": "Pale sand, casuarina trees, sunsets." }
+      ],
+      "pairings": ["Tanzanian safari (Nyerere/Selous) + Mafia Island (4–7 nights)", "Zanzibar + Mafia via Dar es Salaam"],
+      "costs": {
+        "hotel_nightly": "Not researched",
+        "eating_out": "Mostly lodge-based",
+        "daily_budget": "Not researched",
+        "flights_from_london": "15–18h via hub to Dar es Salaam ($600–2,200) + 30–45m light aircraft",
+        "vs_zanzibar": "Not researched"
+      },
+      "alcohol_wine": {
+        "availability": "At lodges",
+        "beer_price": "Not researched",
+        "wine_price": "Not researched",
+        "good_cheap_wine": "no",
+        "notes": "Remote island — imported wine will be pricey."
+      },
+      "flights_status": {
+        "virgin_skyteam": "skyteam_partner",
+        "airlines": "KLM or Kenya Airways (SkyTeam) to Dar es Salaam + light aircraft to MFA",
+        "gold_benefits": "SkyTeam Elite Plus on KLM/KQ leg",
+        "routing_from_london": "London → Amsterdam/Nairobi → Dar es Salaam → Mafia (30–45m)",
+        "visa_entry": "Tanzania visa required"
+      },
+      "ocean_activities": {
+        "snorkelling_quality": "excellent",
+        "snorkelling_notes": "Whale sharks (Oct–Feb/Mar) and Tanzania's first marine park (Chole Bay).",
+        "other_attractions": "Kua Ruins on Juani, Chole village, dhow sailing."
+      },
+      "food_dining": {
+        "local_restaurant_scene": "limited",
+        "notes": "Primarily eco-lodges rather than a village restaurant strip."
+      },
+      "nut_allergy": {
+        "risk_level": "unknown",
+        "peanut_risk": "Not researched",
+        "tree_nut_risk": "Not researched",
+        "notes": "Remote island with limited medical facilities."
+      },
+      "weather_seasons": {
+        "best_months": "Nov–Jan (core whale sharks); Feb (fewer rainy days)",
+        "avoid_months": "March–May (heavy rains)",
+        "high_season": "Nov–Feb",
+        "low_shoulder_season": "Not researched",
+        "weather_patterns": "31–32°C air, 28–29°C water in peak whale shark season.",
+        "festivals_religious": "Ramadan 2027 (mid-Feb to mid-Mar 2027)"
+      },
+      "safety_logistics": {
+        "safety_notes": "Very quiet and relaxed.",
+        "infrastructure": "Small airstrip; no direct flights from Zanzibar (connect via Dar)."
+      },
+      "gaps": [
+        "Lodge prices and total trip cost vs Zanzibar",
+        "Allergy safety & medical evacuation"
+      ]
+    },
+    {
+      "id": "philippines",
+      "name": "Philippines (Camiguin, Siquijor, Romblon)",
+      "country": "Philippines",
+      "region": "Southeast Asia",
+      "rank": 12,
+      "status": "maybe",
+      "summary": "Very friendly people, cheap hotels and food, volcanoes and sandbars on quiet islands like Camiguin and Siquijor.",
+      "why_ranked": "Great value on the ground and 30-day visa-free entry, but long multi-leg journey, no Virgin/SkyTeam direct, and peanut stews/allergy risk.",
+      "sub_destinations": [
+        { "name": "Camiguin", "vibe": "Volcanoes + quiet", "notes": "7 volcanoes, hot springs, sandbar, sunken cemetery; airport & ring road; FCDO exception in Mindanao." },
+        { "name": "Siquijor", "vibe": "Waterfalls + snorkelling", "notes": "Easy ferry from Dumaguete/Bohol/Cebu; busier with backpackers; treehouses ~€30/night." },
+        { "name": "Romblon", "vibe": "Off-beat", "notes": "Bonbon sandbar, cheap boat trips; tricky ferry schedules." }
+      ],
+      "pairings": ["Cebu/Bohol + Siquijor + Camiguin (2–3 weeks)"],
+      "costs": {
+        "hotel_nightly": "€20–60/night for two (homestays to treehouses)",
+        "eating_out": "Cheap local eateries",
+        "daily_budget": "€30–71 pp/day excl. flights",
+        "flights_from_london": "Not researched (long haul + domestic hops)",
+        "vs_zanzibar": "Much cheaper on the ground"
+      },
+      "alcohol_wine": {
+        "availability": "Widely available",
+        "beer_price": "Not researched (San Miguel beer is cheap)",
+        "wine_price": "Not researched",
+        "good_cheap_wine": "unknown",
+        "notes": "Beer and rum are cheap; wine selection on small islands likely limited."
+      },
+      "flights_status": {
+        "virgin_skyteam": "skyteam_partner",
+        "airlines": "KLM / Korean Air / China Airlines (SkyTeam) to Manila/Cebu",
+        "gold_benefits": "SkyTeam Elite Plus on partner long-haul legs",
+        "routing_from_london": "Long haul via Europe/Asia/Gulf to Manila or Cebu + domestic flight/ferry",
+        "visa_entry": "30 days visa-free for UK passports; free eTravel registration within 72h; onward ticket required."
+      },
+      "ocean_activities": {
+        "snorkelling_quality": "good",
+        "snorkelling_notes": "Siquijor and Camiguin (Giant Clam sanctuary, sunken cemetery) offer good snorkelling.",
+        "other_attractions": "Volcanoes, hot springs, waterfalls, traditional healing heritage."
+      },
+      "food_dining": {
+        "local_restaurant_scene": "moderate",
+        "notes": "Good independent cafes on Siquijor; simpler on Camiguin."
+      },
+      "nut_allergy": {
+        "risk_level": "moderate",
+        "peanut_risk": "Moderate–high — avoid kare-kare (peanut stew) and peanut sauces/snacks.",
+        "tree_nut_risk": "Not researched",
+        "notes": "English is widely spoken, which helps communication."
+      },
+      "weather_seasons": {
+        "best_months": "Nov–May (Siquijor); Mar–Jun (Camiguin)",
+        "avoid_months": "June to November (typhoon season — ~20/year)",
+        "high_season": "Dec–Apr",
+        "low_shoulder_season": "May",
+        "weather_patterns": "Tropical; typhoon risk Jun–Nov.",
+        "festivals_religious": "Holy Week / Easter (busy domestic travel)."
+      },
+      "safety_logistics": {
+        "safety_notes": "FCDO advises against western/central Mindanao & Sulu, with explicit exceptions for Camiguin, Dinagat & Siargao.",
+        "infrastructure": "Ferries and domestic flights eat time; best for 2–3 weeks."
+      },
+      "gaps": [
+        "Wine prices & availability on Camiguin/Siquijor",
+        "SkyTeam LHR–MNL/CEB fares",
+        "Tree nut risk in Filipino desserts"
+      ]
+    },
+    {
+      "id": "lamu",
+      "name": "Lamu Island",
+      "country": "Kenya",
+      "region": "East Africa / Indian Ocean",
+      "rank": 13,
+      "status": "maybe",
+      "summary": "700-year-old UNESCO Swahili Old Town with carved doors, donkeys, and dhows — nearest cultural match to Stone Town/Zanzibar.",
+      "why_ranked": "Incredible Swahili culture and Kenya Airways SkyTeam access, but FCDO restricts travel to Lamu & Manda islands only and costs/wine/allergy are unresearched.",
+      "sub_destinations": [
+        { "name": "Shela Village", "vibe": "Beach + boutique", "notes": "Long beach, dhow sailing, boutique guesthouses." },
+        { "name": "Lamu Old Town", "vibe": "UNESCO heritage", "notes": "Car-free Swahili stone town." },
+        { "name": "Manda Island", "vibe": "Airstrip + quiet", "notes": "Where flights land; quiet resorts." }
+      ],
+      "pairings": ["Kenyan safari (Masai Mara / Amboseli) + Lamu Island"],
+      "costs": {
+        "hotel_nightly": "Not researched",
+        "eating_out": "Not researched",
+        "daily_budget": "Not researched",
+        "flights_from_london": "Kenya Airways (SkyTeam) LHR–NBO + domestic flight to Manda",
+        "vs_zanzibar": "Not researched"
+      },
+      "alcohol_wine": {
+        "availability": "Limited (conservative Muslim island; mainly at hotels/Shela)",
+        "beer_price": "Not researched",
+        "wine_price": "Not researched",
+        "good_cheap_wine": "no",
+        "notes": "Not researched in detail."
+      },
+      "flights_status": {
+        "virgin_skyteam": "skyteam_partner",
+        "airlines": "Kenya Airways (SkyTeam) direct LHR–Nairobi",
+        "gold_benefits": "SkyTeam Elite Plus on Kenya Airways",
+        "routing_from_london": "London → Nairobi → Manda airstrip (LAU)",
+        "visa_entry": "Kenya eTA required"
+      },
+      "ocean_activities": {
+        "snorkelling_quality": "unknown",
+        "snorkelling_notes": "Not researched (known more for dhow sailing than reefs).",
+        "other_attractions": "Lamu Old Town UNESCO site, Takwa ruins, dhow trips."
+      },
+      "food_dining": {
+        "local_restaurant_scene": "unknown",
+        "notes": "Not researched."
+      },
+      "nut_allergy": {
+        "risk_level": "unknown",
+        "peanut_risk": "Not researched",
+        "tree_nut_risk": "Not researched",
+        "notes": "Not researched."
+      },
+      "weather_seasons": {
+        "best_months": "Not researched (typically Jul–Oct & Dec–Mar)",
+        "avoid_months": "Apr–Jun (long rains)",
+        "high_season": "Dec–Jan, Jul–Sep",
+        "low_shoulder_season": "Not researched",
+        "weather_patterns": "Not researched",
+        "festivals_religious": "Ramadan 2027 (mid-Feb to mid-Mar 2027); Lamu Cultural Festival (usually Nov)."
+      },
+      "safety_logistics": {
+        "safety_notes": "FCDO advises against all travel to Lamu County EXCEPT Lamu Island and Manda Island (fly in, do not travel overland).",
+        "infrastructure": "Car-free island; boats and donkeys."
+      },
+      "gaps": [
+        "Hotel, food, and Kenya Airways flight costs",
+        "Alcohol rules and Shela restaurant scene",
+        "Nut allergy risk"
+      ]
+    },
+    {
+      "id": "sao-tome",
+      "name": "São Tomé and Príncipe",
+      "country": "São Tomé and Príncipe",
+      "region": "West Africa / Gulf of Guinea",
+      "rank": 14,
+      "status": "adventurous",
+      "summary": "Rainforest peaks, golden beaches, historic roças (cocoa plantations), and laid-back Creole culture.",
+      "why_ranked": "Unique and untouristy, but very long flight connections (21–48h) and unresearched ground costs, wine, and allergy risk.",
+      "sub_destinations": [
+        { "name": "São Tomé", "vibe": "Roças + rainforest + beaches", "notes": "Main island, cocoa plantations, Pico Cão Grande." },
+        { "name": "Príncipe", "vibe": "Ultra-quiet biosphere", "notes": "45-min flight (~€165) on STP Airways (daily except Sun)." }
+      ],
+      "pairings": ["Lisbon city break + São Tomé & Príncipe (10+ days)"],
+      "costs": {
+        "hotel_nightly": "Not researched",
+        "eating_out": "Not researched",
+        "daily_budget": "Not researched",
+        "flights_from_london": "£350–515 return (1+ stop via Lisbon on TAP/STP; 21–48h)",
+        "vs_zanzibar": "Not researched"
+      },
+      "alcohol_wine": {
+        "availability": "Not researched (Portuguese-speaking, likely Portuguese wine available)",
+        "beer_price": "Not researched",
+        "wine_price": "Not researched",
+        "good_cheap_wine": "unknown",
+        "notes": "Not researched."
+      },
+      "flights_status": {
+        "virgin_skyteam": "none",
+        "airlines": "TAP Air Portugal / STP Airways via Lisbon",
+        "gold_benefits": "No Virgin/SkyTeam coverage",
+        "routing_from_london": "London → Lisbon → São Tomé (TMS)",
+        "visa_entry": "Check current UK visa rules (many visitors need pre-arrival visa/e-visa)."
+      },
+      "ocean_activities": {
+        "snorkelling_quality": "unknown",
+        "snorkelling_notes": "Not researched.",
+        "other_attractions": "Cocoa roças, rainforest hiking, turtle nesting, whale watching."
+      },
+      "food_dining": {
+        "local_restaurant_scene": "unknown",
+        "notes": "Not researched."
+      },
+      "nut_allergy": {
+        "risk_level": "unknown",
+        "peanut_risk": "Not researched",
+        "tree_nut_risk": "Not researched",
+        "notes": "Remote medical facilities; needs full research."
+      },
+      "weather_seasons": {
+        "best_months": "Not researched (typically June–Sept dry season)",
+        "avoid_months": "Not researched",
+        "high_season": "Not researched",
+        "low_shoulder_season": "Not researched",
+        "weather_patterns": "Equatorial rainforest climate.",
+        "festivals_religious": "Not researched"
+      },
+      "safety_logistics": {
+        "safety_notes": "Generally peaceful.",
+        "infrastructure": "Developing; best for 10+ days."
+      },
+      "gaps": [
+        "Hotel, food, and wine prices",
+        "Exact UK visa rules",
+        "Snorkelling, seasons, and nut allergy safety"
+      ]
+    },
+    {
+      "id": "jamaica-south-coast",
+      "name": "Jamaica (South Coast / Treasure Beach)",
+      "country": "Jamaica",
+      "region": "Caribbean",
+      "rank": 15,
+      "status": "needs_research",
+      "summary": "Community-focused, slow-paced bohemian escape on Jamaica's south coast, with direct Virgin Atlantic flights from London.",
+      "why_ranked": "Direct Virgin Atlantic Gold flights and great vibe, but only briefly researched so far — needs cost, wine, snorkelling, and allergy checks.",
+      "sub_destinations": [
+        { "name": "Treasure Beach", "vibe": "Community + bohemian", "notes": "Black sand beaches, Jakes Hotel (reopened 2026), anti-resort feel." }
+      ],
+      "pairings": ["Blue Mountains hiking/coffee + Treasure Beach"],
+      "costs": {
+        "hotel_nightly": "Not researched",
+        "eating_out": "Not researched",
+        "daily_budget": "Not researched",
+        "flights_from_london": "Direct Virgin Atlantic LHR–MBJ",
+        "vs_zanzibar": "Not researched"
+      },
+      "alcohol_wine": {
+        "availability": "Widely available",
+        "beer_price": "Not researched",
+        "wine_price": "Not researched",
+        "good_cheap_wine": "unknown",
+        "notes": "Rum & Red Stripe easy; wine prices need checking."
+      },
+      "flights_status": {
+        "virgin_skyteam": "direct_virgin",
+        "airlines": "Virgin Atlantic direct from London Heathrow",
+        "gold_benefits": "Full Virgin Atlantic Gold benefits (Clubhouse, priority, extra bag)",
+        "routing_from_london": "Direct LHR → Montego Bay (MBJ) + ~2.5h transfer to Treasure Beach",
+        "visa_entry": "Not researched (typically visa-free for UK passports)"
+      },
+      "ocean_activities": {
+        "snorkelling_quality": "unknown",
+        "snorkelling_notes": "Not researched (South Coast can be rougher than north coast).",
+        "other_attractions": "Pelican Bar, YS Falls, Black River, Blue Mountains."
+      },
+      "food_dining": {
+        "local_restaurant_scene": "unknown",
+        "notes": "Known for independent local spots in Treasure Beach — needs research."
+      },
+      "nut_allergy": {
+        "risk_level": "unknown",
+        "peanut_risk": "Not researched (watch peanut punch/snacks)",
+        "tree_nut_risk": "Not researched",
+        "notes": "English spoken; needs research."
+      },
+      "weather_seasons": {
+        "best_months": "Dec–Apr (dry season)",
+        "avoid_months": "Aug–Nov (hurricane season)",
+        "high_season": "Dec–Apr",
+        "low_shoulder_season": "May–June",
+        "weather_patterns": "Tropical; recovering from Hurricane Melissa (Jakes reopened 2026).",
+        "festivals_religious": "Not researched"
+      },
+      "safety_logistics": {
+        "safety_notes": "Not researched (check FCDO advice for Jamaica).",
+        "infrastructure": "Good tourist transfers from MBJ."
+      },
+      "gaps": [
+        "Full cost breakdown (hotels, dining, wine) vs Zanzibar",
+        "Snorkelling quality on South Coast",
+        "Nut allergy risk & FCDO safety update"
+      ]
+    },
+    {
+      "id": "sri-lanka",
+      "name": "Sri Lanka (Kalpitiya & East Coast)",
+      "country": "Sri Lanka",
+      "region": "South Asia / Indian Ocean",
+      "rank": 16,
+      "status": "needs_research",
+      "summary": "Relaxed island life, unhurried east-coast beaches, wildlife safaris, and cultural triangle.",
+      "why_ranked": "Strong beach + safari/culture pairing potential, but only briefly researched so far.",
+      "sub_destinations": [
+        { "name": "Kalpitiya", "vibe": "Relaxed + wind sports", "notes": "Tipped for 2027; dolphins, lagoon." },
+        { "name": "East Coast (Trincomalee / Passikudah / Arugam Bay)", "vibe": "Peaceful + unhurried", "notes": "Best in summer (May–Sep)." }
+      ],
+      "pairings": ["Cultural Triangle + Yala/Minneriya Safari + East Coast beaches"],
+      "costs": {
+        "hotel_nightly": "Not researched",
+        "eating_out": "Not researched",
+        "daily_budget": "Not researched",
+        "flights_from_london": "Not researched",
+        "vs_zanzibar": "Likely cheaper on the ground"
+      },
+      "alcohol_wine": {
+        "availability": "Not researched (licensed venues; closed on Poya full-moon days)",
+        "beer_price": "Not researched",
+        "wine_price": "Not researched",
+        "good_cheap_wine": "unknown",
+        "notes": "Watch Buddhist Poya (full moon) dry days."
+      },
+      "flights_status": {
+        "virgin_skyteam": "none",
+        "airlines": "SriLankan Airlines / Qatar / Emirates (or Virgin to India + short hop)",
+        "gold_benefits": "Only if connecting via Virgin to India",
+        "routing_from_london": "Direct or 1-stop to Colombo (CMB)",
+        "visa_entry": "Sri Lanka ETA required"
+      },
+      "ocean_activities": {
+        "snorkelling_quality": "unknown",
+        "snorkelling_notes": "Pigeon Island (Trincomalee) known for snorkelling — needs research.",
+        "other_attractions": "Safaris (elephants, leopards), Sigiriya, Kandy, Ella hill country."
+      },
+      "food_dining": {
+        "local_restaurant_scene": "unknown",
+        "notes": "Not researched."
+      },
+      "nut_allergy": {
+        "risk_level": "unknown",
+        "peanut_risk": "Not researched",
+        "tree_nut_risk": "Not researched (cashews used in some Sri Lankan curries)",
+        "notes": "Needs dedicated allergy research."
+      },
+      "weather_seasons": {
+        "best_months": "May–Sep (East Coast); Dec–Apr (South/West Coast)",
+        "avoid_months": "Opposite monsoon by coast",
+        "high_season": "Dec–Mar (south), Jul–Aug (east)",
+        "low_shoulder_season": "Not researched",
+        "weather_patterns": "Dual monsoon system.",
+        "festivals_religious": "Monthly Poya (full moon) days — alcohol sales banned."
+      },
+      "safety_logistics": {
+        "safety_notes": "Not researched.",
+        "infrastructure": "Good private driver network, scenic trains."
+      },
+      "gaps": [
+        "Full cost breakdown (hotels, dining, alcohol/wine)",
+        "Snorkelling quality & nut allergy risk (especially cashews)",
+        "Best pairing itinerary"
+      ]
+    },
+    {
+      "id": "madagascar",
+      "name": "Madagascar (Nosy Be & Mainland)",
+      "country": "Madagascar",
+      "region": "East Africa / Indian Ocean",
+      "rank": 17,
+      "status": "discounted",
+      "summary": "Unique wildlife and Nosy Be beaches, but demanding logistics, poor roads, and limited medical care.",
+      "why_ranked": "Discounted for now due to US Level 2 safety warnings, poor roads, and very limited medical infrastructure (bad for severe allergy).",
+      "sub_destinations": [
+        { "name": "Nosy Be", "vibe": "Beach + diving", "notes": "Main island beach hub; stays attractive even in wet season." }
+      ],
+      "pairings": ["Mainland lemur parks + Nosy Be"],
+      "costs": {
+        "hotel_nightly": "Not researched",
+        "eating_out": "Not researched",
+        "daily_budget": "Not researched",
+        "flights_from_london": "Air France (SkyTeam) via Paris / Kenya Airways via Nairobi",
+        "vs_zanzibar": "Not researched"
+      },
+      "alcohol_wine": {
+        "availability": "Available",
+        "beer_price": "Not researched",
+        "wine_price": "Not researched",
+        "good_cheap_wine": "unknown",
+        "notes": "Not researched."
+      },
+      "flights_status": {
+        "virgin_skyteam": "skyteam_partner",
+        "airlines": "Air France / Kenya Airways (SkyTeam)",
+        "gold_benefits": "SkyTeam Elite Plus",
+        "routing_from_london": "London → Paris/Nairobi → Antananarivo or Nosy Be",
+        "visa_entry": "Tourist visa required"
+      },
+      "ocean_activities": {
+        "snorkelling_quality": "good",
+        "snorkelling_notes": "Nosy Be known for diving and snorkelling.",
+        "other_attractions": "Lemurs, baobabs, national parks."
+      },
+      "food_dining": {
+        "local_restaurant_scene": "unknown",
+        "notes": "Not researched."
+      },
+      "nut_allergy": {
+        "risk_level": "unknown",
+        "peanut_risk": "Not researched",
+        "tree_nut_risk": "Not researched",
+        "notes": "Very limited medical infrastructure — serious emergencies require evacuation."
+      },
+      "weather_seasons": {
+        "best_months": "April to November",
+        "avoid_months": "December to March (rainy season, inland roads impassable)",
+        "high_season": "Jul–Oct",
+        "low_shoulder_season": "Apr–May",
+        "weather_patterns": "Cyclone/rainy season Dec–Mar.",
+        "festivals_religious": "Not researched"
+      },
+      "safety_logistics": {
+        "safety_notes": "US Level 2 (crime, unrest, health). Violent crime occurs after dark/remote areas.",
+        "infrastructure": "Poor roads; local operator advised."
+      },
+      "gaps": ["Discounted — only revisit if wanting a guided wildlife expedition"]
+    },
+    {
+      "id": "bazaruto",
+      "name": "Bazaruto Archipelago (via Vilanculos)",
+      "country": "Mozambique",
+      "region": "Southern Africa / Indian Ocean",
+      "rank": 18,
+      "status": "discounted",
+      "summary": "Stunning white-sand marine national park off southern Mozambique, but resort-only on the islands.",
+      "why_ranked": "Discounted on cost: island stays average $1,850–$2,390/night. Only viable on a budget if based in mainland Vilanculos for day trips.",
+      "sub_destinations": [
+        { "name": "Bazaruto / Benguerra Islands", "vibe": "Ultra-luxury resort", "notes": "$1,850–2,390/night; little local community life." },
+        { "name": "Vilanculos (Mainland)", "vibe": "Sleepy gateway town", "notes": "Backpacker/mid-range stays; dhow/speedboat day trips to Two-Mile Reef." }
+      ],
+      "pairings": ["South Africa safari (Kruger via Johannesburg) + Vilanculos/Bazaruto"],
+      "costs": {
+        "hotel_nightly": "$1,850–2,390/night on islands; much cheaper in Vilanculos",
+        "eating_out": "Not researched",
+        "daily_budget": "Marine park & island landing fees add up",
+        "flights_from_london": "Virgin Atlantic direct LHR–JNB + Airlink to Vilankulo (VNX)",
+        "vs_zanzibar": "Far more expensive on the islands"
+      },
+      "alcohol_wine": {
+        "availability": "Available",
+        "beer_price": "Not researched",
+        "wine_price": "South African wines available",
+        "good_cheap_wine": "unknown",
+        "notes": "Not researched."
+      },
+      "flights_status": {
+        "virgin_skyteam": "direct_virgin",
+        "airlines": "Virgin Atlantic LHR–Johannesburg + Airlink/LAM to VNX",
+        "gold_benefits": "Full Virgin Gold on LHR–JNB leg",
+        "routing_from_london": "London → Johannesburg → Vilankulo (VNX) → boat/heli",
+        "visa_entry": "UK eTA required online at least 5 working days before travel; 6 months validity + 2 blank pages."
+      },
+      "ocean_activities": {
+        "snorkelling_quality": "excellent",
+        "snorkelling_notes": "Two-Mile Reef, dugongs, whale sharks (Oct–early Dec).",
+        "other_attractions": "Dunes, dhow sailing."
+      },
+      "food_dining": {
+        "local_restaurant_scene": "limited",
+        "notes": "Resort-only on islands; small expat/beach town scene in Vilanculos."
+      },
+      "nut_allergy": {
+        "risk_level": "unknown",
+        "peanut_risk": "Not researched (peanuts used in some Mozambican stews like matapa)",
+        "tree_nut_risk": "Not researched (cashews are a major Mozambican crop)",
+        "notes": "Both peanuts and cashews are common in Mozambican cuisine."
+      },
+      "weather_seasons": {
+        "best_months": "May to October (cooler, drier); Nov–Mar for diving",
+        "avoid_months": "Dec–Mar (rainy season)",
+        "high_season": "Jun–Oct",
+        "low_shoulder_season": "Not researched",
+        "weather_patterns": "Dry winter May–Oct.",
+        "festivals_religious": "Not researched"
+      },
+      "safety_logistics": {
+        "safety_notes": "Inhambane Province is far from northern Cabo Delgado FCDO no-go zone, but violent crime/road accidents occur elsewhere.",
+        "infrastructure": "Easy flights from JNB."
+      },
+      "gaps": ["Discounted on cost — revisit only if pairing with South Africa via Vilanculos"]
+    },
+    {
+      "id": "mayotte",
+      "name": "Mayotte",
+      "country": "France",
+      "region": "Indian Ocean",
+      "rank": 19,
+      "status": "discounted",
+      "summary": "Huge coral lagoon with turtles and whales, but severe crime warnings and ongoing recovery after Cyclone Chido (Dec 2024).",
+      "why_ranked": "Discounted on safety, crime (carjacking, no walking after dark), and post-cyclone infrastructure disruption.",
+      "sub_destinations": [
+        { "name": "Grande-Terre (N'Gouja Beach)", "vibe": "Lagoon + turtles", "notes": "Swim with turtles at high tide, baobabs." },
+        { "name": "Petite-Terre", "vibe": "Airport + Lac Dziani", "notes": "Crater lake." }
+      ],
+      "pairings": ["None recommended currently"],
+      "costs": {
+        "hotel_nightly": "Not researched (Euro)",
+        "eating_out": "Not researched",
+        "daily_budget": "Not researched",
+        "flights_from_london": "Via Paris or Réunion",
+        "vs_zanzibar": "Not researched"
+      },
+      "alcohol_wine": {
+        "availability": "Available (France)",
+        "beer_price": "Not researched",
+        "wine_price": "Not researched",
+        "good_cheap_wine": "unknown",
+        "notes": "French overseas department."
+      },
+      "flights_status": {
+        "virgin_skyteam": "unknown",
+        "airlines": "Air Austral / Corsair via Paris or Réunion",
+        "gold_benefits": "Air France to Paris/Réunion only",
+        "routing_from_london": "London → Paris/Réunion → Dzaoudzi (DZA)",
+        "visa_entry": "90 days visa-free for UK passports"
+      },
+      "ocean_activities": {
+        "snorkelling_quality": "excellent",
+        "snorkelling_notes": "One of the world's largest lagoons; green turtles, Jul–Oct humpback whales.",
+        "other_attractions": "Lac Dziani, Mont Choungui."
+      },
+      "food_dining": {
+        "local_restaurant_scene": "limited",
+        "notes": "Many restaurants/trails impacted after Cyclone Chido."
+      },
+      "nut_allergy": {
+        "risk_level": "unknown",
+        "peanut_risk": "Not researched",
+        "tree_nut_risk": "Not researched",
+        "notes": "Hospital open but not all services restored post-cyclone."
+      },
+      "weather_seasons": {
+        "best_months": "May to October",
+        "avoid_months": "December to April (cyclone season)",
+        "high_season": "Jul–Oct",
+        "low_shoulder_season": "May–Jun",
+        "weather_patterns": "Cyclone risk Dec–Apr.",
+        "festivals_religious": "Not researched"
+      },
+      "safety_logistics": {
+        "safety_notes": "High degree of caution: frequent pickpocketing, bag snatching, carjacking, gang violence. Do not walk after dark. Malaria/dengue/chikungunya.",
+        "infrastructure": "Water/power outages post-Cyclone Chido; no public transport."
+      },
+      "gaps": ["Discounted on safety & cyclone recovery"]
+    },
+    {
+      "id": "bioko",
+      "name": "Bioko Island (Malabo)",
+      "country": "Equatorial Guinea",
+      "region": "West/Central Africa",
+      "rank": 20,
+      "status": "discounted",
+      "summary": "Volcanic rainforest island with black-sand Ureca beach and crater lakes, but almost no tourist infrastructure.",
+      "why_ranked": "Discounted: permits required, expensive monopoly guides (~€215/day), crime warnings, and poor medical care.",
+      "sub_destinations": [
+        { "name": "Ureca Beach", "vibe": "Remote 4x4 jungle", "notes": "Black volcanic sand, turtle nesting Nov–Feb." },
+        { "name": "Moka & Lago Biaó", "vibe": "Highland crater lake", "notes": "Research/conservation area." }
+      ],
+      "pairings": ["None recommended"],
+      "costs": {
+        "hotel_nightly": "Not researched",
+        "eating_out": "Not researched",
+        "daily_budget": "Guides ~€215/day",
+        "flights_from_london": "£774–883 return (1-stop via Paris/Frankfurt/Casablanca)",
+        "vs_zanzibar": "More expensive and much harder"
+      },
+      "alcohol_wine": {
+        "availability": "Not researched",
+        "beer_price": "Not researched",
+        "wine_price": "Not researched",
+        "good_cheap_wine": "unknown",
+        "notes": "Not researched."
+      },
+      "flights_status": {
+        "virgin_skyteam": "skyteam_partner",
+        "airlines": "Air France (SkyTeam) via Paris",
+        "gold_benefits": "SkyTeam Elite Plus on Air France",
+        "routing_from_london": "London → Paris → Malabo (SSG)",
+        "visa_entry": "Pre-arrival e-visa (~$75), Yellow Fever certificate required, permits outside Malabo."
+      },
+      "ocean_activities": {
+        "snorkelling_quality": "limited",
+        "snorkelling_notes": "No lifeguards; Arena Blanca poorly rated.",
+        "other_attractions": "Lago Biaó, Ureca turtles."
+      },
+      "food_dining": {
+        "local_restaurant_scene": "limited",
+        "notes": "No formal tourism infrastructure."
+      },
+      "nut_allergy": {
+        "risk_level": "high",
+        "peanut_risk": "Not researched",
+        "tree_nut_risk": "Not researched",
+        "notes": "US State Dept & reviewers warn of very limited emergency/medical care."
+      },
+      "weather_seasons": {
+        "best_months": "Nov–Feb (turtles, drier)",
+        "avoid_months": "Heavy rain months (mountain landslides)",
+        "high_season": "Not applicable",
+        "low_shoulder_season": "Not applicable",
+        "weather_patterns": "Heavy tropical rain; landslides.",
+        "festivals_religious": "Not researched"
+      },
+      "safety_logistics": {
+        "safety_notes": "Armed robberies and petty crime common in Malabo; authorities must be notified before leaving Malabo.",
+        "infrastructure": "Almost no tourist infrastructure."
+      },
+      "gaps": ["Discounted on infrastructure, permits, cost, and safety"]
+    },
+    {
+      "id": "aldabra",
+      "name": "Aldabra Atoll",
+      "country": "Seychelles",
+      "region": "Indian Ocean",
+      "rank": 21,
+      "status": "discounted",
+      "summary": "UNESCO raised coral atoll with ~180,000 giant tortoises — one of the most protected places on Earth.",
+      "why_ranked": "Discounted: expedition-cruise or charter only, $250/day impact fee, no hotels/airstrip, and piracy security requirements.",
+      "sub_destinations": [
+        { "name": "Aldabra Atoll", "vibe": "Strict UNESCO reserve", "notes": "No overnight land stays; sleep aboard vessel; SIF staff escort mandatory." }
+      ],
+      "pairings": ["Alternative: La Digue & Praslin (main Seychelles) for giant tortoises & beaches"],
+      "costs": {
+        "hotel_nightly": "No hotels — liveaboard/expedition cruise only",
+        "eating_out": "Included on vessel",
+        "daily_budget": "$250/person/day impact fee + expedition cruise cost",
+        "flights_from_london": "To Mahé + multi-day vessel or charter to Assumption Island",
+        "vs_zanzibar": "Orders of magnitude more expensive"
+      },
+      "alcohol_wine": {
+        "availability": "Aboard expedition vessel only",
+        "beer_price": "Vessel pricing",
+        "wine_price": "Vessel pricing",
+        "good_cheap_wine": "no",
+        "notes": "Expedition cruise."
+      },
+      "flights_status": {
+        "virgin_skyteam": "none",
+        "airlines": "Expedition operators (e.g. Ponant, SSAB Ltd) from Mahé",
+        "gold_benefits": "None on expedition",
+        "routing_from_london": "London → Mahé → Expedition vessel",
+        "visa_entry": "Prior Seychelles Islands Foundation authorisation required"
+      },
+      "ocean_activities": {
+        "snorkelling_quality": "excellent",
+        "snorkelling_notes": "Pristine lagoon & reefs; strict no-take reserve.",
+        "other_attractions": "~180,000 giant tortoises, frigatebirds."
+      },
+      "food_dining": {
+        "local_restaurant_scene": "limited",
+        "notes": "None — uninhabited reserve."
+      },
+      "nut_allergy": {
+        "risk_level": "high",
+        "peanut_risk": "Managed by cruise ship",
+        "tree_nut_risk": "Managed by cruise ship",
+        "notes": "Extreme remoteness (>1,000 km from Mahé); emergency evacuation insurance mandatory."
+      },
+      "weather_seasons": {
+        "best_months": "Expedition sailing windows (typically Nov–Apr)",
+        "avoid_months": "SE trade wind rough seas",
+        "high_season": "Expedition-dependent",
+        "low_shoulder_season": "Not applicable",
+        "weather_patterns": "Remote Indian Ocean atoll.",
+        "festivals_religious": "None"
+      },
+      "safety_logistics": {
+        "safety_notes": "SIF notes liveaboard activity has been compromised by regional piracy; security detail required.",
+        "infrastructure": "No airstrip, jetty, or hotels."
+      },
+      "gaps": ["Discounted — impractical for a standard holiday"]
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Travel Research Destinations",
+  "type": "object",
+  "required": ["meta", "destinations"],
+  "properties": {
+    "meta": {
+      "type": "object",
+      "required": ["title", "last_updated", "traveller_profile"],
+      "properties": {
+        "title": { "type": "string" },
+        "last_updated": { "type": "string" },
+        "traveller_profile": { "type": "object" }
+      }
+    },
+    "destinations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id", "name", "country", "region", "rank", "status",
+          "summary", "why_ranked", "sub_destinations", "pairings",
+          "costs", "alcohol_wine", "flights_status", "ocean_activities",
+          "food_dining", "nut_allergy", "weather_seasons", "safety_logistics", "gaps"
+        ],
+        "properties": {
+          "id": { "type": "string" },
+          "name": { "type": "string" },
+          "country": { "type": "string" },
+          "region": { "type": "string" },
+          "rank": { "type": "integer", "minimum": 1 },
+          "status": {
+            "type": "string",
+            "enum": ["top_pick", "strong", "good", "maybe", "adventurous", "needs_research", "discounted"]
+          },
+          "summary": { "type": "string" },
+          "why_ranked": { "type": "string" },
+          "sub_destinations": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["name", "vibe", "notes"],
+              "properties": {
+                "name": { "type": "string" },
+                "vibe": { "type": "string" },
+                "notes": { "type": "string" }
+              }
+            }
+          },
+          "pairings": {
+            "type": "array",
+            "items": { "type": "string" }
+          },
+          "costs": {
+            "type": "object",
+            "properties": {
+              "hotel_nightly": { "type": "string" },
+              "eating_out": { "type": "string" },
+              "daily_budget": { "type": "string" },
+              "flights_from_london": { "type": "string" },
+              "vs_zanzibar": { "type": "string" }
+            }
+          },
+          "alcohol_wine": {
+            "type": "object",
+            "properties": {
+              "availability": { "type": "string" },
+              "beer_price": { "type": "string" },
+              "wine_price": { "type": "string" },
+              "good_cheap_wine": { "type": "string", "enum": ["yes", "moderate", "no", "unknown"] },
+              "notes": { "type": "string" }
+            }
+          },
+          "flights_status": {
+            "type": "object",
+            "properties": {
+              "virgin_skyteam": { "type": "string", "enum": ["direct_virgin", "skyteam_partner", "non_alliance_partner", "none", "unknown"] },
+              "airlines": { "type": "string" },
+              "gold_benefits": { "type": "string" },
+              "routing_from_london": { "type": "string" },
+              "visa_entry": { "type": "string" }
+            }
+          },
+          "ocean_activities": {
+            "type": "object",
+            "properties": {
+              "snorkelling_quality": { "type": "string", "enum": ["excellent", "good", "moderate", "limited", "unknown"] },
+              "snorkelling_notes": { "type": "string" },
+              "other_attractions": { "type": "string" }
+            }
+          },
+          "food_dining": {
+            "type": "object",
+            "properties": {
+              "local_restaurant_scene": { "type": "string", "enum": ["strong", "moderate", "limited", "unknown"] },
+              "notes": { "type": "string" }
+            }
+          },
+          "nut_allergy": {
+            "type": "object",
+            "properties": {
+              "risk_level": { "type": "string", "enum": ["low", "moderate", "high", "unknown"] },
+              "peanut_risk": { "type": "string" },
+              "tree_nut_risk": { "type": "string" },
+              "notes": { "type": "string" }
+            }
+          },
+          "weather_seasons": {
+            "type": "object",
+            "properties": {
+              "best_months": { "type": "string" },
+              "avoid_months": { "type": "string" },
+              "high_season": { "type": "string" },
+              "low_shoulder_season": { "type": "string" },
+              "weather_patterns": { "type": "string" },
+              "festivals_religious": { "type": "string" }
+            }
+          },
+          "safety_logistics": {
+            "type": "object",
+            "properties": {
+              "safety_notes": { "type": "string" },
+              "infrastructure": { "type": "string" }
+            }
+          },
+          "gaps": {
+            "type": "array",
+            "items": { "type": "string" }
+          }
+        }
+      }
+    }
+  }
+}
