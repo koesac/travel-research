@@ -47,10 +47,7 @@
               }
             }
           },
-          "pairings": {
-            "type": "array",
-            "items": { "type": "string" }
-          },
+          "pairings": { "type": "array", "items": { "type": "string" } },
           "costs": {
             "type": "object",
             "properties": {
@@ -77,6 +74,9 @@
               "virgin_skyteam": { "type": "string", "enum": ["direct_virgin", "skyteam_partner", "non_alliance_partner", "none", "unknown"] },
               "airlines": { "type": "string" },
               "gold_benefits": { "type": "string" },
+              "flight_stops": { "type": "string", "enum": ["direct", "1_stop", "2_plus_stops", "unknown"] },
+              "travel_time_from_london": { "type": "string" },
+              "onward_transfer": { "type": "string" },
               "routing_from_london": { "type": "string" },
               "visa_entry": { "type": "string" }
             }
@@ -123,10 +123,7 @@
               "infrastructure": { "type": "string" }
             }
           },
-          "gaps": {
-            "type": "array",
-            "items": { "type": "string" }
-          }
+          "gaps": { "type": "array", "items": { "type": "string" } }
         }
       }
     }

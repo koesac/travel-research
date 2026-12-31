@@ -8,6 +8,7 @@
       "allergy": "Severe peanut AND tree nut allergy",
       "loved_benchmarks": ["Zanzibar (Jambiani + Stone Town)", "Azores (São Miguel)"],
       "priorities": [
+        "Direct or 1-stop flight from London (onward ferry/short hop OK)",
         "Lower total cost & cheaper hotels than Zanzibar",
         "Warm local culture & non-hotel restaurant scene",
         "Easy, affordable alcohol & good cheap wine",
@@ -51,9 +52,12 @@
       },
       "flights_status": {
         "virgin_skyteam": "none",
-        "airlines": "TAP Air Portugal / SATA Azores Airlines / Ryanair / BA (via Lisbon or direct seasonal)",
+        "airlines": "TAP Air Portugal / SATA Azores Airlines / Ryanair / BA",
         "gold_benefits": "No Virgin/SkyTeam coverage",
-        "routing_from_london": "London to Ponta Delgada or Lisbon + onward SATA flight / ferry",
+        "flight_stops": "1_stop",
+        "travel_time_from_london": "~6–8h (via Lisbon or Ponta Delgada)",
+        "onward_transfer": "Short SATA hop (~45m–1h40) or 30m ferry between Pico/Faial/São Jorge",
+        "routing_from_london": "London → Lisbon (or direct seasonal to PDL) → Terceira/Pico/Flores",
         "visa_entry": "Visa-free for UK passports (Schengen 90/180 days)"
       },
       "ocean_activities": {
@@ -97,7 +101,7 @@
       "rank": 2,
       "status": "top_pick",
       "summary": "Lush volcanic peaks, levada walks, natural lava pools, cheap Portuguese wine, and warmer/sunnier weather than the Azores.",
-      "why_ranked": "Very affordable local dining and supermarket wine (€1.60–€10), great walking, and manageable EU allergen standards.",
+      "why_ranked": "Direct 3h45 flight from London, very affordable local dining and supermarket wine (€1.60–€10), great walking, and manageable EU allergen standards.",
       "sub_destinations": [
         { "name": "Funchal", "vibe": "Historic city + food/wine", "notes": "Widest restaurant choice, Blandy's Wine Lodge, markets; pricier on the waterfront." },
         { "name": "Porto Moniz / North Coast", "vibe": "Wild + lava pools", "notes": "Natural volcanic swimming pools, dramatic cliffs, quieter villages." },
@@ -120,9 +124,12 @@
       },
       "flights_status": {
         "virgin_skyteam": "none",
-        "airlines": "BA, easyJet, Jet2, TAP (no Virgin/SkyTeam direct)",
+        "airlines": "BA, easyJet, Jet2, TAP",
         "gold_benefits": "No Virgin/SkyTeam coverage",
-        "routing_from_london": "Direct from London airports",
+        "flight_stops": "direct",
+        "travel_time_from_london": "~3h45 direct",
+        "onward_transfer": "Short road transfer from FNC (optional ferry to Porto Santo)",
+        "routing_from_london": "Direct from London airports to Funchal (FNC)",
         "visa_entry": "Visa-free for UK passports (Schengen 90/180 days)"
       },
       "ocean_activities": {
@@ -192,7 +199,10 @@
         "virgin_skyteam": "none",
         "airlines": "TUI (direct to Sal/Boa Vista), TAP via Lisbon to São Vicente",
         "gold_benefits": "No Virgin/SkyTeam coverage",
-        "routing_from_london": "Direct to Sal/Boa Vista or 1-stop via Lisbon to Mindelo",
+        "flight_stops": "1_stop",
+        "travel_time_from_london": "~6h direct (Sal/Boa Vista) or ~8–10h 1-stop via Lisbon (São Vicente)",
+        "onward_transfer": "1h reliable ferry (~€15) from Mindelo to Santo Antão",
+        "routing_from_london": "Direct to Sal/Boa Vista or 1-stop via Lisbon to Mindelo (VXE)",
         "visa_entry": "Not researched (check current UK airport security tax / visa-free rules)"
       },
       "ocean_activities": {
@@ -261,6 +271,9 @@
         "virgin_skyteam": "direct_virgin",
         "airlines": "Virgin Atlantic (LHR–DEL/BOM/BLR) + IndiGo partner (earn Virgin Points only) to Port Blair",
         "gold_benefits": "Full Virgin Gold perks (Clubhouse, priority, extra bag) on UK–India leg",
+        "flight_stops": "1_stop",
+        "travel_time_from_london": "~15–18h total (9–10h direct to India + 2.5–3.5h domestic)",
+        "onward_transfer": "1.5–2h ferry Port Blair → Havelock, 1h ferry Havelock → Neil",
         "routing_from_london": "London → Delhi/Mumbai/Bengaluru → Port Blair → Ferry to Havelock/Neil",
         "visa_entry": "Indian e-Visa required; 30-day island stay permit on arrival (RAP waived for main islands until 31 Dec 2027 — verify UK rules)."
       },
@@ -329,7 +342,10 @@
         "virgin_skyteam": "skyteam_partner",
         "airlines": "Kenya Airways (SkyTeam) to Nairobi/Zanzibar + Auric Air / Coastal / Air Tanzania to PMA",
         "gold_benefits": "SkyTeam Elite Plus on Kenya Airways leg (verify KQ routing)",
-        "routing_from_london": "London → Nairobi or Dar/Zanzibar → 25–40 min flight (or 2h ferry) to Pemba",
+        "flight_stops": "2_plus_stops",
+        "travel_time_from_london": "~14–17h total (via Nairobi/Doha/Dar + light aircraft)",
+        "onward_transfer": "25–40m flight from ZNZ (or 1h10 from DAR), or 2h fast ferry from Stone Town",
+        "routing_from_london": "London → Nairobi or Dar/Zanzibar → Pemba (PMA)",
         "visa_entry": "Tanzania visa required for UK passports"
       },
       "ocean_activities": {
@@ -398,6 +414,9 @@
         "virgin_skyteam": "skyteam_partner",
         "airlines": "Garuda Indonesia + KLM (SkyTeam)",
         "gold_benefits": "SkyTeam Elite Plus lounges, priority, extra bag on KLM/Garuda",
+        "flight_stops": "2_plus_stops",
+        "travel_time_from_london": "~18–22h+ (2 stops via AMS/SIN/CGK/DPS)",
+        "onward_transfer": "1–1.5h domestic flight from Bali/Jakarta to Lombok/Labuan Bajo + fast boat to Gilis",
         "routing_from_london": "London → Amsterdam (KLM) → Jakarta/Bali (Garuda) → Lombok/Flores",
         "visa_entry": "Not researched (check UK Visa on Arrival / e-VOA)"
       },
@@ -442,7 +461,7 @@
       "rank": 7,
       "status": "maybe",
       "summary": "Very cheap coastal towns and food, 45-day UK visa-free entry, and SkyTeam Vietnam Airlines direct/partner links.",
-      "why_ranked": "Great value and SkyTeam coverage, but peanut garnishes/oils raise allergy risk and wine/snorkelling details are still unverified.",
+      "why_ranked": "Direct LHR–Vietnam SkyTeam flights and great value, but peanut garnishes/oils raise allergy risk and wine/snorkelling details are still unverified.",
       "sub_destinations": [
         { "name": "Quy Nhon & Phu Yen", "vibe": "Quiet coast", "notes": "120 km of near-empty beaches; simple rooms 150k–400k VND; Ky Co beach ~$15/night." },
         { "name": "An Bang Beach (Hoi An)", "vibe": "Beach + historic town", "notes": "Quiet beach 10–15 mins from Hoi An old town." },
@@ -467,6 +486,9 @@
         "virgin_skyteam": "skyteam_partner",
         "airlines": "Vietnam Airlines (SkyTeam)",
         "gold_benefits": "SkyTeam Elite Plus lounges, priority, extra bag on Vietnam Airlines",
+        "flight_stops": "direct",
+        "travel_time_from_london": "~12–13h direct to HAN/SGN (+ 1h domestic hop)",
+        "onward_transfer": "1h domestic flight to Da Nang (Hoi An), Quy Nhon, or Phu Quoc",
         "routing_from_london": "Direct LHR to Hanoi or Ho Chi Minh City + short domestic flight",
         "visa_entry": "UK passports 45 days visa-free (valid until 14 March 2028); 6 months passport validity + 2 blank pages."
       },
@@ -536,7 +558,10 @@
         "virgin_skyteam": "skyteam_partner",
         "airlines": "Kenya Airways (SkyTeam) via Nairobi to Moroni (HAH)",
         "gold_benefits": "SkyTeam Elite Plus on Kenya Airways leg",
-        "routing_from_london": "London → Nairobi → Moroni (thin schedules; missed connection can cost a day)",
+        "flight_stops": "1_stop",
+        "travel_time_from_london": "~13–16h (1 stop via Nairobi/Addis; thin schedules)",
+        "onward_transfer": "19-seat inter-island flights (AB Aviation / R'Komor) to Mohéli/Anjouan — avoid boats",
+        "routing_from_london": "London → Nairobi → Moroni (HAH)",
         "visa_entry": "UK visa on arrival (€30 cash in EUR/USD, up to 45 days; 6 months passport validity)."
       },
       "ocean_activities": {
@@ -580,7 +605,7 @@
       "rank": 9,
       "status": "good",
       "summary": "Easy winter-sun west coast (Penang heritage & food + Langkawi beaches) or summer east-coast islands, very affordable.",
-      "why_ranked": "Easy, cheap, and great food, but no Virgin/SkyTeam direct partner, alcohol is taxed on mainland (though duty-free on Langkawi), and peanut/satay allergy risk needs checking.",
+      "why_ranked": "Easy, cheap, and great food, with 1-stop KLM SkyTeam to KUL, though alcohol is taxed on mainland (duty-free on Langkawi) and peanut/satay allergy risk is high.",
       "sub_destinations": [
         { "name": "Penang (George Town)", "vibe": "Heritage city + food", "notes": "UNESCO colonial architecture, temples, legendary street food (~RM120–160/day)." },
         { "name": "Langkawi", "vibe": "Beach island + duty-free", "notes": "Muslim Malay majority, Tanjung Rhu quiet beach, RM150–280/day thrifty." },
@@ -603,8 +628,11 @@
       },
       "flights_status": {
         "virgin_skyteam": "skyteam_partner",
-        "airlines": "KLM (SkyTeam) via Amsterdam to Kuala Lumpur (verify current schedule)",
+        "airlines": "KLM (SkyTeam) via Amsterdam to Kuala Lumpur (or direct BA/MAS)",
         "gold_benefits": "SkyTeam Elite Plus on KLM leg",
+        "flight_stops": "1_stop",
+        "travel_time_from_london": "~13h direct to KUL (or ~15–16h 1-stop KLM)",
+        "onward_transfer": "1h domestic flight KUL → Penang/Langkawi (or boat for Perhentians)",
         "routing_from_london": "London → Kuala Lumpur → short hop to Penang/Langkawi",
         "visa_entry": "Not researched (typically 90 days visa-free for UK passports — verify MDAC)"
       },
@@ -649,7 +677,7 @@
       "rank": 10,
       "status": "good",
       "summary": "Dramatic volcanic cirques, roadless Mafate hiking, French/Creole culture, and easy European infrastructure — weaker on beaches.",
-      "why_ranked": "Great for your walking side with French wine and Air France SkyTeam access, but limited beaches/swimming rules.",
+      "why_ranked": "Great for your walking side with French wine and 1-stop Air France SkyTeam access, but limited beaches/swimming rules.",
       "sub_destinations": [
         { "name": "West Coast (Saint-Gilles / Saint-Leu)", "vibe": "Lagoon + sunsets", "notes": "Easiest base; swimming only in lagoon/designated zones due to sharks." },
         { "name": "Cirque de Mafate / Cilaos / Salazie", "vibe": "Mountain hiking", "notes": "Mafate is roadless (foot-only, gîtes); Cilaos has thermal springs & Piton des Neiges." },
@@ -674,6 +702,9 @@
         "virgin_skyteam": "skyteam_partner",
         "airlines": "Air France (SkyTeam) via Paris CDG/ORY",
         "gold_benefits": "Full Virgin Gold / SkyTeam Elite Plus perks on Air France (lounge, priority, extra bag, 60% tier bonus)",
+        "flight_stops": "1_stop",
+        "travel_time_from_london": "~14–16h (1 stop via Paris)",
+        "onward_transfer": "Hire car from Saint-Denis (RUN)",
         "routing_from_london": "London → Paris → Saint-Denis (RUN)",
         "visa_entry": "Verify UK passport rules (French overseas department, non-Schengen; usually 90 days visa-free)."
       },
@@ -717,7 +748,7 @@
       "rank": 11,
       "status": "maybe",
       "summary": "Quiet mainland-Tanzania island famous for snorkelling with whale sharks (Oct–Feb) and sheltered Chole Bay diving.",
-      "why_ranked": "Amazing marine wildlife, but mangrove-heavy beaches, lodge-centric dining, and unresearched costs/wine/allergy.",
+      "why_ranked": "Amazing marine wildlife, but 2-stop journey, mangrove-heavy beaches, lodge-centric dining, and unresearched costs/wine/allergy.",
       "sub_destinations": [
         { "name": "Kilindoni", "vibe": "Whale shark hub + airstrip", "notes": "Shallow bay where whale sharks feed close to shore (Nov–Jan core, 80–90% success)." },
         { "name": "Chole Bay / Chole Mjini / Juani", "vibe": "Marine park + ruins", "notes": "Sheltered diving, 19th-century ruins, Kua Shirazi ruins, turtle nesting." },
@@ -742,6 +773,9 @@
         "virgin_skyteam": "skyteam_partner",
         "airlines": "KLM or Kenya Airways (SkyTeam) to Dar es Salaam + light aircraft to MFA",
         "gold_benefits": "SkyTeam Elite Plus on KLM/KQ leg",
+        "flight_stops": "2_plus_stops",
+        "travel_time_from_london": "~15–18h (via hub + Dar es Salaam)",
+        "onward_transfer": "30–45m light aircraft from Dar es Salaam to Kilindoni (MFA)",
         "routing_from_london": "London → Amsterdam/Nairobi → Dar es Salaam → Mafia (30–45m)",
         "visa_entry": "Tanzania visa required"
       },
@@ -785,7 +819,7 @@
       "rank": 12,
       "status": "maybe",
       "summary": "Very friendly people, cheap hotels and food, volcanoes and sandbars on quiet islands like Camiguin and Siquijor.",
-      "why_ranked": "Great value on the ground and 30-day visa-free entry, but long multi-leg journey, no Virgin/SkyTeam direct, and peanut stews/allergy risk.",
+      "why_ranked": "Great value on the ground and 30-day visa-free entry, but long 2-stop + ferry journey and peanut stews/allergy risk.",
       "sub_destinations": [
         { "name": "Camiguin", "vibe": "Volcanoes + quiet", "notes": "7 volcanoes, hot springs, sandbar, sunken cemetery; airport & ring road; FCDO exception in Mindanao." },
         { "name": "Siquijor", "vibe": "Waterfalls + snorkelling", "notes": "Easy ferry from Dumaguete/Bohol/Cebu; busier with backpackers; treehouses ~€30/night." },
@@ -810,6 +844,9 @@
         "virgin_skyteam": "skyteam_partner",
         "airlines": "KLM / Korean Air / China Airlines (SkyTeam) to Manila/Cebu",
         "gold_benefits": "SkyTeam Elite Plus on partner long-haul legs",
+        "flight_stops": "2_plus_stops",
+        "travel_time_from_london": "~17–22h+ (1 stop to Manila/Cebu + domestic flight/ferry)",
+        "onward_transfer": "Domestic flight to Cebu/Camiguin or ferry to Siquijor",
         "routing_from_london": "Long haul via Europe/Asia/Gulf to Manila or Cebu + domestic flight/ferry",
         "visa_entry": "30 days visa-free for UK passports; free eTravel registration within 72h; onward ticket required."
       },
@@ -854,7 +891,7 @@
       "rank": 13,
       "status": "maybe",
       "summary": "700-year-old UNESCO Swahili Old Town with carved doors, donkeys, and dhows — nearest cultural match to Stone Town/Zanzibar.",
-      "why_ranked": "Incredible Swahili culture and Kenya Airways SkyTeam access, but FCDO restricts travel to Lamu & Manda islands only and costs/wine/allergy are unresearched.",
+      "why_ranked": "Incredible Swahili culture and 1-stop Kenya Airways SkyTeam access, but FCDO restricts travel to Lamu & Manda islands only and costs/wine/allergy are unresearched.",
       "sub_destinations": [
         { "name": "Shela Village", "vibe": "Beach + boutique", "notes": "Long beach, dhow sailing, boutique guesthouses." },
         { "name": "Lamu Old Town", "vibe": "UNESCO heritage", "notes": "Car-free Swahili stone town." },
@@ -879,6 +916,9 @@
         "virgin_skyteam": "skyteam_partner",
         "airlines": "Kenya Airways (SkyTeam) direct LHR–Nairobi",
         "gold_benefits": "SkyTeam Elite Plus on Kenya Airways",
+        "flight_stops": "1_stop",
+        "travel_time_from_london": "~12–14h (8.5h direct to Nairobi + 1h15 domestic)",
+        "onward_transfer": "10–15m boat from Manda airstrip to Lamu/Shela",
         "routing_from_london": "London → Nairobi → Manda airstrip (LAU)",
         "visa_entry": "Kenya eTA required"
       },
@@ -947,6 +987,9 @@
         "virgin_skyteam": "none",
         "airlines": "TAP Air Portugal / STP Airways via Lisbon",
         "gold_benefits": "No Virgin/SkyTeam coverage",
+        "flight_stops": "1_stop",
+        "travel_time_from_london": "~21–48h (long layover via Lisbon)",
+        "onward_transfer": "45m flight (~€165) on STP Airways to Príncipe (daily except Sun)",
         "routing_from_london": "London → Lisbon → São Tomé (TMS)",
         "visa_entry": "Check current UK visa rules (many visitors need pre-arrival visa/e-visa)."
       },
@@ -991,7 +1034,7 @@
       "rank": 15,
       "status": "needs_research",
       "summary": "Community-focused, slow-paced bohemian escape on Jamaica's south coast, with direct Virgin Atlantic flights from London.",
-      "why_ranked": "Direct Virgin Atlantic Gold flights and great vibe, but only briefly researched so far — needs cost, wine, snorkelling, and allergy checks.",
+      "why_ranked": "Direct 9.5–10h Virgin Atlantic Gold flight and great vibe, but only briefly researched so far — needs cost, wine, snorkelling, and allergy checks.",
       "sub_destinations": [
         { "name": "Treasure Beach", "vibe": "Community + bohemian", "notes": "Black sand beaches, Jakes Hotel (reopened 2026), anti-resort feel." }
       ],
@@ -1014,7 +1057,10 @@
         "virgin_skyteam": "direct_virgin",
         "airlines": "Virgin Atlantic direct from London Heathrow",
         "gold_benefits": "Full Virgin Atlantic Gold benefits (Clubhouse, priority, extra bag)",
-        "routing_from_london": "Direct LHR → Montego Bay (MBJ) + ~2.5h transfer to Treasure Beach",
+        "flight_stops": "direct",
+        "travel_time_from_london": "~9.5–10h direct",
+        "onward_transfer": "~2.5h road transfer from Montego Bay (MBJ) to Treasure Beach",
+        "routing_from_london": "Direct LHR → Montego Bay (MBJ)",
         "visa_entry": "Not researched (typically visa-free for UK passports)"
       },
       "ocean_activities": {
@@ -1058,7 +1104,7 @@
       "rank": 16,
       "status": "needs_research",
       "summary": "Relaxed island life, unhurried east-coast beaches, wildlife safaris, and cultural triangle.",
-      "why_ranked": "Strong beach + safari/culture pairing potential, but only briefly researched so far.",
+      "why_ranked": "Direct 11h flight and strong beach + safari/culture pairing potential, but only briefly researched so far.",
       "sub_destinations": [
         { "name": "Kalpitiya", "vibe": "Relaxed + wind sports", "notes": "Tipped for 2027; dolphins, lagoon." },
         { "name": "East Coast (Trincomalee / Passikudah / Arugam Bay)", "vibe": "Peaceful + unhurried", "notes": "Best in summer (May–Sep)." }
@@ -1080,8 +1126,11 @@
       },
       "flights_status": {
         "virgin_skyteam": "none",
-        "airlines": "SriLankan Airlines / Qatar / Emirates (or Virgin to India + short hop)",
+        "airlines": "SriLankan Airlines (direct) / Qatar / Emirates (or Virgin to India + short hop)",
         "gold_benefits": "Only if connecting via Virgin to India",
+        "flight_stops": "direct",
+        "travel_time_from_london": "~10.5–11h direct to Colombo (or ~14h 1-stop)",
+        "onward_transfer": "3–6h private driver / scenic train to Kalpitiya or East Coast",
         "routing_from_london": "Direct or 1-stop to Colombo (CMB)",
         "visa_entry": "Sri Lanka ETA required"
       },
@@ -1149,6 +1198,9 @@
         "virgin_skyteam": "skyteam_partner",
         "airlines": "Air France / Kenya Airways (SkyTeam)",
         "gold_benefits": "SkyTeam Elite Plus",
+        "flight_stops": "1_stop",
+        "travel_time_from_london": "~14–16h (1 stop via Paris/Nairobi)",
+        "onward_transfer": "Domestic flight or boat to Nosy Be",
         "routing_from_london": "London → Paris/Nairobi → Antananarivo or Nosy Be",
         "visa_entry": "Tourist visa required"
       },
@@ -1213,6 +1265,9 @@
         "virgin_skyteam": "direct_virgin",
         "airlines": "Virgin Atlantic LHR–Johannesburg + Airlink/LAM to VNX",
         "gold_benefits": "Full Virgin Gold on LHR–JNB leg",
+        "flight_stops": "1_stop",
+        "travel_time_from_london": "~15–17h (11h direct to JNB + 1.5h to VNX)",
+        "onward_transfer": "30–60m boat or 10–15m helicopter to islands",
         "routing_from_london": "London → Johannesburg → Vilankulo (VNX) → boat/heli",
         "visa_entry": "UK eTA required online at least 5 working days before travel; 6 months validity + 2 blank pages."
       },
@@ -1277,6 +1332,9 @@
         "virgin_skyteam": "unknown",
         "airlines": "Air Austral / Corsair via Paris or Réunion",
         "gold_benefits": "Air France to Paris/Réunion only",
+        "flight_stops": "1_stop",
+        "travel_time_from_london": "~14–18h (via Paris or Réunion)",
+        "onward_transfer": "Short barge ferry from Petite-Terre (airport) to Grande-Terre",
         "routing_from_london": "London → Paris/Réunion → Dzaoudzi (DZA)",
         "visa_entry": "90 days visa-free for UK passports"
       },
@@ -1341,6 +1399,9 @@
         "virgin_skyteam": "skyteam_partner",
         "airlines": "Air France (SkyTeam) via Paris",
         "gold_benefits": "SkyTeam Elite Plus on Air France",
+        "flight_stops": "1_stop",
+        "travel_time_from_london": "~10–13h (1 stop via Paris/Frankfurt/Casablanca)",
+        "onward_transfer": "4x4 with permit/guide outside Malabo",
         "routing_from_london": "London → Paris → Malabo (SSG)",
         "visa_entry": "Pre-arrival e-visa (~$75), Yellow Fever certificate required, permits outside Malabo."
       },
@@ -1404,6 +1465,9 @@
         "virgin_skyteam": "none",
         "airlines": "Expedition operators (e.g. Ponant, SSAB Ltd) from Mahé",
         "gold_benefits": "None on expedition",
+        "flight_stops": "2_plus_stops",
+        "travel_time_from_london": "Multi-day expedition (flight to Mahé + days at sea or charter)",
+        "onward_transfer": "Liveaboard vessel from Mahé or charter to Assumption Island + 45 km boat",
         "routing_from_london": "London → Mahé → Expedition vessel",
         "visa_entry": "Prior Seychelles Islands Foundation authorisation required"
       },

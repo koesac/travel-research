@@ -5,6 +5,7 @@ Use this file whenever adding destinations, filling research gaps, or updating r
 ## 1. Traveller Profile & Hard Constraints
 
 - **Origin:** London, UK (LHR / LGW).
+- **Travel time & stops:** Prefer **direct or 1-stop flights** from London. An additional short domestic flight, light aircraft hop, or ferry to reach the final island/base is fine, as long as the total door-to-door journey is reasonable. Always record `travel_time_from_london`, `flight_stops`, and `onward_transfer`.
 - **Party:** Married couple (late 30s), enjoys long walks, beaches, countryside, local culture, and independent exploration.
 - **Reference trips loved:**
   - **Zanzibar (Dec 2026):** Based in **Jambiani** (loved the warm people, Swahili culture, unbuilt/less touristy feel, quiet beaches) + Stone Town. *Note:* Jambiani is very different from Nungwi — always break destinations down into **micro-destinations / sub-regions**.

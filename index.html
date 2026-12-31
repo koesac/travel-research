@@ -12,7 +12,7 @@
       <div>
         <p class="eyebrow">Travel Research Hub</p>
         <h1>2027+ Destination Shortlist</h1>
-        <p class="subtitle">Structured comparison built around Virgin Atlantic Gold, peanut &amp; tree nut safety, cheap wine, local restaurants, snorkelling, and beach + activity pairings.</p>
+        <p class="subtitle">Structured comparison built around direct/1-stop travel from London, Virgin Atlantic Gold, peanut &amp; tree nut safety, cheap wine, local restaurants, snorkelling, and beach + activity pairings.</p>
       </div>
       <div class="meta-box" id="metaBox"></div>
     </div>
@@ -33,6 +33,12 @@
         <option value="adventurous">Adventurous</option>
         <option value="needs_research">Needs Research</option>
         <option value="discounted">Discounted</option>
+      </select>
+      <select id="stopsFilter">
+        <option value="all">Stops: Any</option>
+        <option value="direct_1">Direct or 1 stop</option>
+        <option value="direct">Direct only</option>
+        <option value="2_plus_stops">2+ stops</option>
       </select>
       <select id="wineFilter">
         <option value="all">Wine: Any</option>
@@ -60,6 +66,7 @@
             <th data-sort="rank">#</th>
             <th data-sort="name">Destination</th>
             <th data-sort="status">Status</th>
+            <th>From London (Time &amp; Stops)</th>
             <th>Costs (Hotels / Food)</th>
             <th>Wine &amp; Alcohol</th>
             <th>Virgin / SkyTeam</th>

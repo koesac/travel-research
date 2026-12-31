@@ -20,6 +20,13 @@ const SKYTEAM_LABELS = {
   unknown: 'Unknown'
 };
 
+const STOPS_LABELS = {
+  direct: 'Direct',
+  '1_stop': '1 stop',
+  '2_plus_stops': '2+ stops',
+  unknown: 'Unknown'
+};
+
 async function init() {
   const res = await fetch('data/destinations.json');
   DATA = await res.json();
@@ -56,6 +63,7 @@ function renderStats() {
 function getFiltered() {
   const q = document.getElementById('searchInput').value.trim().toLowerCase();
   const status = document.getElementById('statusFilter').value;
+  const stops = document.getElementById('stopsFilter').value;
   const wine = document.getElementById('wineFilter').value;
   const sky = document.getElementById('skyteamFilter').value;
   const allergy = document.getElementById('allergyFilter').value;
@@ -63,6 +71,9 @@ function getFiltered() {
   return DATA.destinations.filter(d => {
     if (status === 'active' && d.status === 'discounted') return false;
     if (status !== 'all' && status !== 'active' && d.status !== status) return false;
+    if (stops === 'direct_1' && !['direct', '1_stop'].includes(d.flights_status.flight_stops)) return false;
+    if (stops === 'direct' && d.flights_status.flight_stops !== 'direct') return false;
+    if (stops === '2_plus_stops' && d.flights_status.flight_stops !== '2_plus_stops') return false;
     if (wine !== 'all' && d.alcohol_wine.good_cheap_wine !== wine) return false;
     if (sky === 'covered' && !['direct_virgin', 'skyteam_partner'].includes(d.flights_status.virgin_skyteam)) return false;
     if (sky === 'none' && ['direct_virgin', 'skyteam_partner'].includes(d.flights_status.virgin_skyteam)) return false;
@@ -99,6 +110,10 @@ function renderTable() {
         <div class="dest-region">${d.country} &middot; ${d.region}</div>
       </td>
       <td><span class="badge b-${d.status}">${STATUS_LABELS[d.status] || d.status}</span></td>
+      <td>
+        <span class="${pillClass(d.flights_status.flight_stops, ['direct'], ['2_plus_stops'])}">${STOPS_LABELS[d.flights_status.flight_stops] || 'Unknown'}</span><br>
+        <span class="dest-region">${d.flights_status.travel_time_from_london || 'Not researched'}</span>
+      </td>
       <td>${d.costs.hotel_nightly}</td>
       <td><span class="${pillClass(d.alcohol_wine.good_cheap_wine, ['yes'], ['no'])}">${d.alcohol_wine.good_cheap_wine.toUpperCase()}</span><br><span class="dest-region">${d.alcohol_wine.wine_price}</span></td>
       <td><span class="${pillClass(d.flights_status.virgin_skyteam, ['direct_virgin', 'skyteam_partner'], [])}">${SKYTEAM_LABELS[d.flights_status.virgin_skyteam]}</span></td>
@@ -152,6 +167,20 @@ function openDrawer(id) {
     </div>
 
     <div class="detail-section">
+      <h3>Virgin Atlantic Gold &amp; Travel from London</h3>
+      <dl class="kv">
+        <dt>Stops</dt><dd>${STOPS_LABELS[d.flights_status.flight_stops] || 'Unknown'}</dd>
+        <dt>Avg travel time</dt><dd>${d.flights_status.travel_time_from_london || 'Not researched'}</dd>
+        <dt>Onward transfer</dt><dd>${d.flights_status.onward_transfer || 'Not researched'}</dd>
+        <dt>Alliance</dt><dd>${SKYTEAM_LABELS[d.flights_status.virgin_skyteam]} (${d.flights_status.airlines})</dd>
+        <dt>Gold benefits</dt><dd>${d.flights_status.gold_benefits}</dd>
+        <dt>Routing</dt><dd>${d.flights_status.routing_from_london}</dd>
+        <dt>Flights cost</dt><dd>${d.costs.flights_from_london}</dd>
+        <dt>Visa &amp; entry</dt><dd>${d.flights_status.visa_entry}</dd>
+      </dl>
+    </div>
+
+    <div class="detail-section">
       <h3>Costs &amp; Dining</h3>
       <dl class="kv">
         <dt>Hotels (nightly)</dt><dd>${d.costs.hotel_nightly}</dd>
@@ -170,17 +199,6 @@ function openDrawer(id) {
         <dt>Beer price</dt><dd>${d.alcohol_wine.beer_price}</dd>
         <dt>Wine price</dt><dd>${d.alcohol_wine.wine_price}</dd>
         <dt>Notes</dt><dd>${d.alcohol_wine.notes}</dd>
-      </dl>
-    </div>
-
-    <div class="detail-section">
-      <h3>Virgin Atlantic Gold &amp; Flights</h3>
-      <dl class="kv">
-        <dt>Alliance</dt><dd>${SKYTEAM_LABELS[d.flights_status.virgin_skyteam]} (${d.flights_status.airlines})</dd>
-        <dt>Gold benefits</dt><dd>${d.flights_status.gold_benefits}</dd>
-        <dt>Routing</dt><dd>${d.flights_status.routing_from_london}</dd>
-        <dt>Flights cost</dt><dd>${d.costs.flights_from_london}</dd>
-        <dt>Visa &amp; entry</dt><dd>${d.flights_status.visa_entry}</dd>
       </dl>
     </div>
 
@@ -238,7 +256,7 @@ function closeDrawer() {
 }
 
 function bindEvents() {
-  ['searchInput', 'statusFilter', 'wineFilter', 'skyteamFilter', 'allergyFilter'].forEach(id => {
+  ['searchInput', 'statusFilter', 'stopsFilter', 'wineFilter', 'skyteamFilter', 'allergyFilter'].forEach(id => {
     document.getElementById(id).addEventListener('input', renderTable);
     document.getElementById(id).addEventListener('change', renderTable);
   });
