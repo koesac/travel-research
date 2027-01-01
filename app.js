@@ -73,6 +73,11 @@ const NUT_LABELS = {
   unknown: 'Nuts ?'
 };
 
+function shortTime(str) {
+  if (!str) return '';
+  return str.replace(/\s*\(.*?\)/g, '').replace(/\s+direct.*$/i, '').replace(/\s+total$/i, '').trim();
+}
+
 async function init() {
   const res = await fetch('data/destinations.json');
   DATA = await res.json();
@@ -165,14 +170,14 @@ function render() {
         </td>
         <td><span class="badge b-${d.status}">${STATUS_LABELS[d.status] || d.status}</span></td>
         <td>
-          <span class="tag ${stopsTone}">${ICONS.plane}${STOPS_LABELS[d.flights_status.flight_stops]}</span>
-          <div class="dest-region" style="margin-top:3px">${d.flights_status.travel_time_from_london || ''}</div>
+          <span class="tag ${stopsTone}">${ICONS.plane}<span class="tag-text">${STOPS_LABELS[d.flights_status.flight_stops]}</span></span>
+          <div class="dest-region" style="margin-top:3px">${shortTime(d.flights_status.travel_time_from_london)}</div>
         </td>
         <td>${d.costs.hotel_nightly}</td>
-        <td><span class="tag ${wineTone}">${ICONS.wine}${WINE_LABELS[d.alcohol_wine.good_cheap_wine]}</span></td>
-        <td><span class="tag ${skyTone}">${ICONS.star}${SKYTEAM_LABELS[d.flights_status.virgin_skyteam]}</span></td>
-        <td><span class="tag ${snorkTone}">${ICONS.waves}${d.ocean_activities.snorkelling_quality}</span></td>
-        <td><span class="tag ${nutTone}">${ICONS.shield}${NUT_LABELS[d.nut_allergy.risk_level]}</span></td>
+        <td><span class="tag ${wineTone}">${ICONS.wine}<span class="tag-text">${WINE_LABELS[d.alcohol_wine.good_cheap_wine]}</span></span></td>
+        <td><span class="tag ${skyTone}">${ICONS.star}<span class="tag-text">${SKYTEAM_LABELS[d.flights_status.virgin_skyteam]}</span></span></td>
+        <td><span class="tag ${snorkTone}">${ICONS.waves}<span class="tag-text">${d.ocean_activities.snorkelling_quality}</span></span></td>
+        <td><span class="tag ${nutTone}">${ICONS.shield}<span class="tag-text">${NUT_LABELS[d.nut_allergy.risk_level]}</span></span></td>
         <td>${d.weather_seasons.best_months}</td>
         <td><span class="rank-num">${d.gaps.length}</span></td>
       </tr>
@@ -188,6 +193,7 @@ function render() {
     const skyTone = tagTone(d.flights_status.virgin_skyteam, ['direct_virgin'], [], ['skyteam_partner']);
     const snorkTone = tagTone(d.ocean_activities.snorkelling_quality, ['excellent'], ['limited'], ['good']);
     const nutTone = tagTone(d.nut_allergy.risk_level, ['low'], ['high']);
+    const st = shortTime(d.flights_status.travel_time_from_london);
 
     return `
       <article class="dest-card ${d.status === 'discounted' ? 'is-discounted' : ''}" data-id="${d.id}">
@@ -203,11 +209,11 @@ function render() {
         </div>
 
         <div class="card-tags">
-          <span class="tag ${stopsTone}">${ICONS.plane}${STOPS_LABELS[d.flights_status.flight_stops]} · ${d.flights_status.travel_time_from_london}</span>
-          <span class="tag ${wineTone}">${ICONS.wine}${WINE_LABELS[d.alcohol_wine.good_cheap_wine]}</span>
-          <span class="tag ${skyTone}">${ICONS.star}${SKYTEAM_LABELS[d.flights_status.virgin_skyteam]}</span>
-          <span class="tag ${snorkTone}">${ICONS.waves}${d.ocean_activities.snorkelling_quality}</span>
-          <span class="tag ${nutTone}">${ICONS.shield}${NUT_LABELS[d.nut_allergy.risk_level]}</span>
+          <span class="tag ${stopsTone}">${ICONS.plane}<span class="tag-text">${STOPS_LABELS[d.flights_status.flight_stops]}${st ? ' · ' + st : ''}</span></span>
+          <span class="tag ${wineTone}">${ICONS.wine}<span class="tag-text">${WINE_LABELS[d.alcohol_wine.good_cheap_wine]}</span></span>
+          <span class="tag ${skyTone}">${ICONS.star}<span class="tag-text">${SKYTEAM_LABELS[d.flights_status.virgin_skyteam]}</span></span>
+          <span class="tag ${snorkTone}">${ICONS.waves}<span class="tag-text">${d.ocean_activities.snorkelling_quality}</span></span>
+          <span class="tag ${nutTone}">${ICONS.shield}<span class="tag-text">${NUT_LABELS[d.nut_allergy.risk_level]}</span></span>
         </div>
 
         <div class="card-foot">
