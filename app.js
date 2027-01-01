@@ -1,6 +1,7 @@
 let DATA = null;
 let sortKey = 'rank';
 let sortAsc = true;
+let hideDiscounted = false;
 
 const STATUS_LABELS = {
   top_pick: 'Top Pick',
@@ -30,34 +31,8 @@ const STOPS_LABELS = {
 async function init() {
   const res = await fetch('data/destinations.json');
   DATA = await res.json();
-  renderMeta();
-  renderStats();
   bindEvents();
-  renderTable();
-}
-
-function renderMeta() {
-  const p = DATA.meta.traveller_profile;
-  document.getElementById('metaBox').innerHTML = `
-    <div><strong>Updated:</strong> ${DATA.meta.last_updated}</div>
-    <div><strong>Status:</strong> ${p.airline_status}</div>
-    <div><strong>Allergy:</strong> ${p.allergy}</div>
-  `;
-}
-
-function renderStats() {
-  const list = DATA.destinations;
-  const active = list.filter(d => d.status !== 'discounted').length;
-  const skyteam = list.filter(d => ['direct_virgin', 'skyteam_partner'].includes(d.flights_status.virgin_skyteam)).length;
-  const wine = list.filter(d => d.alcohol_wine.good_cheap_wine === 'yes').length;
-  const gaps = list.reduce((acc, d) => acc + (d.status !== 'discounted' ? d.gaps.length : 0), 0);
-
-  document.getElementById('statsGrid').innerHTML = `
-    <div class="stat-card"><div class="stat-value">${list.length}</div><div class="stat-label">Total destinations (${active} active)</div></div>
-    <div class="stat-card"><div class="stat-value">${skyteam}</div><div class="stat-label">Virgin / SkyTeam reachable</div></div>
-    <div class="stat-card"><div class="stat-value">${wine}</div><div class="stat-label">Verified good cheap wine</div></div>
-    <div class="stat-card"><div class="stat-value">${gaps}</div><div class="stat-label">Open research gaps (active)</div></div>
-  `;
+  render();
 }
 
 function getFiltered() {
@@ -69,8 +44,8 @@ function getFiltered() {
   const allergy = document.getElementById('allergyFilter').value;
 
   return DATA.destinations.filter(d => {
-    if (status === 'active' && d.status === 'discounted') return false;
-    if (status !== 'all' && status !== 'active' && d.status !== status) return false;
+    if (hideDiscounted && d.status === 'discounted') return false;
+    if (status !== 'all' && d.status !== status) return false;
     if (stops === 'direct_1' && !['direct', '1_stop'].includes(d.flights_status.flight_stops)) return false;
     if (stops === 'direct' && d.flights_status.flight_stops !== 'direct') return false;
     if (stops === '2_plus_stops' && d.flights_status.flight_stops !== '2_plus_stops') return false;
@@ -86,6 +61,9 @@ function getFiltered() {
     }
     return true;
   }).sort((a, b) => {
+    if (sortKey === 'gaps') {
+      return sortAsc ? a.gaps.length - b.gaps.length : b.gaps.length - a.gaps.length;
+    }
     let va = a[sortKey], vb = b[sortKey];
     if (typeof va === 'string') return sortAsc ? va.localeCompare(vb) : vb.localeCompare(va);
     return sortAsc ? va - vb : vb - va;
@@ -99,8 +77,25 @@ function pillClass(val, goodVals, badVals) {
   return 'pill-amber';
 }
 
-function renderTable() {
+function updateFilterHighlights() {
+  const selects = ['statusFilter', 'stopsFilter', 'wineFilter', 'skyteamFilter', 'allergyFilter'];
+  let anyActive = hideDiscounted || document.getElementById('searchInput').value.trim() !== '';
+  selects.forEach(id => {
+    const el = document.getElementById(id);
+    const active = el.value !== 'all';
+    el.classList.toggle('is-active', active);
+    if (active) anyActive = true;
+  });
+  document.getElementById('resetFilters').hidden = !anyActive;
+}
+
+function render() {
+  updateFilterHighlights();
   const rows = getFiltered();
+  document.getElementById('resultCount').textContent = `${rows.length}/${DATA.destinations.length}`;
+  document.getElementById('emptyState').hidden = rows.length > 0;
+
+  // Desktop table
   const tbody = document.getElementById('tableBody');
   tbody.innerHTML = rows.map(d => `
     <tr class="${d.status === 'discounted' ? 'is-discounted' : ''}" data-id="${d.id}">
@@ -124,8 +119,48 @@ function renderTable() {
     </tr>
   `).join('');
 
-  tbody.querySelectorAll('tr').forEach(tr => {
-    tr.addEventListener('click', () => openDrawer(tr.dataset.id));
+  // Mobile cards
+  const mobile = document.getElementById('mobileView');
+  mobile.innerHTML = rows.map(d => `
+    <article class="dest-card ${d.status === 'discounted' ? 'is-discounted' : ''}" data-id="${d.id}">
+      <div class="card-top">
+        <div>
+          <div class="card-title"><span class="card-rank">#${d.rank}</span>${d.name}</div>
+          <div class="card-sub">${d.country} &middot; ${d.region}</div>
+        </div>
+        <span class="badge b-${d.status}">${STATUS_LABELS[d.status] || d.status}</span>
+      </div>
+      <div class="card-grid">
+        <div class="card-metric">
+          <span class="card-label">From London</span>
+          <span class="card-val"><span class="${pillClass(d.flights_status.flight_stops, ['direct'], ['2_plus_stops'])}">${STOPS_LABELS[d.flights_status.flight_stops]}</span> · ${d.flights_status.travel_time_from_london}</span>
+        </div>
+        <div class="card-metric">
+          <span class="card-label">Virgin / SkyTeam</span>
+          <span class="card-val ${pillClass(d.flights_status.virgin_skyteam, ['direct_virgin', 'skyteam_partner'], [])}">${SKYTEAM_LABELS[d.flights_status.virgin_skyteam]}</span>
+        </div>
+        <div class="card-metric">
+          <span class="card-label">Wine</span>
+          <span class="card-val"><span class="${pillClass(d.alcohol_wine.good_cheap_wine, ['yes'], ['no'])}">${d.alcohol_wine.good_cheap_wine.toUpperCase()}</span></span>
+        </div>
+        <div class="card-metric">
+          <span class="card-label">Nut Allergy</span>
+          <span class="card-val ${pillClass(d.nut_allergy.risk_level, ['low'], ['high'])}">${d.nut_allergy.risk_level.toUpperCase()}</span>
+        </div>
+        <div class="card-metric">
+          <span class="card-label">Snorkelling</span>
+          <span class="card-val ${pillClass(d.ocean_activities.snorkelling_quality, ['excellent', 'good'], ['limited'])}">${d.ocean_activities.snorkelling_quality}</span>
+        </div>
+        <div class="card-metric">
+          <span class="card-label">Best Months</span>
+          <span class="card-val">${d.weather_seasons.best_months}</span>
+        </div>
+      </div>
+    </article>
+  `).join('');
+
+  document.querySelectorAll('#tableBody tr, #mobileView .dest-card').forEach(el => {
+    el.addEventListener('click', () => openDrawer(el.dataset.id));
   });
 }
 
@@ -248,17 +283,42 @@ function openDrawer(id) {
 
   document.getElementById('drawerBackdrop').hidden = false;
   document.getElementById('detailDrawer').hidden = false;
+  document.body.style.overflow = 'hidden';
 }
 
 function closeDrawer() {
   document.getElementById('drawerBackdrop').hidden = true;
   document.getElementById('detailDrawer').hidden = true;
+  document.body.style.overflow = '';
 }
 
 function bindEvents() {
   ['searchInput', 'statusFilter', 'stopsFilter', 'wineFilter', 'skyteamFilter', 'allergyFilter'].forEach(id => {
-    document.getElementById(id).addEventListener('input', renderTable);
-    document.getElementById(id).addEventListener('change', renderTable);
+    document.getElementById(id).addEventListener('input', render);
+    document.getElementById(id).addEventListener('change', render);
+  });
+
+  document.getElementById('sortSelect').addEventListener('change', e => {
+    const [k, dir] = e.target.value.split(':');
+    sortKey = k;
+    sortAsc = dir === 'asc';
+    render();
+  });
+
+  document.getElementById('hideDiscountedChip').addEventListener('click', e => {
+    hideDiscounted = !hideDiscounted;
+    e.currentTarget.setAttribute('aria-pressed', String(hideDiscounted));
+    render();
+  });
+
+  document.getElementById('resetFilters').addEventListener('click', () => {
+    document.getElementById('searchInput').value = '';
+    ['statusFilter', 'stopsFilter', 'wineFilter', 'skyteamFilter', 'allergyFilter'].forEach(id => {
+      document.getElementById(id).value = 'all';
+    });
+    hideDiscounted = false;
+    document.getElementById('hideDiscountedChip').setAttribute('aria-pressed', 'false');
+    render();
   });
 
   document.querySelectorAll('th[data-sort]').forEach(th => {
@@ -266,7 +326,7 @@ function bindEvents() {
       const k = th.dataset.sort;
       if (sortKey === k) sortAsc = !sortAsc;
       else { sortKey = k; sortAsc = true; }
-      renderTable();
+      render();
     });
   });
 

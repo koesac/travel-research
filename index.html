@@ -2,83 +2,93 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Holiday Destination Research (2027+)</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Travel Research</title>
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <header class="site-header">
-    <div class="container header-inner">
-      <div>
-        <p class="eyebrow">Travel Research Hub</p>
-        <h1>2027+ Destination Shortlist</h1>
-        <p class="subtitle">Structured comparison built around direct/1-stop travel from London, Virgin Atlantic Gold, peanut &amp; tree nut safety, cheap wine, local restaurants, snorkelling, and beach + activity pairings.</p>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="topbar-title">
+        <h1>Travel Research</h1>
+        <span class="count-pill" id="resultCount">0</span>
       </div>
-      <div class="meta-box" id="metaBox"></div>
+      <button class="reset-btn" id="resetFilters" hidden>Reset</button>
+    </div>
+
+    <div class="container toolbar">
+      <div class="search-row">
+        <input type="search" id="searchInput" placeholder="Search destinations, islands, activities..." autocomplete="off" />
+        <select id="sortSelect" aria-label="Sort destinations">
+          <option value="rank:asc">Sort: Rank</option>
+          <option value="name:asc">Sort: A–Z</option>
+          <option value="gaps:asc">Sort: Fewest gaps</option>
+        </select>
+      </div>
+
+      <div class="filter-strip" role="region" aria-label="Filters">
+        <button class="chip" id="hideDiscountedChip" aria-pressed="false">Hide discounted</button>
+        <select id="statusFilter" aria-label="Status">
+          <option value="all">Status: All</option>
+          <option value="top_pick">Top Pick</option>
+          <option value="strong">Strong</option>
+          <option value="good">Good</option>
+          <option value="maybe">Maybe</option>
+          <option value="adventurous">Adventurous</option>
+          <option value="needs_research">Needs Research</option>
+          <option value="discounted">Discounted</option>
+        </select>
+        <select id="stopsFilter" aria-label="Flight stops">
+          <option value="all">Stops: Any</option>
+          <option value="direct_1">Direct / 1 stop</option>
+          <option value="direct">Direct only</option>
+          <option value="2_plus_stops">2+ stops</option>
+        </select>
+        <select id="wineFilter" aria-label="Wine">
+          <option value="all">Wine: Any</option>
+          <option value="yes">Good cheap wine</option>
+          <option value="no">Expensive / limited</option>
+          <option value="unknown">Unknown</option>
+        </select>
+        <select id="skyteamFilter" aria-label="Virgin or SkyTeam">
+          <option value="all">Virgin/SkyTeam: Any</option>
+          <option value="covered">Virgin / SkyTeam</option>
+          <option value="none">None / Unknown</option>
+        </select>
+        <select id="allergyFilter" aria-label="Nut allergy risk">
+          <option value="all">Nuts: Any</option>
+          <option value="low_mod">Low / Moderate</option>
+          <option value="high">High risk</option>
+          <option value="unknown">Unknown</option>
+        </select>
+      </div>
     </div>
   </header>
 
-  <main class="container">
-    <section class="stats-grid" id="statsGrid"></section>
-
-    <section class="controls-bar">
-      <input type="search" id="searchInput" placeholder="Search destinations, islands, activities..." />
-      <select id="statusFilter">
-        <option value="all">All statuses</option>
-        <option value="active">Active (hide discounted)</option>
-        <option value="top_pick">Top Pick</option>
-        <option value="strong">Strong</option>
-        <option value="good">Good</option>
-        <option value="maybe">Maybe</option>
-        <option value="adventurous">Adventurous</option>
-        <option value="needs_research">Needs Research</option>
-        <option value="discounted">Discounted</option>
-      </select>
-      <select id="stopsFilter">
-        <option value="all">Stops: Any</option>
-        <option value="direct_1">Direct or 1 stop</option>
-        <option value="direct">Direct only</option>
-        <option value="2_plus_stops">2+ stops</option>
-      </select>
-      <select id="wineFilter">
-        <option value="all">Wine: Any</option>
-        <option value="yes">Good cheap wine</option>
-        <option value="no">Expensive / restricted</option>
-        <option value="unknown">Not researched</option>
-      </select>
-      <select id="skyteamFilter">
-        <option value="all">Virgin / SkyTeam: Any</option>
-        <option value="covered">Virgin or SkyTeam</option>
-        <option value="none">None / Unknown</option>
-      </select>
-      <select id="allergyFilter">
-        <option value="all">Nut Allergy: Any</option>
-        <option value="low_mod">Low / Moderate</option>
-        <option value="high">High risk</option>
-        <option value="unknown">Unknown</option>
-      </select>
-    </section>
-
-    <section class="table-wrap">
+  <main class="container main-content">
+    <section class="table-wrap" id="desktopView">
       <table id="destTable">
         <thead>
           <tr>
             <th data-sort="rank">#</th>
             <th data-sort="name">Destination</th>
             <th data-sort="status">Status</th>
-            <th>From London (Time &amp; Stops)</th>
-            <th>Costs (Hotels / Food)</th>
-            <th>Wine &amp; Alcohol</th>
+            <th>From London</th>
+            <th>Hotels</th>
+            <th>Wine</th>
             <th>Virgin / SkyTeam</th>
             <th>Snorkelling</th>
-            <th>Nut Allergy</th>
+            <th>Nuts</th>
             <th>Best Months</th>
-            <th>Gaps</th>
+            <th data-sort="gaps">Gaps</th>
           </tr>
         </thead>
         <tbody id="tableBody"></tbody>
       </table>
     </section>
+
+    <section class="card-list" id="mobileView" aria-label="Destinations"></section>
+    <p class="empty-state" id="emptyState" hidden>No destinations match your filters.</p>
   </main>
 
   <div class="drawer-backdrop" id="drawerBackdrop" hidden></div>
@@ -93,10 +103,6 @@
     </div>
     <div class="drawer-body" id="drawerBody"></div>
   </aside>
-
-  <footer class="site-footer container">
-    <p>Data source: <code>data/destinations.json</code> &middot; Schema: <code>data/schema.json</code> &middot; Agent guide: <code>AGENTS.md</code></p>
-  </footer>
 
   <script src="app.js"></script>
 </body>
