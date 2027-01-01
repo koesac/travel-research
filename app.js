@@ -303,6 +303,11 @@ function buildClimateWidget(d) {
   const minAll = Math.min(...arr.map(x => x.low_c));
   const maxAll = Math.max(...arr.map(x => x.high_c));
   const activeM = selectedMonth === 'all' ? null : Number(selectedMonth);
+  const md = activeM ? arr.find(x => x.month === activeM) : null;
+
+  const summaryBadge = md
+    ? `<span class="climate-summary-meta">${MONTHS[md.month - 1]}: ${md.low_c}°–${md.high_c}°C · ${md.rain_mm}mm · <span class="c-season s-${md.season}">${md.season}</span></span>`
+    : `<span class="climate-summary-meta">${minAll}°–${maxAll}°C year-round</span>`;
 
   const rowsHtml = arr.map(m => {
     const pos = tempRangePos(m.low_c, m.high_c, minAll - 2, maxAll + 2);
@@ -320,8 +325,16 @@ function buildClimateWidget(d) {
   }).join('');
 
   return `
-    <div class="climate-list" id="climateList">${rowsHtml}</div>
-    <div class="climate-detail-box" id="climateDetailBox" hidden></div>
+    <details class="climate-collapsible">
+      <summary class="climate-toggle">
+        <span class="climate-toggle-label">${ICONS.sun} Weather by month</span>
+        <span class="climate-toggle-right">${summaryBadge}<span class="climate-chevron">${ICONS.chevron}</span></span>
+      </summary>
+      <div class="climate-body">
+        <div class="climate-list" id="climateList">${rowsHtml}</div>
+        <div class="climate-detail-box" id="climateDetailBox" hidden></div>
+      </div>
+    </details>
   `;
 }
 
