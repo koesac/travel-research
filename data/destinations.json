@@ -596,8 +596,22 @@
         "avoid_months": "Oct–Dec on central coast (heavy rain)",
         "high_season": "Dec–Apr (south); Feb–Aug (central)",
         "low_shoulder_season": "Not researched",
-        "weather_patterns": "Distinct north/central/south climate zones.",
-        "festivals_religious": "Tet (Lunar New Year, early Feb 2027) — major domestic travel peak, many local businesses close."
+        "weather_patterns": "Distinct north/central/south climate zones (chart shows Central Coast: Hoi An/Da Nang).",
+        "festivals_religious": "Tet (Lunar New Year, early Feb 2027) — major domestic travel peak, many local businesses close.",
+        "monthly_climate": [
+          { "month": 1, "high_c": 25, "low_c": 19, "rain_mm": 96, "rain_days": 11, "sea_c": 23, "season": "shoulder", "note": "Cooler central coast; Phu Quoc dry" },
+          { "month": 2, "high_c": 26, "low_c": 20, "rain_mm": 48, "rain_days": 7, "sea_c": 23, "season": "high", "note": "Tet 2027 (early Feb); dry season starts" },
+          { "month": 3, "high_c": 28, "low_c": 21, "rain_mm": 25, "rain_days": 5, "sea_c": 25, "season": "high", "note": "Warm, dry, calm beach weather" },
+          { "month": 4, "high_c": 30, "low_c": 23, "rain_mm": 35, "rain_days": 6, "sea_c": 26, "season": "high", "note": "Ideal central coast weather" },
+          { "month": 5, "high_c": 32, "low_c": 25, "rain_mm": 75, "rain_days": 9, "sea_c": 28, "season": "high", "note": "Hot & sunny; great beach season" },
+          { "month": 6, "high_c": 33, "low_c": 26, "rain_mm": 85, "rain_days": 9, "sea_c": 29, "season": "high", "note": "Hot summer; clear seas" },
+          { "month": 7, "high_c": 33, "low_c": 26, "rain_mm": 90, "rain_days": 10, "sea_c": 29, "season": "high", "note": "Peak heat & sun on central coast" },
+          { "month": 8, "high_c": 33, "low_c": 25, "rain_mm": 120, "rain_days": 12, "sea_c": 29, "season": "shoulder", "note": "Warm; late-month showers start" },
+          { "month": 9, "high_c": 31, "low_c": 24, "rain_mm": 320, "rain_days": 16, "sea_c": 28, "season": "low", "note": "Central wet season starts" },
+          { "month": 10, "high_c": 29, "low_c": 23, "rain_mm": 610, "rain_days": 20, "sea_c": 27, "season": "avoid", "note": "Peak rain & flood risk in Hoi An" },
+          { "month": 11, "high_c": 27, "low_c": 22, "rain_mm": 430, "rain_days": 19, "sea_c": 25, "season": "avoid", "note": "Heavy rain on central coast" },
+          { "month": 12, "high_c": 26, "low_c": 20, "rain_mm": 210, "rain_days": 16, "sea_c": 24, "season": "low", "note": "Wet central; dry in Phu Quoc" }
+        ]
       },
       "safety_logistics": {
         "safety_notes": "Generally very safe; watch traffic.",
@@ -669,7 +683,21 @@
         "high_season": "June to October",
         "low_shoulder_season": "Not researched",
         "weather_patterns": "Dry Jun–Oct; wet/humid Nov–Apr.",
-        "festivals_religious": "Ramadan 2027 (approx. mid-Feb to mid-Mar 2027) — Muslim-majority country."
+        "festivals_religious": "Ramadan 2027 (approx. mid-Feb to mid-Mar 2027) — Muslim-majority country.",
+        "monthly_climate": [
+          { "month": 1, "high_c": 30, "low_c": 23, "rain_mm": 357, "rain_days": 16, "sea_c": 29, "season": "avoid", "note": "Wettest month; cyclone risk" },
+          { "month": 2, "high_c": 31, "low_c": 23, "rain_mm": 291, "rain_days": 14, "sea_c": 29, "season": "avoid", "note": "Wet & humid; Ramadan 2027 starts mid-Feb" },
+          { "month": 3, "high_c": 31, "low_c": 23, "rain_mm": 284, "rain_days": 15, "sea_c": 29, "season": "avoid", "note": "Wet; Ramadan 2027 ends mid-Mar" },
+          { "month": 4, "high_c": 31, "low_c": 23, "rain_mm": 309, "rain_days": 14, "sea_c": 29, "season": "avoid", "note": "Heavy rains" },
+          { "month": 5, "high_c": 31, "low_c": 22, "rain_mm": 211, "rain_days": 9, "sea_c": 28, "season": "low", "note": "Rains easing" },
+          { "month": 6, "high_c": 29, "low_c": 21, "rain_mm": 217, "rain_days": 10, "sea_c": 26, "season": "shoulder", "note": "Cooler trade-wind season begins" },
+          { "month": 7, "high_c": 28, "low_c": 19, "rain_mm": 194, "rain_days": 10, "sea_c": 25, "season": "high", "note": "Humpback whales arrive at Mohéli" },
+          { "month": 8, "high_c": 28, "low_c": 19, "rain_mm": 141, "rain_days": 8, "sea_c": 25, "season": "high", "note": "Prime whale watching & dry hiking" },
+          { "month": 9, "high_c": 28, "low_c": 20, "rain_mm": 131, "rain_days": 9, "sea_c": 26, "season": "high", "note": "Dry, comfortable, whales" },
+          { "month": 10, "high_c": 29, "low_c": 21, "rain_mm": 89, "rain_days": 9, "sea_c": 27, "season": "high", "note": "Driest month of the year" },
+          { "month": 11, "high_c": 30, "low_c": 22, "rain_mm": 105, "rain_days": 9, "sea_c": 28, "season": "shoulder", "note": "Warming up before rains" },
+          { "month": 12, "high_c": 31, "low_c": 23, "rain_mm": 233, "rain_days": 13, "sea_c": 29, "season": "avoid", "note": "Wet & cyclone season returns" }
+        ]
       },
       "safety_logistics": {
         "safety_notes": "US Level 2; occasional protests can block airport road. Avoid inter-island boats (overloaded, no life jackets).",
@@ -740,8 +768,22 @@
         "avoid_months": "Oct–Mar on east coast (monsoon closures)",
         "high_season": "Dec–Feb (west); Jun–Aug (east)",
         "low_shoulder_season": "Not researched",
-        "weather_patterns": "Opposite monsoon coasts allow year-round planning.",
-        "festivals_religious": "Ramadan 2027 (mid-Feb to mid-Mar 2027) & Chinese New Year (Feb 2027)."
+        "weather_patterns": "Opposite monsoon coasts allow year-round planning (chart shows West Coast: Langkawi).",
+        "festivals_religious": "Ramadan 2027 (mid-Feb to mid-Mar 2027) & Chinese New Year (Feb 2027).",
+        "monthly_climate": [
+          { "month": 1, "high_c": 33, "low_c": 23, "rain_mm": 50, "rain_days": 4, "sea_c": 28, "season": "high", "note": "Dry, sunny west coast peak" },
+          { "month": 2, "high_c": 34, "low_c": 23, "rain_mm": 47, "rain_days": 4, "sea_c": 29, "season": "high", "note": "Driest month; CNY & Ramadan 2027" },
+          { "month": 3, "high_c": 34, "low_c": 23, "rain_mm": 91, "rain_days": 9, "sea_c": 29, "season": "high", "note": "Warm & mostly dry; east coast opens" },
+          { "month": 4, "high_c": 33, "low_c": 24, "rain_mm": 169, "rain_days": 15, "sea_c": 30, "season": "shoulder", "note": "Showers increase on west coast" },
+          { "month": 5, "high_c": 32, "low_c": 24, "rain_mm": 256, "rain_days": 18, "sea_c": 30, "season": "low", "note": "Wet west coast; east coast prime" },
+          { "month": 6, "high_c": 32, "low_c": 24, "rain_mm": 218, "rain_days": 15, "sea_c": 30, "season": "low", "note": "East coast (Perhentians) prime" },
+          { "month": 7, "high_c": 31, "low_c": 23, "rain_mm": 233, "rain_days": 16, "sea_c": 30, "season": "low", "note": "East coast prime; wet west" },
+          { "month": 8, "high_c": 31, "low_c": 23, "rain_mm": 249, "rain_days": 17, "sea_c": 30, "season": "low", "note": "East coast prime; wet west" },
+          { "month": 9, "high_c": 31, "low_c": 23, "rain_mm": 339, "rain_days": 22, "sea_c": 29, "season": "avoid", "note": "Heavy west-coast monsoon" },
+          { "month": 10, "high_c": 31, "low_c": 23, "rain_mm": 344, "rain_days": 22, "sea_c": 29, "season": "avoid", "note": "Wettest month on Langkawi" },
+          { "month": 11, "high_c": 32, "low_c": 23, "rain_mm": 215, "rain_days": 19, "sea_c": 29, "season": "low", "note": "West drying; east coast closes" },
+          { "month": 12, "high_c": 32, "low_c": 23, "rain_mm": 94, "rain_days": 10, "sea_c": 29, "season": "high", "note": "Dry season returns to Penang/Langkawi" }
+        ]
       },
       "safety_logistics": {
         "safety_notes": "Very safe and easy to navigate.",
@@ -812,8 +854,22 @@
         "avoid_months": "December to April (hot, wet, cyclone risk)",
         "high_season": "July–Nov",
         "low_shoulder_season": "May–June",
-        "weather_patterns": "Mountain microclimates; check ONF for trail closures.",
-        "festivals_religious": "Not researched"
+        "weather_patterns": "Mountain microclimates; check ONF for trail closures (chart shows Saint-Denis coast).",
+        "festivals_religious": "Not researched",
+        "monthly_climate": [
+          { "month": 1, "high_c": 30, "low_c": 24, "rain_mm": 270, "rain_days": 14, "sea_c": 27, "season": "avoid", "note": "Hot, humid, peak cyclone risk" },
+          { "month": 2, "high_c": 30, "low_c": 24, "rain_mm": 280, "rain_days": 14, "sea_c": 28, "season": "avoid", "note": "Wettest month; cyclone risk" },
+          { "month": 3, "high_c": 30, "low_c": 23, "rain_mm": 265, "rain_days": 14, "sea_c": 28, "season": "avoid", "note": "Heavy rains; cyclones possible" },
+          { "month": 4, "high_c": 29, "low_c": 22, "rain_mm": 135, "rain_days": 11, "sea_c": 27, "season": "low", "note": "Rains easing; lush waterfalls" },
+          { "month": 5, "high_c": 28, "low_c": 21, "rain_mm": 95, "rain_days": 10, "sea_c": 26, "season": "shoulder", "note": "Dry hiking season starts" },
+          { "month": 6, "high_c": 26, "low_c": 19, "rain_mm": 65, "rain_days": 8, "sea_c": 25, "season": "shoulder", "note": "Cooler, drier; great cirque hiking" },
+          { "month": 7, "high_c": 25, "low_c": 18, "rain_mm": 50, "rain_days": 8, "sea_c": 24, "season": "high", "note": "Dry austral winter; whales arrive" },
+          { "month": 8, "high_c": 25, "low_c": 18, "rain_mm": 55, "rain_days": 9, "sea_c": 23, "season": "high", "note": "Coolest & crispest for Mafate trails" },
+          { "month": 9, "high_c": 26, "low_c": 19, "rain_mm": 50, "rain_days": 8, "sea_c": 24, "season": "high", "note": "Dry, clear mountain mornings" },
+          { "month": 10, "high_c": 27, "low_c": 20, "rain_mm": 45, "rain_days": 7, "sea_c": 25, "season": "high", "note": "Driest month; Grand Raid race" },
+          { "month": 11, "high_c": 28, "low_c": 21, "rain_mm": 65, "rain_days": 6, "sea_c": 26, "season": "shoulder", "note": "Warm & mostly dry before summer" },
+          { "month": 12, "high_c": 29, "low_c": 23, "rain_mm": 160, "rain_days": 10, "sea_c": 27, "season": "low", "note": "Rains & humidity build" }
+        ]
       },
       "safety_logistics": {
         "safety_notes": "Level 1 (normal precautions); occasional demonstrations.",
@@ -884,7 +940,21 @@
         "high_season": "Nov–Feb",
         "low_shoulder_season": "Not researched",
         "weather_patterns": "31–32°C air, 28–29°C water in peak whale shark season.",
-        "festivals_religious": "Ramadan 2027 (mid-Feb to mid-Mar 2027)"
+        "festivals_religious": "Ramadan 2027 (mid-Feb to mid-Mar 2027)",
+        "monthly_climate": [
+          { "month": 1, "high_c": 32, "low_c": 24, "rain_mm": 75, "rain_days": 8, "sea_c": 29, "season": "high", "note": "Peak whale shark season" },
+          { "month": 2, "high_c": 32, "low_c": 24, "rain_mm": 50, "rain_days": 6, "sea_c": 29, "season": "high", "note": "Whale sharks; Ramadan 2027 starts mid-Feb" },
+          { "month": 3, "high_c": 32, "low_c": 24, "rain_mm": 160, "rain_days": 13, "sea_c": 29, "season": "low", "note": "Long rains begin; Ramadan ends mid-Mar" },
+          { "month": 4, "high_c": 31, "low_c": 23, "rain_mm": 340, "rain_days": 18, "sea_c": 29, "season": "avoid", "note": "Peak long rains; many lodges close" },
+          { "month": 5, "high_c": 30, "low_c": 22, "rain_mm": 240, "rain_days": 15, "sea_c": 28, "season": "avoid", "note": "Wet & windy" },
+          { "month": 6, "high_c": 29, "low_c": 21, "rain_mm": 65, "rain_days": 7, "sea_c": 27, "season": "shoulder", "note": "Dry season starts; Chole Bay diving" },
+          { "month": 7, "high_c": 28, "low_c": 20, "rain_mm": 45, "rain_days": 7, "sea_c": 25, "season": "shoulder", "note": "Cool & dry; reef diving" },
+          { "month": 8, "high_c": 29, "low_c": 20, "rain_mm": 40, "rain_days": 6, "sea_c": 25, "season": "shoulder", "note": "Dry; humpback whales pass" },
+          { "month": 9, "high_c": 30, "low_c": 21, "rain_mm": 40, "rain_days": 6, "sea_c": 26, "season": "shoulder", "note": "Dry; warm seas return" },
+          { "month": 10, "high_c": 31, "low_c": 22, "rain_mm": 70, "rain_days": 8, "sea_c": 27, "season": "high", "note": "Whale sharks arrive" },
+          { "month": 11, "high_c": 31, "low_c": 23, "rain_mm": 120, "rain_days": 11, "sea_c": 28, "season": "high", "note": "Core whale shark season" },
+          { "month": 12, "high_c": 32, "low_c": 24, "rain_mm": 110, "rain_days": 11, "sea_c": 29, "season": "high", "note": "Peak whale sharks; festive season" }
+        ]
       },
       "safety_logistics": {
         "safety_notes": "Very quiet and relaxed.",
@@ -954,8 +1024,22 @@
         "avoid_months": "June to November (typhoon season — ~20/year)",
         "high_season": "Dec–Apr",
         "low_shoulder_season": "May",
-        "weather_patterns": "Tropical; typhoon risk Jun–Nov.",
-        "festivals_religious": "Holy Week / Easter (busy domestic travel)."
+        "weather_patterns": "Tropical; typhoon risk Jun–Nov (chart shows Visayas: Cebu/Siquijor).",
+        "festivals_religious": "Holy Week / Easter (busy domestic travel).",
+        "monthly_climate": [
+          { "month": 1, "high_c": 30, "low_c": 24, "rain_mm": 105, "rain_days": 10, "sea_c": 27, "season": "high", "note": "Pleasant & mostly dry" },
+          { "month": 2, "high_c": 30, "low_c": 24, "rain_mm": 70, "rain_days": 7, "sea_c": 27, "season": "high", "note": "Dry, calm seas" },
+          { "month": 3, "high_c": 31, "low_c": 24, "rain_mm": 55, "rain_days": 6, "sea_c": 28, "season": "high", "note": "Sunny; Holy Week busy" },
+          { "month": 4, "high_c": 33, "low_c": 25, "rain_mm": 45, "rain_days": 5, "sea_c": 29, "season": "high", "note": "Driest month; hot & clear" },
+          { "month": 5, "high_c": 33, "low_c": 25, "rain_mm": 120, "rain_days": 10, "sea_c": 30, "season": "shoulder", "note": "Warm; Camiguin great" },
+          { "month": 6, "high_c": 32, "low_c": 25, "rain_mm": 190, "rain_days": 15, "sea_c": 29, "season": "low", "note": "Wet/typhoon season starts" },
+          { "month": 7, "high_c": 32, "low_c": 25, "rain_mm": 215, "rain_days": 17, "sea_c": 29, "season": "avoid", "note": "Typhoon risk; wet" },
+          { "month": 8, "high_c": 32, "low_c": 25, "rain_mm": 195, "rain_days": 16, "sea_c": 29, "season": "avoid", "note": "SW monsoon; rough ferries" },
+          { "month": 9, "high_c": 32, "low_c": 25, "rain_mm": 210, "rain_days": 16, "sea_c": 29, "season": "avoid", "note": "Wet & typhoon risk" },
+          { "month": 10, "high_c": 32, "low_c": 25, "rain_mm": 210, "rain_days": 17, "sea_c": 29, "season": "avoid", "note": "Peak typhoon season" },
+          { "month": 11, "high_c": 31, "low_c": 25, "rain_mm": 165, "rain_days": 14, "sea_c": 29, "season": "low", "note": "Rains easing late month" },
+          { "month": 12, "high_c": 31, "low_c": 24, "rain_mm": 135, "rain_days": 12, "sea_c": 28, "season": "high", "note": "High season begins" }
+        ]
       },
       "safety_logistics": {
         "safety_notes": "FCDO advises against western/central Mindanao & Sulu, with explicit exceptions for Camiguin, Dinagat & Siargao.",
