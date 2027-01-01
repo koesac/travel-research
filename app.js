@@ -2,6 +2,9 @@ let DATA = null;
 let sortKey = 'rank';
 let sortAsc = true;
 let hideDiscounted = false;
+let selectedMonth = 'all'; // 'all' or '1'..'12'
+
+const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 
 const FLAGS = {
   'Portugal': '🇵🇹',
@@ -31,6 +34,8 @@ const ICONS = {
   waves: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6c.6.5 1.2 1 2.5 1C7 7 7 5 9.5 5c2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/><path d="M2 12c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/><path d="M2 18c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/></svg>',
   shield: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>',
   calendar: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="4" rx="2" ry="2"/><line x1="16" x2="16" y1="2" y2="6"/><line x1="8" x2="8" y1="2" y2="6"/><line x1="3" x2="21" y1="10" y2="10"/></svg>',
+  drop: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg>',
+  sun: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>',
   chevron: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>'
 };
 
@@ -73,9 +78,46 @@ const NUT_LABELS = {
   unknown: 'Nuts ?'
 };
 
+const SEASON_SCORE = { high: 1, shoulder: 2, low: 3, avoid: 4 };
+
 function shortTime(str) {
   if (!str) return '';
   return str.replace(/\s*\(.*?\)/g, '').replace(/\s+direct.*$/i, '').replace(/\s+total$/i, '').trim();
+}
+
+function getMonthData(d, m) {
+  if (m === 'all') return null;
+  const num = Number(m);
+  const arr = d.weather_seasons && d.weather_seasons.monthly_climate;
+  if (Array.isArray(arr)) {
+    return arr.find(x => x.month === num) || null;
+  }
+  return null;
+}
+
+function tempRangePos(low, high, minAll = 8, maxAll = 36) {
+  const span = Math.max(1, maxAll - minAll);
+  const left = Math.max(0, Math.min(100, ((low - minAll) / span) * 100));
+  const right = Math.max(0, Math.min(100, ((high - minAll) / span) * 100));
+  return { left, width: Math.max(12, right - left) };
+}
+
+function renderMonthSummary(d, m) {
+  if (m === 'all') return d.weather_seasons.best_months;
+  const md = getMonthData(d, m);
+  if (!md) {
+    return `<span class="dest-region">No ${MONTHS[Number(m) - 1]} data yet</span>`;
+  }
+  const pos = tempRangePos(md.low_c, md.high_c);
+  return `
+    <div class="mini-weather">
+      <span>${md.low_c}°</span>
+      <span class="mini-bar-track"><span class="mini-bar-fill" style="left:${pos.left}%;width:${pos.width}%"></span></span>
+      <span>${md.high_c}°</span>
+      <span class="c-season s-${md.season}">${md.season}</span>
+    </div>
+    <div class="dest-region" style="margin-top:2px">${md.rain_mm}mm rain${md.note ? ' · ' + md.note : ''}</div>
+  `;
 }
 
 async function init() {
@@ -111,6 +153,14 @@ function getFiltered() {
     }
     return true;
   }).sort((a, b) => {
+    if (sortKey === 'month' && selectedMonth !== 'all') {
+      const ma = getMonthData(a, selectedMonth);
+      const mb = getMonthData(b, selectedMonth);
+      const sa = ma ? (SEASON_SCORE[ma.season] || 5) : 6;
+      const sb = mb ? (SEASON_SCORE[mb.season] || 5) : 6;
+      if (sa !== sb) return sa - sb;
+      return a.rank - b.rank;
+    }
     if (sortKey === 'gaps') {
       return sortAsc ? a.gaps.length - b.gaps.length : b.gaps.length - a.gaps.length;
     }
@@ -129,7 +179,7 @@ function tagTone(val, greenVals, redVals, blueVals = []) {
 }
 
 function updateFilterHighlights() {
-  const selects = ['statusFilter', 'stopsFilter', 'wineFilter', 'skyteamFilter', 'allergyFilter'];
+  const selects = ['monthFilter', 'statusFilter', 'stopsFilter', 'wineFilter', 'skyteamFilter', 'allergyFilter'];
   let anyActive = hideDiscounted || document.getElementById('searchInput').value.trim() !== '';
   selects.forEach(id => {
     const el = document.getElementById(id);
@@ -138,6 +188,8 @@ function updateFilterHighlights() {
     if (active) anyActive = true;
   });
   document.getElementById('resetFilters').hidden = !anyActive;
+  document.getElementById('weatherColHeader').textContent =
+    selectedMonth === 'all' ? 'Weather / Best' : `${MONTHS[Number(selectedMonth) - 1]} Weather`;
 }
 
 function render() {
@@ -169,6 +221,7 @@ function render() {
           </div>
         </td>
         <td><span class="badge b-${d.status}">${STATUS_LABELS[d.status] || d.status}</span></td>
+        <td>${renderMonthSummary(d, selectedMonth)}</td>
         <td>
           <span class="tag ${stopsTone}">${ICONS.plane}<span class="tag-text">${STOPS_LABELS[d.flights_status.flight_stops]}</span></span>
           <div class="dest-region" style="margin-top:3px">${shortTime(d.flights_status.travel_time_from_london)}</div>
@@ -178,7 +231,6 @@ function render() {
         <td><span class="tag ${skyTone}">${ICONS.star}<span class="tag-text">${SKYTEAM_LABELS[d.flights_status.virgin_skyteam]}</span></span></td>
         <td><span class="tag ${snorkTone}">${ICONS.waves}<span class="tag-text">${d.ocean_activities.snorkelling_quality}</span></span></td>
         <td><span class="tag ${nutTone}">${ICONS.shield}<span class="tag-text">${NUT_LABELS[d.nut_allergy.risk_level]}</span></span></td>
-        <td>${d.weather_seasons.best_months}</td>
         <td><span class="rank-num">${d.gaps.length}</span></td>
       </tr>
     `;
@@ -194,6 +246,18 @@ function render() {
     const snorkTone = tagTone(d.ocean_activities.snorkelling_quality, ['excellent'], ['limited'], ['good']);
     const nutTone = tagTone(d.nut_allergy.risk_level, ['low'], ['high']);
     const st = shortTime(d.flights_status.travel_time_from_london);
+    const md = getMonthData(d, selectedMonth);
+
+    let monthTag = '';
+    if (selectedMonth !== 'all') {
+      const mName = MONTHS[Number(selectedMonth) - 1];
+      if (md) {
+        const mTone = md.season === 'high' ? 't-green' : md.season === 'shoulder' ? 't-blue' : md.season === 'avoid' ? 't-red' : 't-amber';
+        monthTag = `<span class="tag ${mTone}">${ICONS.sun}<span class="tag-text">${mName}: ${md.low_c}°–${md.high_c}° · ${md.rain_mm}mm · ${md.season}</span></span>`;
+      } else {
+        monthTag = `<span class="tag t-muted">${ICONS.sun}<span class="tag-text">${mName}: no climate data yet</span></span>`;
+      }
+    }
 
     return `
       <article class="dest-card ${d.status === 'discounted' ? 'is-discounted' : ''}" data-id="${d.id}">
@@ -209,6 +273,7 @@ function render() {
         </div>
 
         <div class="card-tags">
+          ${monthTag}
           <span class="tag ${stopsTone}">${ICONS.plane}<span class="tag-text">${STOPS_LABELS[d.flights_status.flight_stops]}${st ? ' · ' + st : ''}</span></span>
           <span class="tag ${wineTone}">${ICONS.wine}<span class="tag-text">${WINE_LABELS[d.alcohol_wine.good_cheap_wine]}</span></span>
           <span class="tag ${skyTone}">${ICONS.star}<span class="tag-text">${SKYTEAM_LABELS[d.flights_status.virgin_skyteam]}</span></span>
@@ -227,6 +292,60 @@ function render() {
   document.querySelectorAll('#tableBody tr, #mobileView .dest-card').forEach(el => {
     el.addEventListener('click', () => openDrawer(el.dataset.id));
   });
+}
+
+function buildClimateWidget(d) {
+  const arr = d.weather_seasons && d.weather_seasons.monthly_climate;
+  if (!Array.isArray(arr) || arr.length === 0) {
+    return `<div class="climate-empty">Monthly climate chart ready — add <code>monthly_climate</code> (12 months of high/low °C, rain mm &amp; season) in <code>data/destinations.json</code> to display the Apple Weather–style visual breakdown.</div>`;
+  }
+
+  const minAll = Math.min(...arr.map(x => x.low_c));
+  const maxAll = Math.max(...arr.map(x => x.high_c));
+  const activeM = selectedMonth === 'all' ? null : Number(selectedMonth);
+
+  const rowsHtml = arr.map(m => {
+    const pos = tempRangePos(m.low_c, m.high_c, minAll - 2, maxAll + 2);
+    const sel = activeM === m.month ? 'is-selected' : '';
+    return `
+      <div class="climate-row ${sel}" data-cmonth="${m.month}">
+        <span class="c-month">${MONTHS[m.month - 1]}</span>
+        <span class="c-temp">${m.low_c}°</span>
+        <span class="c-track"><span class="c-fill" style="left:${pos.left}%;width:${pos.width}%"></span></span>
+        <span class="c-temp c-hi">${m.high_c}°</span>
+        <span class="c-rain">${ICONS.drop}${m.rain_mm}mm</span>
+        <span class="c-season s-${m.season}">${m.season}</span>
+      </div>
+    `;
+  }).join('');
+
+  return `
+    <div class="climate-list" id="climateList">${rowsHtml}</div>
+    <div class="climate-detail-box" id="climateDetailBox" hidden></div>
+  `;
+}
+
+function showClimateMonthDetail(d, monthNum) {
+  const arr = d.weather_seasons && d.weather_seasons.monthly_climate;
+  if (!Array.isArray(arr)) return;
+  const m = arr.find(x => x.month === monthNum);
+  const box = document.getElementById('climateDetailBox');
+  if (!m || !box) return;
+
+  document.querySelectorAll('#climateList .climate-row').forEach(el => {
+    el.classList.toggle('is-selected', Number(el.dataset.cmonth) === monthNum);
+  });
+
+  const parts = [
+    `<strong>${MONTHS[m.month - 1]}:</strong> ${m.low_c}°C–${m.high_c}°C`,
+    `${m.rain_mm}mm rain${m.rain_days != null ? ` (${m.rain_days} rain days)` : ''}`,
+    m.sea_c != null ? `Sea ${m.sea_c}°C` : null,
+    `Season: <strong>${m.season}</strong>`,
+    m.note ? `Note: ${m.note}` : null
+  ].filter(Boolean);
+
+  box.innerHTML = parts.join(' &middot; ');
+  box.hidden = false;
 }
 
 function openDrawer(id) {
@@ -255,6 +374,19 @@ function openDrawer(id) {
       <h3>Overview &amp; Ranking</h3>
       <p style="margin-top:0">${d.summary}</p>
       <p style="margin-bottom:0;color:var(--muted)"><strong>Why ranked #${d.rank}:</strong> ${d.why_ranked}</p>
+    </div>
+
+    <div class="detail-section">
+      <h3>${ICONS.calendar} Weather, Seasons &amp; Cultural Calendar</h3>
+      ${buildClimateWidget(d)}
+      <dl class="kv">
+        <dt>Best months</dt><dd>${d.weather_seasons.best_months}</dd>
+        <dt>Avoid months</dt><dd>${d.weather_seasons.avoid_months}</dd>
+        <dt>High season</dt><dd>${d.weather_seasons.high_season}</dd>
+        <dt>Low / shoulder</dt><dd>${d.weather_seasons.low_shoulder_season}</dd>
+        <dt>Weather</dt><dd>${d.weather_seasons.weather_patterns}</dd>
+        <dt>Festivals / Ramadan</dt><dd>${d.weather_seasons.festivals_religious}</dd>
+      </dl>
     </div>
 
     <div class="detail-section">
@@ -322,18 +454,6 @@ function openDrawer(id) {
     </div>
 
     <div class="detail-section">
-      <h3>${ICONS.calendar} Weather, Seasons &amp; Cultural Calendar</h3>
-      <dl class="kv">
-        <dt>Best months</dt><dd>${d.weather_seasons.best_months}</dd>
-        <dt>Avoid months</dt><dd>${d.weather_seasons.avoid_months}</dd>
-        <dt>High season</dt><dd>${d.weather_seasons.high_season}</dd>
-        <dt>Low / shoulder</dt><dd>${d.weather_seasons.low_shoulder_season}</dd>
-        <dt>Weather</dt><dd>${d.weather_seasons.weather_patterns}</dd>
-        <dt>Festivals / Ramadan</dt><dd>${d.weather_seasons.festivals_religious}</dd>
-      </dl>
-    </div>
-
-    <div class="detail-section">
       <h3>Safety &amp; Logistics</h3>
       <dl class="kv">
         <dt>Safety</dt><dd>${d.safety_logistics.safety_notes}</dd>
@@ -346,6 +466,13 @@ function openDrawer(id) {
       <ul class="gap-list">${gaps}</ul>
     </div>
   `;
+
+  document.querySelectorAll('#climateList .climate-row').forEach(el => {
+    el.addEventListener('click', () => showClimateMonthDetail(d, Number(el.dataset.cmonth)));
+  });
+  if (selectedMonth !== 'all') {
+    showClimateMonthDetail(d, Number(selectedMonth));
+  }
 
   document.getElementById('drawerBackdrop').hidden = false;
   document.getElementById('detailDrawer').hidden = false;
@@ -364,6 +491,11 @@ function bindEvents() {
     document.getElementById(id).addEventListener('change', render);
   });
 
+  document.getElementById('monthFilter').addEventListener('change', e => {
+    selectedMonth = e.target.value;
+    render();
+  });
+
   document.getElementById('sortSelect').addEventListener('change', e => {
     const [k, dir] = e.target.value.split(':');
     sortKey = k;
@@ -379,9 +511,10 @@ function bindEvents() {
 
   document.getElementById('resetFilters').addEventListener('click', () => {
     document.getElementById('searchInput').value = '';
-    ['statusFilter', 'stopsFilter', 'wineFilter', 'skyteamFilter', 'allergyFilter'].forEach(id => {
+    ['monthFilter', 'statusFilter', 'stopsFilter', 'wineFilter', 'skyteamFilter', 'allergyFilter'].forEach(id => {
       document.getElementById(id).value = 'all';
     });
+    selectedMonth = 'all';
     hideDiscounted = false;
     document.getElementById('hideDiscountedChip').setAttribute('aria-pressed', 'false');
     render();

@@ -29,7 +29,8 @@ Use this file whenever adding destinations, filling research gaps, or updating r
 - **Never delete discounted destinations.** Keep them with `"status": "discounted"` so the rationale for ruling them out is preserved.
 - **Be honest about gaps.** If a field has not been researched or verified, set it to `"Not researched"` (or `"unknown"` for enums) and list the missing item in the destination's `gaps` array.
 - **Micro-destinations matter.** Populate `sub_destinations` with distinct towns/islands/coasts and contrast their vibes (like Jambiani vs Nungwi).
-- **Seasons & cultural calendar.** Always check:
+- **Seasons, monthly climate & cultural calendar.** Always check:
+  - `weather_seasons.monthly_climate`: 12-item array (`month` 1–12) with `high_c`, `low_c`, `rain_mm`, `rain_days`, `sea_c` (optional), `season` (`high`, `shoulder`, `low`, `avoid`), and optional `note` (e.g. Ramadan, trade winds, whales).
   - High vs low/shoulder seasons (weather + price).
   - Cyclone, monsoon, or trade-wind windows.
   - Religious/cultural events that affect alcohol, dining, or crowds (especially **Ramadan 2027**, expected roughly mid-February to mid-March 2027; Carnival; local holidays).
@@ -37,6 +38,6 @@ Use this file whenever adding destinations, filling research gaps, or updating r
 ## 3. Workflow for Agents
 
 1. Read `data/destinations.json` and check the `gaps` array for the target destination(s).
-2. Research missing fields using current, reputable sources (official travel advisories like FCDO, airline route maps, recent 2026–2027 hotel/restaurant pricing).
+2. Research missing fields using current, reputable sources (official travel advisories like FCDO, airline route maps, climate normals, recent 2026–2027 hotel/restaurant pricing).
 3. Update `data/destinations.json`, remove resolved items from `gaps`, update `last_updated` (YYYY-MM-DD), and adjust `rank` if warranted.
 4. Keep `index.html`, `styles.css`, and `app.js` zero-build (vanilla HTML/CSS/JS) so GitHub Pages deploys directly from `main`.

@@ -113,7 +113,24 @@
               "high_season": { "type": "string" },
               "low_shoulder_season": { "type": "string" },
               "weather_patterns": { "type": "string" },
-              "festivals_religious": { "type": "string" }
+              "festivals_religious": { "type": "string" },
+              "monthly_climate": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "required": ["month", "high_c", "low_c", "rain_mm", "season"],
+                  "properties": {
+                    "month": { "type": "integer", "minimum": 1, "maximum": 12 },
+                    "high_c": { "type": "number" },
+                    "low_c": { "type": "number" },
+                    "rain_mm": { "type": "number" },
+                    "rain_days": { "type": "integer" },
+                    "sea_c": { "type": "number" },
+                    "season": { "type": "string", "enum": ["high", "shoulder", "low", "avoid"] },
+                    "note": { "type": "string" }
+                  }
+                }
+              }
             }
           },
           "safety_logistics": {

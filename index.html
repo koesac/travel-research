@@ -27,12 +27,28 @@
         </div>
         <select id="sortSelect" aria-label="Sort destinations">
           <option value="rank:asc">Rank</option>
+          <option value="month:asc">Best for month</option>
           <option value="name:asc">A–Z</option>
           <option value="gaps:asc">Fewest gaps</option>
         </select>
       </div>
 
       <div class="filter-strip" role="region" aria-label="Filters">
+        <select id="monthFilter" aria-label="Compare month">
+          <option value="all">Month: Any</option>
+          <option value="1">Jan</option>
+          <option value="2">Feb</option>
+          <option value="3">Mar</option>
+          <option value="4">Apr</option>
+          <option value="5">May</option>
+          <option value="6">Jun</option>
+          <option value="7">Jul</option>
+          <option value="8">Aug</option>
+          <option value="9">Sep</option>
+          <option value="10">Oct</option>
+          <option value="11">Nov</option>
+          <option value="12">Dec</option>
+        </select>
         <button class="chip" id="hideDiscountedChip" aria-pressed="false">Hide discounted</button>
         <select id="statusFilter" aria-label="Status">
           <option value="all">Status: All</option>
@@ -79,13 +95,13 @@
             <th data-sort="rank">#</th>
             <th data-sort="name">Destination</th>
             <th data-sort="status">Status</th>
+            <th id="weatherColHeader">Weather / Best</th>
             <th>From London</th>
             <th>Hotels</th>
             <th>Wine</th>
             <th>Virgin / SkyTeam</th>
             <th>Snorkelling</th>
             <th>Nuts</th>
-            <th>Best Months</th>
             <th data-sort="gaps">Gaps</th>
           </tr>
         </thead>
