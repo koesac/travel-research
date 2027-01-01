@@ -10,6 +10,9 @@
   <header class="topbar">
     <div class="container topbar-inner">
       <div class="topbar-title">
+        <span class="brand-icon" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+        </span>
         <h1>Travel Research</h1>
         <span class="count-pill" id="resultCount">0</span>
       </div>
@@ -18,11 +21,14 @@
 
     <div class="container toolbar">
       <div class="search-row">
-        <input type="search" id="searchInput" placeholder="Search destinations, islands, activities..." autocomplete="off" />
+        <div class="search-wrap">
+          <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <input type="search" id="searchInput" placeholder="Search places, islands, vibes..." autocomplete="off" />
+        </div>
         <select id="sortSelect" aria-label="Sort destinations">
-          <option value="rank:asc">Sort: Rank</option>
-          <option value="name:asc">Sort: A–Z</option>
-          <option value="gaps:asc">Sort: Fewest gaps</option>
+          <option value="rank:asc">Rank</option>
+          <option value="name:asc">A–Z</option>
+          <option value="gaps:asc">Fewest gaps</option>
         </select>
       </div>
 
@@ -39,7 +45,7 @@
           <option value="discounted">Discounted</option>
         </select>
         <select id="stopsFilter" aria-label="Flight stops">
-          <option value="all">Stops: Any</option>
+          <option value="all">Flights: Any</option>
           <option value="direct_1">Direct / 1 stop</option>
           <option value="direct">Direct only</option>
           <option value="2_plus_stops">2+ stops</option>
@@ -94,7 +100,7 @@
   <div class="drawer-backdrop" id="drawerBackdrop" hidden></div>
   <aside class="detail-drawer" id="detailDrawer" hidden aria-label="Destination details">
     <div class="drawer-header">
-      <div>
+      <div class="drawer-title-wrap">
         <span class="badge" id="drawerStatus"></span>
         <h2 id="drawerTitle"></h2>
         <p class="drawer-sub" id="drawerSub"></p>

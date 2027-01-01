@@ -3,6 +3,37 @@ let sortKey = 'rank';
 let sortAsc = true;
 let hideDiscounted = false;
 
+const FLAGS = {
+  'Portugal': '🇵🇹',
+  'Cabo Verde': '🇨🇻',
+  'India': '🇮🇳',
+  'Tanzania': '🇹🇿',
+  'Indonesia': '🇮🇩',
+  'Vietnam': '🇻🇳',
+  'Comoros': '🇰🇲',
+  'Malaysia': '🇲🇾',
+  'France': '🇫🇷',
+  'Philippines': '🇵🇭',
+  'Kenya': '🇰🇪',
+  'São Tomé and Príncipe': '🇸🇹',
+  'Jamaica': '🇯🇲',
+  'Sri Lanka': '🇱🇰',
+  'Madagascar': '🇲🇬',
+  'Mozambique': '🇲🇿',
+  'Equatorial Guinea': '🇬🇶',
+  'Seychelles': '🇸🇨'
+};
+
+const ICONS = {
+  plane: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></svg>',
+  wine: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 22h8"/><path d="M7 10h10"/><path d="M12 15v7"/><path d="M12 15a5 5 0 0 0 5-5c0-2-.5-4-2-8H9c-1.5 4-2 6-2 8a5 5 0 0 0 5 5Z"/></svg>',
+  star: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>',
+  waves: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6c.6.5 1.2 1 2.5 1C7 7 7 5 9.5 5c2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/><path d="M2 12c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/><path d="M2 18c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/></svg>',
+  shield: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>',
+  calendar: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="4" rx="2" ry="2"/><line x1="16" x2="16" y1="2" y2="6"/><line x1="8" x2="8" y1="2" y2="6"/><line x1="3" x2="21" y1="10" y2="10"/></svg>',
+  chevron: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>'
+};
+
 const STATUS_LABELS = {
   top_pick: 'Top Pick',
   strong: 'Strong',
@@ -17,7 +48,7 @@ const SKYTEAM_LABELS = {
   direct_virgin: 'Virgin Direct',
   skyteam_partner: 'SkyTeam',
   non_alliance_partner: 'Partner',
-  none: 'None',
+  none: 'No SkyTeam',
   unknown: 'Unknown'
 };
 
@@ -26,6 +57,20 @@ const STOPS_LABELS = {
   '1_stop': '1 stop',
   '2_plus_stops': '2+ stops',
   unknown: 'Unknown'
+};
+
+const WINE_LABELS = {
+  yes: 'Cheap wine',
+  moderate: 'Mid wine',
+  no: 'Pricey wine',
+  unknown: 'Wine ?'
+};
+
+const NUT_LABELS = {
+  low: 'Low nuts',
+  moderate: 'Mod nuts',
+  high: 'High nuts',
+  unknown: 'Nuts ?'
 };
 
 async function init() {
@@ -70,11 +115,12 @@ function getFiltered() {
   });
 }
 
-function pillClass(val, goodVals, badVals) {
-  if (goodVals.includes(val)) return 'pill-green';
-  if (badVals.includes(val)) return 'pill-red';
-  if (val === 'unknown' || val === 'none') return 'pill-muted';
-  return 'pill-amber';
+function tagTone(val, greenVals, redVals, blueVals = []) {
+  if (greenVals.includes(val)) return 't-green';
+  if (blueVals.includes(val)) return 't-blue';
+  if (redVals.includes(val)) return 't-red';
+  if (val === 'unknown' || val === 'none') return 't-muted';
+  return 't-amber';
 }
 
 function updateFilterHighlights() {
@@ -97,67 +143,80 @@ function render() {
 
   // Desktop table
   const tbody = document.getElementById('tableBody');
-  tbody.innerHTML = rows.map(d => `
-    <tr class="${d.status === 'discounted' ? 'is-discounted' : ''}" data-id="${d.id}">
-      <td><strong>${d.rank}</strong></td>
-      <td>
-        <div class="dest-name">${d.name}</div>
-        <div class="dest-region">${d.country} &middot; ${d.region}</div>
-      </td>
-      <td><span class="badge b-${d.status}">${STATUS_LABELS[d.status] || d.status}</span></td>
-      <td>
-        <span class="${pillClass(d.flights_status.flight_stops, ['direct'], ['2_plus_stops'])}">${STOPS_LABELS[d.flights_status.flight_stops] || 'Unknown'}</span><br>
-        <span class="dest-region">${d.flights_status.travel_time_from_london || 'Not researched'}</span>
-      </td>
-      <td>${d.costs.hotel_nightly}</td>
-      <td><span class="${pillClass(d.alcohol_wine.good_cheap_wine, ['yes'], ['no'])}">${d.alcohol_wine.good_cheap_wine.toUpperCase()}</span><br><span class="dest-region">${d.alcohol_wine.wine_price}</span></td>
-      <td><span class="${pillClass(d.flights_status.virgin_skyteam, ['direct_virgin', 'skyteam_partner'], [])}">${SKYTEAM_LABELS[d.flights_status.virgin_skyteam]}</span></td>
-      <td><span class="${pillClass(d.ocean_activities.snorkelling_quality, ['excellent', 'good'], ['limited'])}">${d.ocean_activities.snorkelling_quality}</span></td>
-      <td><span class="${pillClass(d.nut_allergy.risk_level, ['low'], ['high'])}">${d.nut_allergy.risk_level.toUpperCase()}</span></td>
-      <td>${d.weather_seasons.best_months}</td>
-      <td>${d.gaps.length}</td>
-    </tr>
-  `).join('');
+  tbody.innerHTML = rows.map(d => {
+    const flag = FLAGS[d.country] || '🌍';
+    const stopsTone = tagTone(d.flights_status.flight_stops, ['direct'], ['2_plus_stops'], ['1_stop']);
+    const wineTone = tagTone(d.alcohol_wine.good_cheap_wine, ['yes'], ['no']);
+    const skyTone = tagTone(d.flights_status.virgin_skyteam, ['direct_virgin'], [], ['skyteam_partner']);
+    const snorkTone = tagTone(d.ocean_activities.snorkelling_quality, ['excellent'], ['limited'], ['good']);
+    const nutTone = tagTone(d.nut_allergy.risk_level, ['low'], ['high']);
+
+    return `
+      <tr class="${d.status === 'discounted' ? 'is-discounted' : ''}" data-id="${d.id}">
+        <td><span class="rank-num">${d.rank}</span></td>
+        <td>
+          <div class="dest-cell">
+            <span class="flag">${flag}</span>
+            <div>
+              <div class="dest-name">${d.name}</div>
+              <div class="dest-region">${d.country} &middot; ${d.region}</div>
+            </div>
+          </div>
+        </td>
+        <td><span class="badge b-${d.status}">${STATUS_LABELS[d.status] || d.status}</span></td>
+        <td>
+          <span class="tag ${stopsTone}">${ICONS.plane}${STOPS_LABELS[d.flights_status.flight_stops]}</span>
+          <div class="dest-region" style="margin-top:3px">${d.flights_status.travel_time_from_london || ''}</div>
+        </td>
+        <td>${d.costs.hotel_nightly}</td>
+        <td><span class="tag ${wineTone}">${ICONS.wine}${WINE_LABELS[d.alcohol_wine.good_cheap_wine]}</span></td>
+        <td><span class="tag ${skyTone}">${ICONS.star}${SKYTEAM_LABELS[d.flights_status.virgin_skyteam]}</span></td>
+        <td><span class="tag ${snorkTone}">${ICONS.waves}${d.ocean_activities.snorkelling_quality}</span></td>
+        <td><span class="tag ${nutTone}">${ICONS.shield}${NUT_LABELS[d.nut_allergy.risk_level]}</span></td>
+        <td>${d.weather_seasons.best_months}</td>
+        <td><span class="rank-num">${d.gaps.length}</span></td>
+      </tr>
+    `;
+  }).join('');
 
   // Mobile cards
   const mobile = document.getElementById('mobileView');
-  mobile.innerHTML = rows.map(d => `
-    <article class="dest-card ${d.status === 'discounted' ? 'is-discounted' : ''}" data-id="${d.id}">
-      <div class="card-top">
-        <div>
-          <div class="card-title"><span class="card-rank">#${d.rank}</span>${d.name}</div>
-          <div class="card-sub">${d.country} &middot; ${d.region}</div>
+  mobile.innerHTML = rows.map(d => {
+    const flag = FLAGS[d.country] || '🌍';
+    const stopsTone = tagTone(d.flights_status.flight_stops, ['direct'], ['2_plus_stops'], ['1_stop']);
+    const wineTone = tagTone(d.alcohol_wine.good_cheap_wine, ['yes'], ['no']);
+    const skyTone = tagTone(d.flights_status.virgin_skyteam, ['direct_virgin'], [], ['skyteam_partner']);
+    const snorkTone = tagTone(d.ocean_activities.snorkelling_quality, ['excellent'], ['limited'], ['good']);
+    const nutTone = tagTone(d.nut_allergy.risk_level, ['low'], ['high']);
+
+    return `
+      <article class="dest-card ${d.status === 'discounted' ? 'is-discounted' : ''}" data-id="${d.id}">
+        <div class="card-top">
+          <div class="card-head">
+            <span class="flag">${flag}</span>
+            <div>
+              <div class="card-title">#${d.rank} ${d.name}</div>
+              <div class="card-sub">${d.country} &middot; ${d.region}</div>
+            </div>
+          </div>
+          <span class="badge b-${d.status}">${STATUS_LABELS[d.status] || d.status}</span>
         </div>
-        <span class="badge b-${d.status}">${STATUS_LABELS[d.status] || d.status}</span>
-      </div>
-      <div class="card-grid">
-        <div class="card-metric">
-          <span class="card-label">From London</span>
-          <span class="card-val"><span class="${pillClass(d.flights_status.flight_stops, ['direct'], ['2_plus_stops'])}">${STOPS_LABELS[d.flights_status.flight_stops]}</span> · ${d.flights_status.travel_time_from_london}</span>
+
+        <div class="card-tags">
+          <span class="tag ${stopsTone}">${ICONS.plane}${STOPS_LABELS[d.flights_status.flight_stops]} · ${d.flights_status.travel_time_from_london}</span>
+          <span class="tag ${wineTone}">${ICONS.wine}${WINE_LABELS[d.alcohol_wine.good_cheap_wine]}</span>
+          <span class="tag ${skyTone}">${ICONS.star}${SKYTEAM_LABELS[d.flights_status.virgin_skyteam]}</span>
+          <span class="tag ${snorkTone}">${ICONS.waves}${d.ocean_activities.snorkelling_quality}</span>
+          <span class="tag ${nutTone}">${ICONS.shield}${NUT_LABELS[d.nut_allergy.risk_level]}</span>
         </div>
-        <div class="card-metric">
-          <span class="card-label">Virgin / SkyTeam</span>
-          <span class="card-val ${pillClass(d.flights_status.virgin_skyteam, ['direct_virgin', 'skyteam_partner'], [])}">${SKYTEAM_LABELS[d.flights_status.virgin_skyteam]}</span>
+
+        <div class="card-foot">
+          <span class="card-foot-item">${ICONS.calendar}${d.weather_seasons.best_months}</span>
+          <span class="card-foot-item">${d.gaps.length} gaps ${ICONS.chevron}</span>
         </div>
-        <div class="card-metric">
-          <span class="card-label">Wine</span>
-          <span class="card-val"><span class="${pillClass(d.alcohol_wine.good_cheap_wine, ['yes'], ['no'])}">${d.alcohol_wine.good_cheap_wine.toUpperCase()}</span></span>
-        </div>
-        <div class="card-metric">
-          <span class="card-label">Nut Allergy</span>
-          <span class="card-val ${pillClass(d.nut_allergy.risk_level, ['low'], ['high'])}">${d.nut_allergy.risk_level.toUpperCase()}</span>
-        </div>
-        <div class="card-metric">
-          <span class="card-label">Snorkelling</span>
-          <span class="card-val ${pillClass(d.ocean_activities.snorkelling_quality, ['excellent', 'good'], ['limited'])}">${d.ocean_activities.snorkelling_quality}</span>
-        </div>
-        <div class="card-metric">
-          <span class="card-label">Best Months</span>
-          <span class="card-val">${d.weather_seasons.best_months}</span>
-        </div>
-      </div>
-    </article>
-  `).join('');
+      </article>
+    `;
+  }).join('');
 
   document.querySelectorAll('#tableBody tr, #mobileView .dest-card').forEach(el => {
     el.addEventListener('click', () => openDrawer(el.dataset.id));
@@ -167,11 +226,12 @@ function render() {
 function openDrawer(id) {
   const d = DATA.destinations.find(x => x.id === id);
   if (!d) return;
+  const flag = FLAGS[d.country] || '🌍';
 
   const statusEl = document.getElementById('drawerStatus');
   statusEl.className = `badge b-${d.status}`;
   statusEl.textContent = `#${d.rank} · ${STATUS_LABELS[d.status] || d.status}`;
-  document.getElementById('drawerTitle').textContent = d.name;
+  document.getElementById('drawerTitle').textContent = `${flag} ${d.name}`;
   document.getElementById('drawerSub').textContent = `${d.country} · ${d.region}`;
 
   const subs = d.sub_destinations.map(s => `
@@ -192,17 +252,7 @@ function openDrawer(id) {
     </div>
 
     <div class="detail-section">
-      <h3>Sub-Destinations (Micro-Regions)</h3>
-      ${subs || '<p class="pill-muted">None listed yet.</p>'}
-    </div>
-
-    <div class="detail-section">
-      <h3>Beach + Activity Pairings</h3>
-      <ul class="pairing-list">${pairings}</ul>
-    </div>
-
-    <div class="detail-section">
-      <h3>Virgin Atlantic Gold &amp; Travel from London</h3>
+      <h3>${ICONS.plane} Travel from London &amp; Virgin Gold</h3>
       <dl class="kv">
         <dt>Stops</dt><dd>${STOPS_LABELS[d.flights_status.flight_stops] || 'Unknown'}</dd>
         <dt>Avg travel time</dt><dd>${d.flights_status.travel_time_from_london || 'Not researched'}</dd>
@@ -213,6 +263,16 @@ function openDrawer(id) {
         <dt>Flights cost</dt><dd>${d.costs.flights_from_london}</dd>
         <dt>Visa &amp; entry</dt><dd>${d.flights_status.visa_entry}</dd>
       </dl>
+    </div>
+
+    <div class="detail-section">
+      <h3>Sub-Destinations (Micro-Regions)</h3>
+      ${subs || '<p style="color:var(--muted)">None listed yet.</p>'}
+    </div>
+
+    <div class="detail-section">
+      <h3>Beach + Activity Pairings</h3>
+      <ul class="pairing-list">${pairings}</ul>
     </div>
 
     <div class="detail-section">
@@ -227,7 +287,7 @@ function openDrawer(id) {
     </div>
 
     <div class="detail-section">
-      <h3>Alcohol &amp; Wine</h3>
+      <h3>${ICONS.wine} Alcohol &amp; Wine</h3>
       <dl class="kv">
         <dt>Good cheap wine</dt><dd>${d.alcohol_wine.good_cheap_wine}</dd>
         <dt>Availability</dt><dd>${d.alcohol_wine.availability}</dd>
@@ -238,7 +298,7 @@ function openDrawer(id) {
     </div>
 
     <div class="detail-section">
-      <h3>Ocean, Snorkelling &amp; Sights</h3>
+      <h3>${ICONS.waves} Ocean, Snorkelling &amp; Sights</h3>
       <dl class="kv">
         <dt>Snorkelling</dt><dd>${d.ocean_activities.snorkelling_quality} — ${d.ocean_activities.snorkelling_notes}</dd>
         <dt>Other attractions</dt><dd>${d.ocean_activities.other_attractions}</dd>
@@ -246,7 +306,7 @@ function openDrawer(id) {
     </div>
 
     <div class="detail-section">
-      <h3>Nut Allergy (Peanuts &amp; Tree Nuts)</h3>
+      <h3>${ICONS.shield} Nut Allergy (Peanuts &amp; Tree Nuts)</h3>
       <dl class="kv">
         <dt>Overall risk</dt><dd><strong>${d.nut_allergy.risk_level.toUpperCase()}</strong></dd>
         <dt>Peanut risk</dt><dd>${d.nut_allergy.peanut_risk}</dd>
@@ -256,7 +316,7 @@ function openDrawer(id) {
     </div>
 
     <div class="detail-section">
-      <h3>Weather, Seasons &amp; Cultural Calendar</h3>
+      <h3>${ICONS.calendar} Weather, Seasons &amp; Cultural Calendar</h3>
       <dl class="kv">
         <dt>Best months</dt><dd>${d.weather_seasons.best_months}</dd>
         <dt>Avoid months</dt><dd>${d.weather_seasons.avoid_months}</dd>
