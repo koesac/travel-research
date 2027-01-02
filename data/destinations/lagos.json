@@ -1,0 +1,99 @@
+{
+  "id": "lagos",
+  "name": "Lagos",
+  "country": "Nigeria",
+  "region": "West Africa",
+  "rank": 24,
+  "status": "discounted",
+  "summary": "Direct daily Virgin Atlantic flight from London with full Gold benefits and electric music, art, and food energy—but discounted for this trip profile due to high peanut/groundnut allergy risk (suya spice/yaji everywhere), FCDO security advisories, intense megacity traffic, expensive imported wine, and limited quiet walking/beach appeal.",
+  "why_ranked": "Discounted for a relaxed beach + walking holiday. Despite direct Virgin Atlantic LHR–LOS flights (~6h 30m) and low everyday living costs, Lagos is a high-intensity megacity with severe peanut cross-contamination risk in local food, costly imported wine, significant pre-travel visa/entry bureaucracy, and FCDO security warnings across Nigeria requiring high vigilance.",
+  "sub_destinations": [
+    {
+      "name": "Victoria Island & Ikoyi",
+      "vibe": "Upscale, business, dining, nightlife",
+      "notes": "Most comfortable, secure base for visitors with top restaurants, galleries, and hotels—but traffic-congested and not a walking/countryside environment."
+    },
+    {
+      "name": "Tarkwa Bay & Ilashe (Lagos Lagoon / Barrier Islands)",
+      "vibe": "Boat-access beach, weekend escape",
+      "notes": "Sheltered beach and private beach houses reached by boat from Victoria Island. Fun for a day trip, though busy on weekends and far from an unbuilt Jambiani/Azores nature base."
+    },
+    {
+      "name": "Lekki & Lekki Conservation Centre",
+      "vibe": "Suburban, modern, canopy walkway",
+      "notes": "Home to the Lekki Conservation Centre boardwalk/canopy walk and Nike Art Gallery, though coastal sprawl and traffic dominate."
+    }
+  ],
+  "pairings": [
+    "Lagos city & culture (3–4 nights) + Tarkwa Bay / Ilashe beach day trip (1–2 days)",
+    "Regional West Africa pairing with Accra (short ~1h flight LOS–ACC)"
+  ],
+  "costs": {
+    "hotel_nightly": "£90–£180+ for reputable Victoria Island/Ikoyi hotels; cheaper guesthouses exist but security/power reliability favours mid-to-upscale stays",
+    "eating_out": "£5–£15 local spots; £20–£45+ upscale Victoria Island restaurants",
+    "daily_budget": "£110–£185 per person mid-range (driven by secure hotels & transport)",
+    "flights_from_london": "£766+ return Economy on Virgin Atlantic (Mar 2027)",
+    "vs_zanzibar": "Everyday local costs are cheaper than Zanzibar, but secure Victoria Island hotels, flights, and visa costs (~£300+ if using agency/standard channels) make total trip cost comparable or higher."
+  },
+  "alcohol_wine": {
+    "availability": "Widely available in Lagos (bars, clubs, restaurants, supermarkets)",
+    "beer_price": "£1–£2.50 for local Star, Gulder, or Trophy beer",
+    "wine_price": "High due to import duties; £25–£60+ in restaurants",
+    "good_cheap_wine": "no",
+    "notes": "Local beer and spirits are inexpensive, but wine is imported and expensive."
+  },
+  "flights_status": {
+    "virgin_skyteam": "direct_virgin",
+    "airlines": "Virgin Atlantic (daily direct LHR–LOS), British Airways (direct LHR–LOS), Air Peace (direct LGW–LOS), KLM (1-stop via AMS), Air France (1-stop via CDG)",
+    "gold_benefits": "Full Virgin Atlantic Flying Club Gold benefits on LHR–LOS (LHR Clubhouse, priority check-in/boarding, extra bag, Virgin Points & Tier Points)",
+    "flight_stops": "direct",
+    "travel_time_from_london": "6h 25m – 6h 45m direct",
+    "onward_transfer": "45–90+ min car transfer from Murtala Muhammed Airport (LOS) to Victoria Island/Ikoyi depending on traffic",
+    "routing_from_london": "Direct LHR–LOS on Virgin Atlantic",
+    "visa_entry": "UK citizens require a visa before travel (Nigeria eVisa online via NIS portal; visa on arrival is no longer available). Compulsory Yellow Fever certificate, online Nigeria Health Declaration Form, and digital Landing/Exit Cards (LeCard) required; passport valid 6+ months."
+  },
+  "ocean_activities": {
+    "snorkelling_quality": "limited",
+    "snorkelling_notes": "Rough Atlantic surf, poor visibility, and no coral reefs; swimming is mostly limited to sheltered Tarkwa Bay or hotel pools.",
+    "other_attractions": "Nike Art Gallery, Lekki Conservation Centre canopy walk, New Afrika Shrine (Afrobeats), Freedom Park, Badagry heritage sites, and vibrant contemporary art/music scene."
+  },
+  "food_dining": {
+    "local_restaurant_scene": "strong",
+    "notes": "Dynamic, flavourful local and contemporary Nigerian dining scene (jollof, pepper soup, grilled fish, buka spots, modern Lagos bistros)—but high peanut risk limits casual street/buka exploration."
+  },
+  "nut_allergy": {
+    "risk_level": "high",
+    "peanut_risk": "HIGH: Groundnuts (peanuts) are ubiquitous—suya spice (yaji) is ground peanut powder used across grilled meats and street food, alongside groundnut soup (miyan gyada), kuli-kuli, and peanut oil. Severe cross-contamination risk.",
+    "tree_nut_risk": "Moderate: Cashews, Nigerian walnuts (ukpa/asala), and coconut appear in snacks and regional dishes; egusi (melon seed) is common and sometimes mislabelled as nut/seed.",
+    "notes": "English is widely spoken, which helps in upscale Victoria Island restaurants, but there is no mandatory allergen labelling and high groundnut cross-contact in local kitchens. Emergency care: Lagoon Hospitals and Reddington Hospital in Victoria Island/Ikoyi."
+  },
+  "weather_seasons": {
+    "best_months": "November to February (dry season; Harmattan haze Dec–Jan)",
+    "avoid_months": "May to July and September to October (heavy rains and urban flooding)",
+    "high_season": "December ('Detty December' peak nightlife, concerts, and hotel prices)",
+    "low_shoulder_season": "January–February and August (short dry break)",
+    "weather_patterns": "Hot, humid tropical climate (28–33°C year-round). Long rainy season Apr–Jul (peak Jun with severe street flooding) and shorter rains Sep–Oct; dry season Nov–Mar.",
+    "festivals_religious": "'Detty December' (Dec, massive Afrobeats concerts & diaspora homecoming), Felabration (Oct), Lagos Photo Festival (Oct/Nov). Mixed Christian and Muslim population; no alcohol restrictions in Lagos.",
+    "monthly_climate": [
+      { "month": 1, "high_c": 32, "low_c": 23, "rain_mm": 15, "rain_days": 2, "sea_c": 27, "season": "shoulder", "note": "Dry Harmattan haze; quieter post-December" },
+      { "month": 2, "high_c": 33, "low_c": 25, "rain_mm": 40, "rain_days": 3, "sea_c": 28, "season": "shoulder", "note": "Hot and dry" },
+      { "month": 3, "high_c": 33, "low_c": 25, "rain_mm": 90, "rain_days": 6, "sea_c": 28, "season": "low", "note": "Humid; early storms" },
+      { "month": 4, "high_c": 32, "low_c": 25, "rain_mm": 140, "rain_days": 9, "sea_c": 29, "season": "low", "note": "Rainy season begins" },
+      { "month": 5, "high_c": 31, "low_c": 24, "rain_mm": 250, "rain_days": 14, "sea_c": 29, "season": "avoid", "note": "Heavy rain & flooding risk" },
+      { "month": 6, "high_c": 29, "low_c": 23, "rain_mm": 380, "rain_days": 18, "sea_c": 27, "season": "avoid", "note": "Wettest month; severe traffic flooding" },
+      { "month": 7, "high_c": 28, "low_c": 23, "rain_mm": 240, "rain_days": 14, "sea_c": 26, "season": "avoid", "note": "Wet and overcast" },
+      { "month": 8, "high_c": 28, "low_c": 23, "rain_mm": 80, "rain_days": 8, "sea_c": 25, "season": "shoulder", "note": "August break; cooler & drier" },
+      { "month": 9, "high_c": 29, "low_c": 23, "rain_mm": 180, "rain_days": 13, "sea_c": 26, "season": "avoid", "note": "Second rainy peak" },
+      { "month": 10, "high_c": 30, "low_c": 24, "rain_mm": 160, "rain_days": 11, "sea_c": 27, "season": "avoid", "note": "Wet; Felabration festival" },
+      { "month": 11, "high_c": 32, "low_c": 24, "rain_mm": 55, "rain_days": 5, "sea_c": 28, "season": "shoulder", "note": "Drying out; good pre-December window" },
+      { "month": 12, "high_c": 32, "low_c": 24, "rain_mm": 20, "rain_days": 2, "sea_c": 28, "season": "high", "note": "Detty December peak crowds & prices" }
+    ]
+  },
+  "safety_logistics": {
+    "safety_notes": "FCDO advises against all travel to many Nigerian states; while Lagos is not under a blanket 'all travel' ban, FCDO warns of high street/vehicle crime, kidnapping, scams, and road risks. Use pre-arranged hotel transfers or vetted ride-hailing and stay in Victoria Island/Ikoyi.",
+    "infrastructure": "Severe traffic congestion ('go-slow'), reliance on backup generators for power, and poor walkability outside gated/island pockets. Not suited to independent countryside exploration."
+  },
+  "gaps": [
+    "Confirm current 2027 Nigeria eVisa total fee for UK citizens via official NIS portal"
+  ]
+}

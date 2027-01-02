@@ -1,0 +1,105 @@
+{
+  "id": "cape-town",
+  "name": "Cape Town & Western Cape",
+  "country": "South Africa",
+  "region": "Southern Africa",
+  "rank": 3,
+  "status": "top_pick",
+  "summary": "Seasonal direct Virgin Atlantic flight from London with full Gold benefits, world-class cheap local wine, outstanding non-hotel dining, dramatic coastal and mountain walking, and easy beach + Winelands + safari pairings—only held back by cold Atlantic water, seasonal Virgin schedule (Oct–Mar), and standard urban security awareness.",
+  "why_ranked": "Hits almost every preference in the traveller profile: direct Virgin Atlantic LHR–CPT with Gold perks, arguably the best good-cheap-wine value anywhere, an extraordinary independent restaurant scene, Azores-level coastal/mountain walking (Table Mountain, Cape Peninsula, Garden Route), and visa-free English-speaking ease for managing nut allergies. Ranked just behind the easiest short-haul Atlantic picks due to the 11h 45m flight, cold Atlantic ocean for swimming/snorkelling, and urban safety precautions.",
+  "sub_destinations": [
+    {
+      "name": "Noordhoek, Kommetjie & Kalk Bay (False Bay / South Peninsula)",
+      "vibe": "Laid-back, coastal, walkable, local",
+      "notes": "Closest in spirit to Jambiani's slower pace: Kalk Bay has independent cafes, tidal pools, and a working fishing harbour; Noordhoek and Kommetjie offer wide, unbuilt beaches and dramatic coastal walks. False Bay water is noticeably warmer than the Atlantic side."
+    },
+    {
+      "name": "City Bowl, Sea Point & Green Point",
+      "vibe": "Urban, food-focused, walkable promenade",
+      "notes": "Best base for independent restaurants, coffee culture, and Table Mountain / Lion's Head hikes, with the Sea Point promenade for long flat walks. Avoid overpaying for Camps Bay's resort-heavy strip."
+    },
+    {
+      "name": "Cape Winelands (Stellenbosch, Franschhoek, Swartland)",
+      "vibe": "Countryside, wine, mountain hiking, slow pace",
+      "notes": "45–75 minutes from Cape Town. Outstanding cellar-door tastings, farm-to-table dining, and green valley walks. Swartland (Riebeek Kasteel) is quieter and less touristy than Franschhoek."
+    },
+    {
+      "name": "Hermanus, Paternoster & Garden Route (Wilderness, Nature's Valley)",
+      "vibe": "Wild coast, whales, unbuilt beaches, forest hikes",
+      "notes": "Ideal 2–4 night add-on: Hermanus for southern right whales (Jul–Nov) and cliff paths; Paternoster for quiet West Coast fishing-village charm; Wilderness and Nature's Valley for lush coastal hiking."
+    }
+  ],
+  "pairings": [
+    "Cape Town / Kalk Bay (4–5 nights) + Cape Winelands (2–3 nights) + Hermanus or Garden Route (3–4 nights)",
+    "Cape Town + malaria-free Eastern Cape safari (Addo Elephant National Park or private reserves via short flight to Gqeberha/PLZ) or Kruger (direct domestic flight CPT–MQP/SZK)"
+  ],
+  "costs": {
+    "hotel_nightly": "£70–£140 mid-range guesthouses/boutique stays (shoulder); £110–£220 peak Dec–Feb",
+    "eating_out": "£10–£25 per person at strong local restaurants; £35–£60 for top-tier tasting menus",
+    "daily_budget": "£95–£160 per person mid-range",
+    "flights_from_london": "£628–£752 return Economy on Virgin Atlantic (Feb–Apr 2027); £1,694+ Premium; £3,473+ Upper Class",
+    "vs_zanzibar": "Generally better value than Zanzibar for hotel quality, food, and especially wine; flights are comparable or slightly higher in peak Dec–Jan summer."
+  },
+  "alcohol_wine": {
+    "availability": "Widely available everywhere with no religious restrictions; world-renowned local wine industry",
+    "beer_price": "£2–£3.50 (ZAR 45–80) for local craft or Castle/Black Label",
+    "wine_price": "£4–£10 retail for excellent local bottles; £10–£22 in restaurants",
+    "good_cheap_wine": "yes",
+    "notes": "One of the best destinations in the world for good, cheap wine—Stellenbosch, Swartland, Constantia, and Hemel-en-Aarde wines cost a fraction of UK prices."
+  },
+  "flights_status": {
+    "virgin_skyteam": "direct_virgin",
+    "airlines": "Virgin Atlantic (seasonal direct LHR–CPT, Oct–Mar, up to 11x/week in peak summer), British Airways (year-round direct LHR–CPT), KLM (1-stop via AMS), Air France (1-stop via CDG)",
+    "gold_benefits": "Full Virgin Atlantic Flying Club Gold benefits on seasonal LHR–CPT (LHR Clubhouse, priority check-in/boarding, extra bag, Virgin Points & Tier Points) and SkyTeam Elite Plus perks on KLM/Air France year-round",
+    "flight_stops": "direct",
+    "travel_time_from_london": "11h 30m – 11h 55m direct overnight",
+    "onward_transfer": "20–30 min Uber/transfer to City Bowl; 40–50 min to Kalk Bay/Noordhoek or Stellenbosch",
+    "routing_from_london": "Direct LHR–CPT on Virgin Atlantic (Oct–Mar) or 1-stop via AMS/CDG on KLM/Air France (Apr–Sep)",
+    "visa_entry": "Visa-free for UK citizens up to 90 days (passport valid 30+ days past departure with 2 blank pages). From 1 July 2026, all travellers must submit an online traveller declaration before travel. Yellow fever certificate only if arriving from a risk country."
+  },
+  "ocean_activities": {
+    "snorkelling_quality": "moderate",
+    "snorkelling_notes": "Cold Atlantic water (13–17°C) requires a wetsuit, though kelp-forest snorkelling at Windmill Beach / Simon's Town (with penguins and shysharks) and False Bay (17–21°C) is unique and rewarding.",
+    "other_attractions": "Table Mountain & Cape Point hiking, Kirstenbosch Botanical Gardens, Boulders Beach penguins, Cape Winelands tastings, tidal pools (St James, Dalebrook), whale watching (Jul–Nov), and easy domestic flights to Kruger or Eastern Cape safaris."
+  },
+  "food_dining": {
+    "local_restaurant_scene": "strong",
+    "notes": "World-class independent restaurant scene: seafood in Kalk Bay, Cape Malay cuisine in Bo-Kaap, braai/steak, artisan bakeries, and farm-to-table Winelands dining at very reasonable GBP prices."
+  },
+  "nut_allergy": {
+    "risk_level": "low",
+    "peanut_risk": "Low in mainstream Western, seafood, and braai dining; watch for peanuts in Cape Malay satay/snacks and Asian-fusion spots.",
+    "tree_nut_risk": "Low-to-moderate: almonds and cashews appear in Cape Malay curries, bobotie, and artisan bakery/pastry items; macadamias are grown locally and used in some salads and desserts.",
+    "notes": "English is widely spoken, hospitality staff are generally well-trained on food allergies, and packaged foods carry allergen labelling. High-standard private hospitals (Mediclinic Cape Town, Netcare Christiaan Barnard Memorial) are close by."
+  },
+  "weather_seasons": {
+    "best_months": "November to March (warm, dry southern summer); October and April for shoulder-season value and hiking",
+    "avoid_months": "June to August (cool, wet, windy Mediterranean winter—though still good for whales and cosy Winelands trips)",
+    "high_season": "Mid-December to February",
+    "low_shoulder_season": "October–November and March–April (best shoulder balance); May–September (low)",
+    "weather_patterns": "Mediterranean climate: hot, dry, sunny summers (Nov–Mar) with strong SE 'Cape Doctor' winds; cool, wet winters (Jun–Aug). Atlantic sea is cold year-round due to the Benguela Current; False Bay is 3–5°C warmer.",
+    "festivals_religious": "Cape Town Minstrel Carnival / Tweede Nuwe Jaar (2 Jan), Cape Town Cycle Tour (Mar), Cape Town International Jazz Festival (Mar/Apr), Hermanus Whale Festival (late Sep/Oct). Predominantly Christian with a significant Cape Malay Muslim community; no alcohol restrictions for visitors.",
+    "monthly_climate": [
+      { "month": 1, "high_c": 26, "low_c": 16, "rain_mm": 15, "rain_days": 3, "sea_c": 18, "season": "high", "note": "Peak summer; dry, sunny, windy; Minstrel Carnival" },
+      { "month": 2, "high_c": 27, "low_c": 16, "rain_mm": 17, "rain_days": 3, "sea_c": 18, "season": "high", "note": "Warmest, driest month; Virgin direct flights" },
+      { "month": 3, "high_c": 25, "low_c": 14, "rain_mm": 20, "rain_days": 4, "sea_c": 17, "season": "shoulder", "note": "Sweet spot: warm, less wind, lower rates" },
+      { "month": 4, "high_c": 23, "low_c": 12, "rain_mm": 41, "rain_days": 6, "sea_c": 16, "season": "shoulder", "note": "Great hiking & Winelands autumn colours" },
+      { "month": 5, "high_c": 20, "low_c": 9, "rain_mm": 69, "rain_days": 9, "sea_c": 15, "season": "low", "note": "Winter rains start; Virgin seasonal pause" },
+      { "month": 6, "high_c": 18, "low_c": 8, "rain_mm": 93, "rain_days": 11, "sea_c": 14, "season": "avoid", "note": "Wettest, coolest winter weather" },
+      { "month": 7, "high_c": 18, "low_c": 7, "rain_mm": 82, "rain_days": 10, "sea_c": 14, "season": "avoid", "note": "Cool and wet; whale season begins" },
+      { "month": 8, "high_c": 18, "low_c": 8, "rain_mm": 77, "rain_days": 10, "sea_c": 14, "season": "avoid", "note": "Wet winter; West Coast wildflowers late Aug" },
+      { "month": 9, "high_c": 19, "low_c": 9, "rain_mm": 40, "rain_days": 7, "sea_c": 15, "season": "low", "note": "Spring warming; peak whales in Hermanus" },
+      { "month": 10, "high_c": 21, "low_c": 11, "rain_mm": 30, "rain_days": 5, "sea_c": 16, "season": "shoulder", "note": "Virgin direct resumes; wildflowers & whales" },
+      { "month": 11, "high_c": 24, "low_c": 13, "rain_mm": 14, "rain_days": 3, "sea_c": 17, "season": "shoulder", "note": "Dry, warm, pre-Christmas value" },
+      { "month": 12, "high_c": 25, "low_c": 15, "rain_mm": 17, "rain_days": 3, "sea_c": 18, "season": "high", "note": "Peak festive surge; book well ahead" }
+    ]
+  },
+  "safety_logistics": {
+    "safety_notes": "No FCDO 'avoid travel' warnings anywhere in South Africa, though petty and violent crime requires standard urban awareness: use Uber at night, avoid isolated trails alone, and stick to well-reviewed neighbourhoods. Monitor occasional electricity/water updates.",
+    "infrastructure": "Excellent roads (drive on the left like the UK), easy car hire, ubiquitous Uber, reliable mobile networks, and top-tier private healthcare."
+  },
+  "gaps": [
+    "Verify CPT return lounge access for Virgin Atlantic Gold (Bidvest Premier / Slow Lounge)",
+    "Check 2027 boutique hotel rates in Kalk Bay / Noordhoek for March and November shoulder windows"
+  ]
+}
