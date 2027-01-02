@@ -8,6 +8,7 @@ let map = null;
 let markerLayer = null;
 
 const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+const MONTH_LETTERS = ['J', 'F', 'M', 'A', 'M', 'J', 'J', 'A', 'S', 'O', 'N', 'D'];
 
 const FLAGS = {
   'Portugal': '🇵🇹',
@@ -146,8 +147,22 @@ function tempRangePos(low, high, minAll = 8, maxAll = 36) {
   return { left, width: Math.max(12, right - left) };
 }
 
+function renderYearStrip(d, extraClass = '') {
+  const arr = d.weather_seasons && d.weather_seasons.monthly_climate;
+  if (!Array.isArray(arr) || arr.length === 0) return '';
+  const cells = arr.map(m => {
+    const rainPct = Math.min(100, Math.round((m.rain_mm / 250) * 100));
+    const tip = `${MONTHS[m.month - 1]}: ${m.low_c}°–${m.high_c}°C · ${m.rain_mm}mm rain (${m.season})`;
+    return `<span class="ys-cell ys-${m.season}" title="${tip}"><span class="ys-rain" style="height:${rainPct}%"></span><span class="ys-label">${MONTH_LETTERS[m.month - 1]}</span></span>`;
+  }).join('');
+  return `<div class="year-strip ${extraClass}" aria-label="12-month season and rainfall strip">${cells}</div>`;
+}
+
 function renderMonthSummary(d, m) {
-  if (m === 'all') return d.weather_seasons.best_months;
+  if (m === 'all') {
+    const strip = renderYearStrip(d);
+    return `<div>${d.weather_seasons.best_months}</div>${strip}`;
+  }
   const md = getMonthData(d, m);
   if (!md) {
     return `<span class="dest-region">No ${MONTHS[Number(m) - 1]} data yet</span>`;
@@ -412,6 +427,8 @@ function render() {
       }
     }
 
+    const cardStrip = selectedMonth === 'all' ? renderYearStrip(d, 'card-year-strip') : '';
+
     return `
       <article class="dest-card ${d.status === 'discounted' ? 'is-discounted' : ''}" data-id="${d.id}">
         <div class="card-top">
@@ -433,6 +450,8 @@ function render() {
           <span class="tag ${snorkTone}">${ICONS.waves}<span class="tag-text">${d.ocean_activities.snorkelling_quality}</span></span>
           <span class="tag ${nutTone}">${ICONS.shield}<span class="tag-text">${NUT_LABELS[d.nut_allergy.risk_level]}</span></span>
         </div>
+
+        ${cardStrip}
 
         <div class="card-foot">
           <span class="card-foot-item">${ICONS.calendar}${d.weather_seasons.best_months}</span>

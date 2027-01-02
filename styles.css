@@ -233,6 +233,46 @@ tbody tr.is-discounted { opacity: 0.55; }
 .dest-name { font-weight: 650; color: var(--text); }
 .dest-region { font-size: 12px; color: var(--muted); }
 
+/* 12-Month Glanceable Season + Rain Strip */
+.year-strip {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 2px;
+  margin-top: 5px;
+  min-width: 148px;
+  max-width: 210px;
+}
+.card-year-strip {
+  max-width: 100%;
+  margin-top: 0;
+  margin-bottom: 10px;
+}
+.ys-cell {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 18px;
+  border-radius: 4px;
+  font-size: 9px;
+  font-weight: 700;
+  overflow: hidden;
+  user-select: none;
+}
+.ys-high { background: var(--green-soft); color: var(--green); }
+.ys-shoulder { background: var(--accent-soft); color: var(--accent); }
+.ys-low { background: var(--amber-soft); color: var(--amber); }
+.ys-avoid { background: var(--red-soft); color: var(--red); }
+.ys-rain {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(2, 132, 199, 0.35);
+  pointer-events: none;
+}
+.ys-label { position: relative; z-index: 1; line-height: 1; }
+
 /* Icon Pills */
 .tag {
   display: inline-flex;
