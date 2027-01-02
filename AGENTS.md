@@ -1,6 +1,6 @@
 # Agent & Research Instructions (`AGENTS.md`)
 
-Use this file whenever adding destinations, filling research gaps, or updating rankings in `data/destinations.json`.
+Use this file whenever adding destinations, filling research gaps, or updating rankings.
 
 ## 1. Traveller Profile & Hard Constraints
 
@@ -23,9 +23,10 @@ Use this file whenever adding destinations, filling research gaps, or updating r
   - Never assume a destination is safe. Always separate **peanut risk** vs **tree nut risk** (e.g. almonds in Portuguese sweets, candlenut/kemiri and peanut sauce in Indonesia, peanut oil/garnishes in Vietnam/SE Asia).
   - Note EU/local allergen labelling laws, language barriers, and proximity to emergency medical care.
 
-## 2. Data Model & Editing Rules
+## 2. Data Model & Anti-Truncation Editing Rules
 
-- All destination data lives in `data/destinations.json` and must conform to `data/schema.json`.
+- **One file per destination:** Destination data lives in `data/destinations/<id>.json` (~4–6 KB each) and is registered in `data/index.json` (~1 KB). Every destination file must conform to `data/schema.json`.
+- **NEVER edit or rewrite the legacy monolithic `data/destinations.json`.** It is too large for connector file-read tools and risks truncation. Only create or update individual files in `data/destinations/<id>.json` and update `data/index.json` when adding a new destination.
 - **Never delete discounted destinations.** Keep them with `"status": "discounted"` so the rationale for ruling them out is preserved.
 - **Be honest about gaps.** If a field has not been researched or verified, set it to `"Not researched"` (or `"unknown"` for enums) and list the missing item in the destination's `gaps` array.
 - **Micro-destinations matter.** Populate `sub_destinations` with distinct towns/islands/coasts and contrast their vibes (like Jambiani vs Nungwi).
@@ -37,7 +38,8 @@ Use this file whenever adding destinations, filling research gaps, or updating r
 
 ## 3. Workflow for Agents
 
-1. Read `data/destinations.json` and check the `gaps` array for the target destination(s).
+1. Read `data/index.json` to see existing destination IDs, then read only the specific `data/destinations/<id>.json` file(s) you need to edit.
 2. Research missing fields using current, reputable sources (official travel advisories like FCDO, airline route maps, climate normals, recent 2026–2027 hotel/restaurant pricing).
-3. Update `data/destinations.json`, remove resolved items from `gaps`, update `last_updated` (YYYY-MM-DD), and adjust `rank` if warranted.
+3. Update `data/destinations/<id>.json` (and append the new `id` to `data/index.json` if adding a new destination), remove resolved items from `gaps`, update `last_updated` (YYYY-MM-DD), and adjust `rank` if warranted.
 4. Keep `index.html`, `styles.css`, and `app.js` zero-build (vanilla HTML/CSS/JS) so GitHub Pages deploys directly from `main`.
+5. Every push/PR is automatically checked by `.github/workflows/validate.yml` (JSON validity, required keys, anti-truncation guards, and `node --check app.js`).

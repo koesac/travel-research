@@ -1,0 +1,82 @@
+name: Validate Travel Research Data & Code
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Check JavaScript syntax
+        run: node --check app.js
+
+      - name: Validate destination data and guard against truncation
+        run: |
+          python3 - <<'EOF'
+          import json, os, sys
+
+          REQUIRED_KEYS = [
+              "id", "rank", "name", "country", "region", "status",
+              "summary", "why_ranked", "weather_seasons", "flights_status",
+              "costs", "food_dining", "alcohol_wine", "ocean_activities",
+              "nut_allergy", "safety_logistics", "sub_destinations",
+              "pairings", "gaps"
+          ]
+
+          errors = []
+
+          if os.path.exists("data/index.json"):
+              with open("data/index.json", "r", encoding="utf-8") as f:
+                  idx = json.load(f)
+              ids = idx.get("destinations", [])
+              if not isinstance(ids, list) or len(ids) < 15:
+                  errors.append(f"data/index.json has unexpectedly few destinations ({len(ids)}).")
+              seen = set()
+              for dest_id in ids:
+                  if dest_id in seen:
+                      errors.append(f"Duplicate id in data/index.json: {dest_id}")
+                  seen.add(dest_id)
+                  path = os.path.join("data", "destinations", f"{dest_id}.json")
+                  if not os.path.exists(path):
+                      errors.append(f"Missing destination file: {path}")
+                      continue
+                  if os.path.getsize(path) < 500:
+                      errors.append(f"Destination file suspiciously small (possible truncation): {path}")
+                  try:
+                      with open(path, "r", encoding="utf-8") as df:
+                          d = json.load(df)
+                  except Exception as e:
+                      errors.append(f"Invalid JSON in {path}: {e}")
+                      continue
+                  if d.get("id") != dest_id:
+                      errors.append(f"{path}: id '{d.get('id')}' does not match filename '{dest_id}'")
+                  missing = [k for k in REQUIRED_KEYS if k not in d]
+                  if missing:
+                      errors.append(f"{path}: missing required keys {missing}")
+          elif os.path.exists("data/destinations.json"):
+              with open("data/destinations.json", "r", encoding="utf-8") as f:
+                  data = json.load(f)
+              dests = data.get("destinations", [])
+              if len(dests) < 15:
+                  errors.append(f"data/destinations.json has unexpectedly few destinations ({len(dests)}).")
+              for d in dests:
+                  missing = [k for k in REQUIRED_KEYS if k not in d]
+                  if missing:
+                      errors.append(f"Destination {d.get('id', '?')}: missing required keys {missing}")
+          else:
+              errors.append("Neither data/index.json nor data/destinations.json exists.")
+
+          if errors:
+              print("VALIDATION FAILED:")
+              for err in errors:
+                  print(" -", err)
+              sys.exit(1)
+
+          print("All destination files and JS syntax validated successfully.")
+          EOF

@@ -179,9 +179,27 @@ function renderMonthSummary(d, m) {
   `;
 }
 
-async function init() {
+async function loadDestinations() {
+  try {
+    const idxRes = await fetch('data/index.json');
+    if (idxRes.ok) {
+      const idx = await idxRes.json();
+      if (Array.isArray(idx.destinations) && idx.destinations.length > 0) {
+        const list = await Promise.all(
+          idx.destinations.map(id => fetch(`data/destinations/${id}.json`).then(r => r.json()))
+        );
+        return { last_updated: idx.last_updated || '', destinations: list };
+      }
+    }
+  } catch (_) {
+    // Fall back to legacy monolithic file
+  }
   const res = await fetch('data/destinations.json');
-  DATA = await res.json();
+  return res.json();
+}
+
+async function init() {
+  DATA = await loadDestinations();
   bindEvents();
   render();
 }
@@ -630,7 +648,7 @@ function buildComboChartSvg(arr, activeM) {
 function buildClimateWidget(d, focusMonth = null) {
   const arr = d.weather_seasons && d.weather_seasons.monthly_climate;
   if (!Array.isArray(arr) || arr.length === 0) {
-    return `<div class="climate-empty">Monthly climate chart ready — add <code>monthly_climate</code> (12 months of high/low °C, rain mm &amp; season) in <code>data/destinations.json</code> to display the visual breakdown.</div>`;
+    return `<div class="climate-empty">Monthly climate chart ready — add <code>monthly_climate</code> (12 months of high/low °C, rain mm &amp; season) in <code>data/destinations/${d.id}.json</code> to display the visual breakdown.</div>`;
   }
 
   const minAll = Math.min(...arr.map(x => x.low_c));
