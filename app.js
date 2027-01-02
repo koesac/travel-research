@@ -466,10 +466,97 @@ function render() {
   });
 }
 
+function buildComboChartSvg(arr, activeM) {
+  const W = 520, H = 156;
+  const padL = 28, padR = 30, padT = 12, padB = 26;
+  const plotW = W - padL - padR;
+  const plotH = H - padT - padB;
+  const colW = plotW / 12;
+
+  const minT = Math.min(10, Math.floor((Math.min(...arr.map(x => x.low_c)) - 2) / 5) * 5);
+  const maxT = Math.max(35, Math.ceil((Math.max(...arr.map(x => x.high_c)) + 2) / 5) * 5);
+  const maxR = Math.max(200, Math.ceil(Math.max(...arr.map(x => x.rain_mm)) / 50) * 50);
+
+  const xOf = idx => padL + colW * idx + colW / 2;
+  const yTemp = t => padT + plotH - ((t - minT) / (maxT - minT)) * plotH;
+  const yRain = r => padT + plotH - (r / maxR) * (plotH * 0.75);
+
+  const gridLines = [minT, Math.round((minT + maxT) / 2), maxT].map(t => {
+    const y = yTemp(t);
+    return `
+      <line x1="${padL}" y1="${y}" x2="${W - padR}" y2="${y}" stroke="#e2e8f0" stroke-dasharray="2 3" />
+      <text x="${padL - 4}" y="${y + 3}" text-anchor="end" font-size="9.5" fill="#64748b">${t}°</text>
+    `;
+  }).join('');
+
+  const rainAxis = `
+    <text x="${W - padR + 4}" y="${padT + plotH}" font-size="9" fill="#0284c7">0mm</text>
+    <text x="${W - padR + 4}" y="${yRain(maxR) + 3}" font-size="9" fill="#0284c7">${maxR}</text>
+  `;
+
+  const bars = arr.map((m, i) => {
+    const bw = Math.max(10, colW * 0.52);
+    const x = xOf(i) - bw / 2;
+    const y = yRain(m.rain_mm);
+    const h = Math.max(1, padT + plotH - y);
+    return `<rect x="${x.toFixed(1)}" y="${y.toFixed(1)}" width="${bw.toFixed(1)}" height="${h.toFixed(1)}" rx="2.5" fill="#38bdf8" opacity="0.45" />`;
+  }).join('');
+
+  const hiPts = arr.map((m, i) => `${xOf(i).toFixed(1)},${yTemp(m.high_c).toFixed(1)}`);
+  const loPts = arr.map((m, i) => `${xOf(i).toFixed(1)},${yTemp(m.low_c).toFixed(1)}`);
+  const bandPoly = [...hiPts, ...[...loPts].reverse()].join(' ');
+
+  const hasSea = arr.some(m => m.sea_c != null);
+  const seaLine = hasSea
+    ? `<polyline fill="none" stroke="#0d9488" stroke-width="1.6" stroke-dasharray="3 2" points="${arr.map((m, i) => m.sea_c != null ? `${xOf(i).toFixed(1)},${yTemp(m.sea_c).toFixed(1)}` : '').filter(Boolean).join(' ')}" />`
+    : '';
+
+  const seasonStrip = arr.map((m, i) => {
+    const x = padL + colW * i + 2;
+    const c = SEASON_COLORS[m.season] || '#94a3b8';
+    return `<rect x="${x.toFixed(1)}" y="${padT + plotH + 4}" width="${(colW - 4).toFixed(1)}" height="4" rx="2" fill="${c}" />`;
+  }).join('');
+
+  const labels = arr.map((m, i) => `
+    <text x="${xOf(i).toFixed(1)}" y="${H - 4}" text-anchor="middle" font-size="10" font-weight="600" fill="#475569">${MONTHS[m.month - 1]}</text>
+  `).join('');
+
+  const hits = arr.map((m, i) => `
+    <rect class="chart-hit ${activeM === m.month ? 'is-selected' : ''}" data-cmonth="${m.month}" x="${(padL + colW * i).toFixed(1)}" y="${padT}" width="${colW.toFixed(1)}" height="${plotH + 10}" rx="4" />
+  `).join('');
+
+  return `
+    <div class="climate-chart-card">
+      <div class="climate-chart-head">
+        <span class="chart-legend">
+          <span class="chart-key"><span class="ck-swatch" style="background:#ea580c"></span>High °C</span>
+          <span class="chart-key"><span class="ck-swatch" style="background:#0284c7"></span>Low °C</span>
+          ${hasSea ? '<span class="chart-key"><span class="ck-swatch" style="background:#0d9488"></span>Sea °C</span>' : ''}
+          <span class="chart-key"><span class="ck-bar" style="background:rgba(56,189,248,0.6)"></span>Rain mm</span>
+        </span>
+        <span>Tap a month for details</span>
+      </div>
+      <svg class="climate-svg" viewBox="0 0 ${W} ${H}" role="img" aria-label="Annual temperature and rainfall chart">
+        ${gridLines}
+        ${rainAxis}
+        ${bars}
+        <polygon points="${bandPoly}" fill="#fb923c" opacity="0.22" />
+        <polyline fill="none" stroke="#ea580c" stroke-width="2" points="${hiPts.join(' ')}" />
+        <polyline fill="none" stroke="#0284c7" stroke-width="1.6" points="${loPts.join(' ')}" />
+        ${seaLine}
+        ${seasonStrip}
+        ${labels}
+        ${hits}
+      </svg>
+      <div class="climate-detail-box" id="climateDetailBox" hidden></div>
+    </div>
+  `;
+}
+
 function buildClimateWidget(d) {
   const arr = d.weather_seasons && d.weather_seasons.monthly_climate;
   if (!Array.isArray(arr) || arr.length === 0) {
-    return `<div class="climate-empty">Monthly climate chart ready — add <code>monthly_climate</code> (12 months of high/low °C, rain mm &amp; season) in <code>data/destinations.json</code> to display the Apple Weather–style visual breakdown.</div>`;
+    return `<div class="climate-empty">Monthly climate chart ready — add <code>monthly_climate</code> (12 months of high/low °C, rain mm &amp; season) in <code>data/destinations.json</code> to display the visual breakdown.</div>`;
   }
 
   const minAll = Math.min(...arr.map(x => x.low_c));
@@ -497,14 +584,14 @@ function buildClimateWidget(d) {
   }).join('');
 
   return `
+    ${buildComboChartSvg(arr, activeM)}
     <details class="climate-collapsible">
       <summary class="climate-toggle">
-        <span class="climate-toggle-label">${ICONS.sun} Weather by month</span>
+        <span class="climate-toggle-label">${ICONS.sun} Full 12-month table</span>
         <span class="climate-toggle-right">${summaryBadge}<span class="climate-chevron">${ICONS.chevron}</span></span>
       </summary>
       <div class="climate-body">
         <div class="climate-list" id="climateList">${rowsHtml}</div>
-        <div class="climate-detail-box" id="climateDetailBox" hidden></div>
       </div>
     </details>
   `;
@@ -517,7 +604,7 @@ function showClimateMonthDetail(d, monthNum) {
   const box = document.getElementById('climateDetailBox');
   if (!m || !box) return;
 
-  document.querySelectorAll('#climateList .climate-row').forEach(el => {
+  document.querySelectorAll('#climateList .climate-row, .chart-hit').forEach(el => {
     el.classList.toggle('is-selected', Number(el.dataset.cmonth) === monthNum);
   });
 
@@ -652,7 +739,7 @@ function openDrawer(id) {
     </div>
   `;
 
-  document.querySelectorAll('#climateList .climate-row').forEach(el => {
+  document.querySelectorAll('#climateList .climate-row, .chart-hit').forEach(el => {
     el.addEventListener('click', () => showClimateMonthDetail(d, Number(el.dataset.cmonth)));
   });
   if (selectedMonth !== 'all') {

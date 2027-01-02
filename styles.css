@@ -273,6 +273,33 @@ tbody tr.is-discounted { opacity: 0.55; }
 }
 .ys-label { position: relative; z-index: 1; line-height: 1; }
 
+/* Inline SVG Combo Climate Chart */
+.climate-chart-card {
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 10px 10px 8px;
+  margin-bottom: 10px;
+}
+.climate-chart-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 6px;
+  font-size: 11.5px;
+  color: var(--muted);
+}
+.chart-legend { display: inline-flex; flex-wrap: wrap; gap: 10px; }
+.chart-key { display: inline-flex; align-items: center; gap: 4px; font-weight: 600; color: var(--text); }
+.ck-swatch { width: 10px; height: 3px; border-radius: 2px; display: inline-block; }
+.ck-bar { width: 8px; height: 8px; border-radius: 2px; display: inline-block; }
+.climate-svg { width: 100%; height: auto; display: block; overflow: visible; }
+.chart-hit { cursor: pointer; fill: transparent; }
+.chart-hit:hover { fill: rgba(2, 132, 199, 0.08); }
+.chart-hit.is-selected { fill: rgba(2, 132, 199, 0.14); }
+
 /* Icon Pills */
 .tag {
   display: inline-flex;
@@ -565,12 +592,12 @@ tbody tr.is-discounted { opacity: 0.55; }
 .s-avoid { background: var(--red-soft); color: var(--red); }
 
 .climate-detail-box {
-  background: var(--surface-2);
+  background: var(--surface);
   border: 1px solid var(--border);
   border-radius: 10px;
-  padding: 10px 12px;
-  font-size: 13px;
-  margin-top: 10px;
+  padding: 8px 10px;
+  font-size: 12.5px;
+  margin-top: 8px;
 }
 .climate-empty {
   background: var(--surface-2);
