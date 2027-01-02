@@ -1,0 +1,204 @@
+{
+  "id": "pemba",
+  "name": "Pemba Island",
+  "country": "Tanzania",
+  "region": "East Africa / Indian Ocean",
+  "rank": 5,
+  "status": "strong",
+  "summary": "Zanzibar's quieter, greener sister island with world-class coral reefs at Misali Island and deep Swahili culture.",
+  "why_ranked": "Closest cultural match to Jambiani with the best snorkelling reef of the shortlist, but dropped from #2 because hotels aren't much cheaper, alcohol is restricted, and local dining outside lodges is limited.",
+  "sub_destinations": [
+    {
+      "name": "West Coast / Misali Island area",
+      "vibe": "Reefs + eco-lodges",
+      "notes": "Access to Misali marine sanctuary (20–40 m visibility, 300+ fish species, turtles)."
+    },
+    {
+      "name": "Chake Chake / Mkoani",
+      "vibe": "Local towns",
+      "notes": "Main airport (PMA) and ferry port (Mkoani)."
+    }
+  ],
+  "pairings": [
+    "Tanzanian mainland safari (Selous/Nyerere or Serengeti) + Pemba",
+    "Stone Town + Pemba"
+  ],
+  "costs": {
+    "hotel_nightly": "€61–136/night sampled on Hotels.com (close to Zanzibar prices)",
+    "eating_out": "Mostly lodge-based; limited independent restaurants",
+    "daily_budget": "Not researched",
+    "flights_from_london": "Via Dar es Salaam or Zanzibar (+ $85–310 ZNZ–PMA hop)",
+    "vs_zanzibar": "Similar cost to Zanzibar, not significantly cheaper"
+  },
+  "alcohol_wine": {
+    "availability": "Restricted — licensed hotels/bars only; rare in villages",
+    "beer_price": "Volatile (2024 shortage doubled prices)",
+    "wine_price": "Imported, expensive",
+    "good_cheap_wine": "no",
+    "notes": "Overwhelmingly Muslim island. March 2026 ban on alcohol outside tourist areas during Ramadan."
+  },
+  "flights_status": {
+    "virgin_skyteam": "skyteam_partner",
+    "airlines": "Kenya Airways (SkyTeam) to Nairobi/Zanzibar + Auric Air / Coastal / Air Tanzania to PMA",
+    "gold_benefits": "SkyTeam Elite Plus on Kenya Airways leg (verify KQ routing)",
+    "flight_stops": "2_plus_stops",
+    "travel_time_from_london": "~14–17h total (via Nairobi/Doha/Dar + light aircraft)",
+    "onward_transfer": "25–40m flight from ZNZ (or 1h10 from DAR), or 2h fast ferry from Stone Town",
+    "routing_from_london": "London → Nairobi or Dar/Zanzibar → Pemba (PMA)",
+    "visa_entry": "Tanzania visa required for UK passports"
+  },
+  "ocean_activities": {
+    "snorkelling_quality": "excellent",
+    "snorkelling_notes": "Misali Island inner lagoon & Coral Gardens: 20–40 m visibility, green turtles, 40+ coral species ($40–100 day trips). Best June–Oct.",
+    "other_attractions": "Clove plantations, Ngezi Forest, Swahili ruins, dhow trips."
+  },
+  "food_dining": {
+    "local_restaurant_scene": "limited",
+    "notes": "Far fewer independent non-hotel restaurants than Jambiani or Stone Town."
+  },
+  "nut_allergy": {
+    "risk_level": "unknown",
+    "peanut_risk": "Not researched (groundnuts used in some East African dishes)",
+    "tree_nut_risk": "Not researched (cashews/coconuts common in Zanzibar archipelago)",
+    "notes": "Lodge-based dining allows direct chef communication, but remote medical care is a factor."
+  },
+  "weather_seasons": {
+    "best_months": "June to October (best diving/snorkelling visibility 20–35 m, calm seas)",
+    "avoid_months": "March–May (long rains)",
+    "high_season": "July–Oct, Dec–Feb",
+    "low_shoulder_season": "April, May, November (lower hotel rates)",
+    "weather_patterns": "Tropical; calmer and clearer June–Oct.",
+    "festivals_religious": "Ramadan 2027 (approx. mid-Feb to mid-Mar 2027) — expect strict alcohol bans outside tourist hotels and daytime dining limits.",
+    "monthly_climate": [
+      {
+        "month": 1,
+        "high_c": 32,
+        "low_c": 23,
+        "rain_mm": 45,
+        "rain_days": 7,
+        "sea_c": 28,
+        "season": "high",
+        "note": "Hot, dry, calm seas"
+      },
+      {
+        "month": 2,
+        "high_c": 32,
+        "low_c": 23,
+        "rain_mm": 26,
+        "rain_days": 5,
+        "sea_c": 28,
+        "season": "high",
+        "note": "Driest month; Ramadan 2027 starts mid-Feb"
+      },
+      {
+        "month": 3,
+        "high_c": 32,
+        "low_c": 24,
+        "rain_mm": 103,
+        "rain_days": 11,
+        "sea_c": 29,
+        "season": "low",
+        "note": "Ramadan 2027 ends mid-Mar; rains build"
+      },
+      {
+        "month": 4,
+        "high_c": 31,
+        "low_c": 24,
+        "rain_mm": 258,
+        "rain_days": 17,
+        "sea_c": 29,
+        "season": "avoid",
+        "note": "Long rains peak; some lodges close"
+      },
+      {
+        "month": 5,
+        "high_c": 29,
+        "low_c": 23,
+        "rain_mm": 283,
+        "rain_days": 19,
+        "sea_c": 28,
+        "season": "avoid",
+        "note": "Wettest month (long rains)"
+      },
+      {
+        "month": 6,
+        "high_c": 29,
+        "low_c": 21,
+        "rain_mm": 95,
+        "rain_days": 11,
+        "sea_c": 27,
+        "season": "shoulder",
+        "note": "Drying out; Misali vis improves"
+      },
+      {
+        "month": 7,
+        "high_c": 28,
+        "low_c": 20,
+        "rain_mm": 77,
+        "rain_days": 13,
+        "sea_c": 25,
+        "season": "high",
+        "note": "Cooler, dry, top reef visibility"
+      },
+      {
+        "month": 8,
+        "high_c": 28,
+        "low_c": 20,
+        "rain_mm": 72,
+        "rain_days": 13,
+        "sea_c": 25,
+        "season": "high",
+        "note": "Prime snorkelling & diving"
+      },
+      {
+        "month": 9,
+        "high_c": 29,
+        "low_c": 20,
+        "rain_mm": 71,
+        "rain_days": 12,
+        "sea_c": 25,
+        "season": "high",
+        "note": "Clear water; low humidity"
+      },
+      {
+        "month": 10,
+        "high_c": 30,
+        "low_c": 21,
+        "rain_mm": 100,
+        "rain_days": 12,
+        "sea_c": 26,
+        "season": "shoulder",
+        "note": "Warming up; great snorkelling"
+      },
+      {
+        "month": 11,
+        "high_c": 31,
+        "low_c": 22,
+        "rain_mm": 145,
+        "rain_days": 13,
+        "sea_c": 27,
+        "season": "low",
+        "note": "Short rains; lower hotel rates"
+      },
+      {
+        "month": 12,
+        "high_c": 31,
+        "low_c": 23,
+        "rain_mm": 98,
+        "rain_days": 12,
+        "sea_c": 28,
+        "season": "high",
+        "note": "Festive peak; warm sea"
+      }
+    ]
+  },
+  "safety_logistics": {
+    "safety_notes": "Quiet and safe; soft bags required for light aircraft.",
+    "infrastructure": "Basic; ferry can cancel in rough weather."
+  },
+  "gaps": [
+    "Budget guesthouse options on Pemba",
+    "Exact Kenya Airways SkyTeam routing from LHR",
+    "Peanut & tree nut allergy protocols at Pemba lodges"
+  ]
+}

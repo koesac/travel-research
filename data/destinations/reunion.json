@@ -1,0 +1,208 @@
+{
+  "id": "reunion",
+  "name": "Réunion Island",
+  "country": "France",
+  "region": "Indian Ocean",
+  "rank": 10,
+  "status": "good",
+  "summary": "Dramatic volcanic cirques, roadless Mafate hiking, French/Creole culture, and easy European infrastructure — weaker on beaches.",
+  "why_ranked": "Great for your walking side with French wine and 1-stop Air France SkyTeam access, but limited beaches/swimming rules.",
+  "sub_destinations": [
+    {
+      "name": "West Coast (Saint-Gilles / Saint-Leu)",
+      "vibe": "Lagoon + sunsets",
+      "notes": "Easiest base; swimming only in lagoon/designated zones due to sharks."
+    },
+    {
+      "name": "Cirque de Mafate / Cilaos / Salazie",
+      "vibe": "Mountain hiking",
+      "notes": "Mafate is roadless (foot-only, gîtes); Cilaos has thermal springs & Piton des Neiges."
+    },
+    {
+      "name": "Saint-Denis",
+      "vibe": "Creole capital",
+      "notes": "Creole houses, markets, seafront."
+    }
+  ],
+  "pairings": [
+    "Mountain cirque hiking + West Coast lagoon",
+    "Pair with Mauritius for beaches"
+  ],
+  "costs": {
+    "hotel_nightly": "Not researched (French/Euro pricing)",
+    "eating_out": "Not researched",
+    "daily_budget": "Not researched",
+    "flights_from_london": "Via Paris (Air France — SkyTeam)",
+    "vs_zanzibar": "Not researched"
+  },
+  "alcohol_wine": {
+    "availability": "Widely available (France)",
+    "beer_price": "Not researched",
+    "wine_price": "Not researched (French supermarket wine)",
+    "good_cheap_wine": "yes",
+    "notes": "French overseas department — good wine and local rum widely available."
+  },
+  "flights_status": {
+    "virgin_skyteam": "skyteam_partner",
+    "airlines": "Air France (SkyTeam) via Paris CDG/ORY",
+    "gold_benefits": "Full Virgin Gold / SkyTeam Elite Plus perks on Air France (lounge, priority, extra bag, 60% tier bonus)",
+    "flight_stops": "1_stop",
+    "travel_time_from_london": "~14–16h (1 stop via Paris)",
+    "onward_transfer": "Hire car from Saint-Denis (RUN)",
+    "routing_from_london": "London → Paris → Saint-Denis (RUN)",
+    "visa_entry": "Verify UK passport rules (French overseas department, non-Schengen; usually 90 days visa-free)."
+  },
+  "ocean_activities": {
+    "snorkelling_quality": "limited",
+    "snorkelling_notes": "Swimming/board sports banned in 300 m coastal strip except lagoon & designated zones due to sharks.",
+    "other_attractions": "Piton de la Fournaise active volcano, Mafate/Cilaos/Salazie cirques, Tamil temples, vanilla plantations."
+  },
+  "food_dining": {
+    "local_restaurant_scene": "strong",
+    "notes": "French-Creole bistros, markets, and mountain gîtes."
+  },
+  "nut_allergy": {
+    "risk_level": "moderate",
+    "peanut_risk": "Low–moderate (EU allergen laws apply as France)",
+    "tree_nut_risk": "Moderate (French pastries/desserts)",
+    "notes": "EU 14-allergen regulations and French hospital standards make this much safer than SE Asia or remote Indian Ocean."
+  },
+  "weather_seasons": {
+    "best_months": "May to November (cool, dry hiking season)",
+    "avoid_months": "December to April (hot, wet, cyclone risk)",
+    "high_season": "July–Nov",
+    "low_shoulder_season": "May–June",
+    "weather_patterns": "Mountain microclimates; check ONF for trail closures (chart shows Saint-Denis coast).",
+    "festivals_religious": "Not researched",
+    "monthly_climate": [
+      {
+        "month": 1,
+        "high_c": 30,
+        "low_c": 24,
+        "rain_mm": 270,
+        "rain_days": 14,
+        "sea_c": 27,
+        "season": "avoid",
+        "note": "Hot, humid, peak cyclone risk"
+      },
+      {
+        "month": 2,
+        "high_c": 30,
+        "low_c": 24,
+        "rain_mm": 280,
+        "rain_days": 14,
+        "sea_c": 28,
+        "season": "avoid",
+        "note": "Wettest month; cyclone risk"
+      },
+      {
+        "month": 3,
+        "high_c": 30,
+        "low_c": 23,
+        "rain_mm": 265,
+        "rain_days": 14,
+        "sea_c": 28,
+        "season": "avoid",
+        "note": "Heavy rains; cyclones possible"
+      },
+      {
+        "month": 4,
+        "high_c": 29,
+        "low_c": 22,
+        "rain_mm": 135,
+        "rain_days": 11,
+        "sea_c": 27,
+        "season": "low",
+        "note": "Rains easing; lush waterfalls"
+      },
+      {
+        "month": 5,
+        "high_c": 28,
+        "low_c": 21,
+        "rain_mm": 95,
+        "rain_days": 10,
+        "sea_c": 26,
+        "season": "shoulder",
+        "note": "Dry hiking season starts"
+      },
+      {
+        "month": 6,
+        "high_c": 26,
+        "low_c": 19,
+        "rain_mm": 65,
+        "rain_days": 8,
+        "sea_c": 25,
+        "season": "shoulder",
+        "note": "Cooler, drier; great cirque hiking"
+      },
+      {
+        "month": 7,
+        "high_c": 25,
+        "low_c": 18,
+        "rain_mm": 50,
+        "rain_days": 8,
+        "sea_c": 24,
+        "season": "high",
+        "note": "Dry austral winter; whales arrive"
+      },
+      {
+        "month": 8,
+        "high_c": 25,
+        "low_c": 18,
+        "rain_mm": 55,
+        "rain_days": 9,
+        "sea_c": 23,
+        "season": "high",
+        "note": "Coolest & crispest for Mafate trails"
+      },
+      {
+        "month": 9,
+        "high_c": 26,
+        "low_c": 19,
+        "rain_mm": 50,
+        "rain_days": 8,
+        "sea_c": 24,
+        "season": "high",
+        "note": "Dry, clear mountain mornings"
+      },
+      {
+        "month": 10,
+        "high_c": 27,
+        "low_c": 20,
+        "rain_mm": 45,
+        "rain_days": 7,
+        "sea_c": 25,
+        "season": "high",
+        "note": "Driest month; Grand Raid race"
+      },
+      {
+        "month": 11,
+        "high_c": 28,
+        "low_c": 21,
+        "rain_mm": 65,
+        "rain_days": 6,
+        "sea_c": 26,
+        "season": "shoulder",
+        "note": "Warm & mostly dry before summer"
+      },
+      {
+        "month": 12,
+        "high_c": 29,
+        "low_c": 23,
+        "rain_mm": 160,
+        "rain_days": 10,
+        "sea_c": 27,
+        "season": "low",
+        "note": "Rains & humidity build"
+      }
+    ]
+  },
+  "safety_logistics": {
+    "safety_notes": "Level 1 (normal precautions); occasional demonstrations.",
+    "infrastructure": "Modern French roads (steep/hairpins), hospitals, car hire easy."
+  },
+  "gaps": [
+    "Hotel, car hire, and Air France flight costs",
+    "Exact UK entry confirmation for Réunion"
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "id": "bazaruto",
+  "name": "Bazaruto Archipelago (via Vilanculos)",
+  "country": "Mozambique",
+  "region": "Southern Africa / Indian Ocean",
+  "rank": 18,
+  "status": "discounted",
+  "summary": "Stunning white-sand marine national park off southern Mozambique, but resort-only on the islands.",
+  "why_ranked": "Discounted on cost: island stays average $1,850–$2,390/night. Only viable on a budget if based in mainland Vilanculos for day trips.",
+  "sub_destinations": [
+    {
+      "name": "Bazaruto / Benguerra Islands",
+      "vibe": "Ultra-luxury resort",
+      "notes": "$1,850–2,390/night; little local community life."
+    },
+    {
+      "name": "Vilanculos (Mainland)",
+      "vibe": "Sleepy gateway town",
+      "notes": "Backpacker/mid-range stays; dhow/speedboat day trips to Two-Mile Reef."
+    }
+  ],
+  "pairings": [
+    "South Africa safari (Kruger via Johannesburg) + Vilanculos/Bazaruto"
+  ],
+  "costs": {
+    "hotel_nightly": "$1,850–2,390/night on islands; much cheaper in Vilanculos",
+    "eating_out": "Not researched",
+    "daily_budget": "Marine park & island landing fees add up",
+    "flights_from_london": "Virgin Atlantic direct LHR–JNB + Airlink to Vilankulo (VNX)",
+    "vs_zanzibar": "Far more expensive on the islands"
+  },
+  "alcohol_wine": {
+    "availability": "Available",
+    "beer_price": "Not researched",
+    "wine_price": "South African wines available",
+    "good_cheap_wine": "unknown",
+    "notes": "Not researched."
+  },
+  "flights_status": {
+    "virgin_skyteam": "direct_virgin",
+    "airlines": "Virgin Atlantic LHR–Johannesburg + Airlink/LAM to VNX",
+    "gold_benefits": "Full Virgin Gold on LHR–JNB leg",
+    "flight_stops": "1_stop",
+    "travel_time_from_london": "~15–17h (11h direct to JNB + 1.5h to VNX)",
+    "onward_transfer": "30–60m boat or 10–15m helicopter to islands",
+    "routing_from_london": "London → Johannesburg → Vilankulo (VNX) → boat/heli",
+    "visa_entry": "UK eTA required online at least 5 working days before travel; 6 months validity + 2 blank pages."
+  },
+  "ocean_activities": {
+    "snorkelling_quality": "excellent",
+    "snorkelling_notes": "Two-Mile Reef, dugongs, whale sharks (Oct–early Dec).",
+    "other_attractions": "Dunes, dhow sailing."
+  },
+  "food_dining": {
+    "local_restaurant_scene": "limited",
+    "notes": "Resort-only on islands; small expat/beach town scene in Vilanculos."
+  },
+  "nut_allergy": {
+    "risk_level": "unknown",
+    "peanut_risk": "Not researched (peanuts used in some Mozambican stews like matapa)",
+    "tree_nut_risk": "Not researched (cashews are a major Mozambican crop)",
+    "notes": "Both peanuts and cashews are common in Mozambican cuisine."
+  },
+  "weather_seasons": {
+    "best_months": "May to October (cooler, drier); Nov–Mar for diving",
+    "avoid_months": "Dec–Mar (rainy season)",
+    "high_season": "Jun–Oct",
+    "low_shoulder_season": "Not researched",
+    "weather_patterns": "Dry winter May–Oct.",
+    "festivals_religious": "Not researched"
+  },
+  "safety_logistics": {
+    "safety_notes": "Inhambane Province is far from northern Cabo Delgado FCDO no-go zone, but violent crime/road accidents occur elsewhere.",
+    "infrastructure": "Easy flights from JNB."
+  },
+  "gaps": [
+    "Discounted on cost — revisit only if pairing with South Africa via Vilanculos"
+  ]
+}

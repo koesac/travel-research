@@ -1,0 +1,74 @@
+{
+  "id": "aldabra",
+  "name": "Aldabra Atoll",
+  "country": "Seychelles",
+  "region": "Indian Ocean",
+  "rank": 21,
+  "status": "discounted",
+  "summary": "UNESCO raised coral atoll with ~180,000 giant tortoises — one of the most protected places on Earth.",
+  "why_ranked": "Discounted: expedition-cruise or charter only, $250/day impact fee, no hotels/airstrip, and piracy security requirements.",
+  "sub_destinations": [
+    {
+      "name": "Aldabra Atoll",
+      "vibe": "Strict UNESCO reserve",
+      "notes": "No overnight land stays; sleep aboard vessel; SIF staff escort mandatory."
+    }
+  ],
+  "pairings": [
+    "Alternative: La Digue & Praslin (main Seychelles) for giant tortoises & beaches"
+  ],
+  "costs": {
+    "hotel_nightly": "No hotels — liveaboard/expedition cruise only",
+    "eating_out": "Included on vessel",
+    "daily_budget": "$250/person/day impact fee + expedition cruise cost",
+    "flights_from_london": "To Mahé + multi-day vessel or charter to Assumption Island",
+    "vs_zanzibar": "Orders of magnitude more expensive"
+  },
+  "alcohol_wine": {
+    "availability": "Aboard expedition vessel only",
+    "beer_price": "Vessel pricing",
+    "wine_price": "Vessel pricing",
+    "good_cheap_wine": "no",
+    "notes": "Expedition cruise."
+  },
+  "flights_status": {
+    "virgin_skyteam": "none",
+    "airlines": "Expedition operators (e.g. Ponant, SSAB Ltd) from Mahé",
+    "gold_benefits": "None on expedition",
+    "flight_stops": "2_plus_stops",
+    "travel_time_from_london": "Multi-day expedition (flight to Mahé + days at sea or charter)",
+    "onward_transfer": "Liveaboard vessel from Mahé or charter to Assumption Island + 45 km boat",
+    "routing_from_london": "London → Mahé → Expedition vessel",
+    "visa_entry": "Prior Seychelles Islands Foundation authorisation required"
+  },
+  "ocean_activities": {
+    "snorkelling_quality": "excellent",
+    "snorkelling_notes": "Pristine lagoon & reefs; strict no-take reserve.",
+    "other_attractions": "~180,000 giant tortoises, frigatebirds."
+  },
+  "food_dining": {
+    "local_restaurant_scene": "limited",
+    "notes": "None — uninhabited reserve."
+  },
+  "nut_allergy": {
+    "risk_level": "high",
+    "peanut_risk": "Managed by cruise ship",
+    "tree_nut_risk": "Managed by cruise ship",
+    "notes": "Extreme remoteness (>1,000 km from Mahé); emergency evacuation insurance mandatory."
+  },
+  "weather_seasons": {
+    "best_months": "Expedition sailing windows (typically Nov–Apr)",
+    "avoid_months": "SE trade wind rough seas",
+    "high_season": "Expedition-dependent",
+    "low_shoulder_season": "Not applicable",
+    "weather_patterns": "Remote Indian Ocean atoll.",
+    "festivals_religious": "None"
+  },
+  "safety_logistics": {
+    "safety_notes": "SIF notes liveaboard activity has been compromised by regional piracy; security detail required.",
+    "infrastructure": "No airstrip, jetty, or hotels."
+  },
+  "gaps": [
+    "Discounted — impractical for a standard holiday"
+  ]
+}

@@ -1,0 +1,214 @@
+{
+  "id": "cabo-verde",
+  "name": "Cabo Verde (Mindelo & Santo Antão + Boa Vista)",
+  "country": "Cabo Verde",
+  "region": "West Africa / Atlantic",
+  "rank": 3,
+  "status": "top_pick",
+  "summary": "Warm Creole hospitality ('morabeza'), live music in Mindelo, dramatic hiking on Santo Antão, and quiet dunes on Boa Vista.",
+  "why_ranked": "Strong culture, great walking, affordable local food and wine, and much closer to London than East Africa or Asia.",
+  "sub_destinations": [
+    {
+      "name": "Mindelo (São Vicente)",
+      "vibe": "Cultural port city + music",
+      "notes": "Colonial streets, morna/funaná bars, fish market, Laginha urban beach; quieter São Pedro & Salamansa."
+    },
+    {
+      "name": "Santo Antão",
+      "vibe": "Walkers' paradise",
+      "notes": "Green valleys, cobbled trails, cliffside villages, eco-lodges. Reliable 1h ferry (~€15) from Mindelo."
+    },
+    {
+      "name": "Boa Vista",
+      "vibe": "Quiet dunes + beaches",
+      "notes": "18 km Santa Monica beach, loggerhead turtles (Jun–Oct); quieter than Sal."
+    },
+    {
+      "name": "Fogo",
+      "vibe": "Volcano + wine/coffee",
+      "notes": "Active volcano climb, local Fogo wine and coffee."
+    }
+  ],
+  "pairings": [
+    "Mindelo city/music + Santo Antão hiking (1 week)",
+    "Add Boa Vista beach for a 10–14 day trip"
+  ],
+  "costs": {
+    "hotel_nightly": "€35–55/night for simple room/residencial in Mindelo/Santo Antão",
+    "eating_out": "Cheap meal ~$4.60; casual cachupa/fish lunch €6–10 in Mindelo (€12–18 on Sal); mid-range meal for 2 ~5,250 CVE (~£45)",
+    "daily_budget": "€50–70/day solo mid-range (excl. inter-island flights)",
+    "flights_from_london": "Not researched",
+    "vs_zanzibar": "Noticeably cheaper hotels and food"
+  },
+  "alcohol_wine": {
+    "availability": "Widely available",
+    "beer_price": "~$2.40 local beer",
+    "wine_price": "~$6.50–7.00 mid-range bottle (Portuguese & local Fogo wine)",
+    "good_cheap_wine": "yes",
+    "notes": "Easy access to affordable Portuguese wine plus local grogue rum and Fogo wines."
+  },
+  "flights_status": {
+    "virgin_skyteam": "none",
+    "airlines": "TUI (direct to Sal/Boa Vista), TAP via Lisbon to São Vicente",
+    "gold_benefits": "No Virgin/SkyTeam coverage",
+    "flight_stops": "1_stop",
+    "travel_time_from_london": "~6h direct (Sal/Boa Vista) or ~8–10h 1-stop via Lisbon (São Vicente)",
+    "onward_transfer": "1h reliable ferry (~€15) from Mindelo to Santo Antão",
+    "routing_from_london": "Direct to Sal/Boa Vista or 1-stop via Lisbon to Mindelo (VXE)",
+    "visa_entry": "Not researched (check current UK airport security tax / visa-free rules)"
+  },
+  "ocean_activities": {
+    "snorkelling_quality": "unknown",
+    "snorkelling_notes": "Atlantic swells and trade winds (Nov–Mar); diving exists on São Vicente, but snorkelling quality not yet verified.",
+    "other_attractions": "Live music bars, Santo Antão mountain trails, Fogo volcano, turtle nesting (Jun–Oct)."
+  },
+  "food_dining": {
+    "local_restaurant_scene": "strong",
+    "notes": "Lively independent restaurants and music bars in Mindelo; village eateries on Santo Antão."
+  },
+  "nut_allergy": {
+    "risk_level": "unknown",
+    "peanut_risk": "Not researched (check cachupa/stews & West African influences)",
+    "tree_nut_risk": "Not researched",
+    "notes": "Portuguese/Creole spoken; English less common outside Sal/Boa Vista. Needs dedicated allergy research."
+  },
+  "weather_seasons": {
+    "best_months": "April to June (easing winds, clear skies, fewer crowds) or Oct–Dec (greenest for hiking)",
+    "avoid_months": "Aug–Oct (warmer, humid, scattered showers); Nov–Mar has strong trade winds",
+    "high_season": "November to March",
+    "low_shoulder_season": "May–June, October–November (best value)",
+    "weather_patterns": "22–28°C in Mindelo; dry most of the year.",
+    "festivals_religious": "Mindelo Carnival in February (biggest in the country).",
+    "monthly_climate": [
+      {
+        "month": 1,
+        "high_c": 25,
+        "low_c": 19,
+        "rain_mm": 10,
+        "rain_days": 1,
+        "sea_c": 23,
+        "season": "high",
+        "note": "Dry; strong NE trade winds"
+      },
+      {
+        "month": 2,
+        "high_c": 25,
+        "low_c": 19,
+        "rain_mm": 5,
+        "rain_days": 1,
+        "sea_c": 22,
+        "season": "high",
+        "note": "Mindelo Carnival; windy"
+      },
+      {
+        "month": 3,
+        "high_c": 25,
+        "low_c": 19,
+        "rain_mm": 4,
+        "rain_days": 1,
+        "sea_c": 22,
+        "season": "high",
+        "note": "Dry; trade winds"
+      },
+      {
+        "month": 4,
+        "high_c": 26,
+        "low_c": 20,
+        "rain_mm": 1,
+        "rain_days": 0,
+        "sea_c": 23,
+        "season": "shoulder",
+        "note": "Winds easing; clear skies"
+      },
+      {
+        "month": 5,
+        "high_c": 26,
+        "low_c": 21,
+        "rain_mm": 1,
+        "rain_days": 0,
+        "sea_c": 23,
+        "season": "shoulder",
+        "note": "Great value; dry & sunny"
+      },
+      {
+        "month": 6,
+        "high_c": 27,
+        "low_c": 22,
+        "rain_mm": 2,
+        "rain_days": 0,
+        "sea_c": 24,
+        "season": "shoulder",
+        "note": "Turtle nesting starts on Boa Vista"
+      },
+      {
+        "month": 7,
+        "high_c": 28,
+        "low_c": 23,
+        "rain_mm": 10,
+        "rain_days": 2,
+        "sea_c": 25,
+        "season": "low",
+        "note": "Warmer; turtles nesting"
+      },
+      {
+        "month": 8,
+        "high_c": 29,
+        "low_c": 24,
+        "rain_mm": 35,
+        "rain_days": 6,
+        "sea_c": 26,
+        "season": "low",
+        "note": "Humid; brief tropical showers"
+      },
+      {
+        "month": 9,
+        "high_c": 30,
+        "low_c": 24,
+        "rain_mm": 51,
+        "rain_days": 7,
+        "sea_c": 27,
+        "season": "low",
+        "note": "Warmest & wettest month; sea 27°C"
+      },
+      {
+        "month": 10,
+        "high_c": 29,
+        "low_c": 23,
+        "rain_mm": 15,
+        "rain_days": 3,
+        "sea_c": 27,
+        "season": "shoulder",
+        "note": "Santo Antão lush & green for hiking"
+      },
+      {
+        "month": 11,
+        "high_c": 28,
+        "low_c": 22,
+        "rain_mm": 5,
+        "rain_days": 1,
+        "sea_c": 25,
+        "season": "high",
+        "note": "Dry, green hills; high season starts"
+      },
+      {
+        "month": 12,
+        "high_c": 26,
+        "low_c": 20,
+        "rain_mm": 5,
+        "rain_days": 1,
+        "sea_c": 24,
+        "season": "high",
+        "note": "Winter sun peak; trade winds return"
+      }
+    ]
+  },
+  "safety_logistics": {
+    "safety_notes": "Generally safe; standard city awareness in Mindelo/Praia.",
+    "infrastructure": "Mindelo–Santo Antão ferry is reliable; inter-island flights/ferries between other islands can be patchy."
+  },
+  "gaps": [
+    "Peanut and tree nut allergy risk in Cabo Verdean cuisine",
+    "UK entry/visa rules and London flight prices",
+    "Snorkelling quality and sea conditions in Apr–Jun"
+  ]
+}

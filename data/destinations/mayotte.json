@@ -1,0 +1,79 @@
+{
+  "id": "mayotte",
+  "name": "Mayotte",
+  "country": "France",
+  "region": "Indian Ocean",
+  "rank": 19,
+  "status": "discounted",
+  "summary": "Huge coral lagoon with turtles and whales, but severe crime warnings and ongoing recovery after Cyclone Chido (Dec 2024).",
+  "why_ranked": "Discounted on safety, crime (carjacking, no walking after dark), and post-cyclone infrastructure disruption.",
+  "sub_destinations": [
+    {
+      "name": "Grande-Terre (N'Gouja Beach)",
+      "vibe": "Lagoon + turtles",
+      "notes": "Swim with turtles at high tide, baobabs."
+    },
+    {
+      "name": "Petite-Terre",
+      "vibe": "Airport + Lac Dziani",
+      "notes": "Crater lake."
+    }
+  ],
+  "pairings": [
+    "None recommended currently"
+  ],
+  "costs": {
+    "hotel_nightly": "Not researched (Euro)",
+    "eating_out": "Not researched",
+    "daily_budget": "Not researched",
+    "flights_from_london": "Via Paris or Réunion",
+    "vs_zanzibar": "Not researched"
+  },
+  "alcohol_wine": {
+    "availability": "Available (France)",
+    "beer_price": "Not researched",
+    "wine_price": "Not researched",
+    "good_cheap_wine": "unknown",
+    "notes": "French overseas department."
+  },
+  "flights_status": {
+    "virgin_skyteam": "unknown",
+    "airlines": "Air Austral / Corsair via Paris or Réunion",
+    "gold_benefits": "Air France to Paris/Réunion only",
+    "flight_stops": "1_stop",
+    "travel_time_from_london": "~14–18h (via Paris or Réunion)",
+    "onward_transfer": "Short barge ferry from Petite-Terre (airport) to Grande-Terre",
+    "routing_from_london": "London → Paris/Réunion → Dzaoudzi (DZA)",
+    "visa_entry": "90 days visa-free for UK passports"
+  },
+  "ocean_activities": {
+    "snorkelling_quality": "excellent",
+    "snorkelling_notes": "One of the world's largest lagoons; green turtles, Jul–Oct humpback whales.",
+    "other_attractions": "Lac Dziani, Mont Choungui."
+  },
+  "food_dining": {
+    "local_restaurant_scene": "limited",
+    "notes": "Many restaurants/trails impacted after Cyclone Chido."
+  },
+  "nut_allergy": {
+    "risk_level": "unknown",
+    "peanut_risk": "Not researched",
+    "tree_nut_risk": "Not researched",
+    "notes": "Hospital open but not all services restored post-cyclone."
+  },
+  "weather_seasons": {
+    "best_months": "May to October",
+    "avoid_months": "December to April (cyclone season)",
+    "high_season": "Jul–Oct",
+    "low_shoulder_season": "May–Jun",
+    "weather_patterns": "Cyclone risk Dec–Apr.",
+    "festivals_religious": "Not researched"
+  },
+  "safety_logistics": {
+    "safety_notes": "High degree of caution: frequent pickpocketing, bag snatching, carjacking, gang violence. Do not walk after dark. Malaria/dengue/chikungunya.",
+    "infrastructure": "Water/power outages post-Cyclone Chido; no public transport."
+  },
+  "gaps": [
+    "Discounted on safety & cyclone recovery"
+  ]
+}

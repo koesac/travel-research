@@ -1,0 +1,209 @@
+{
+  "id": "comoros",
+  "name": "Comoros (Grande Comore, Anjouan, Mohéli)",
+  "country": "Comoros",
+  "region": "East Africa / Indian Ocean",
+  "rank": 8,
+  "status": "strong",
+  "summary": "Deep Swahili sultanate culture, Mount Karthala volcano, ylang-ylang stills, and Mohéli turtle/whale marine park — almost no tourism.",
+  "why_ranked": "Strongest cultural echo of Zanzibar, but rough inter-island logistics, cash-only economy, and unresearched wine/allergy/restaurant details.",
+  "sub_destinations": [
+    {
+      "name": "Grande Comore (Ngazidja)",
+      "vibe": "Capital + volcano",
+      "notes": "Moroni medina, Mount Karthala hike, northern pale-sand beaches."
+    },
+    {
+      "name": "Anjouan (Ndzuani)",
+      "vibe": "Lush + perfume",
+      "notes": "Ylang-ylang dawn distilleries, historic medinas (Mutsamudu, Domoni)."
+    },
+    {
+      "name": "Mohéli (Mwali)",
+      "vibe": "Marine park + wildlife",
+      "notes": "Least developed; UNESCO biosphere reserve, green turtle nesting, humpback whales (Jul–Sep)."
+    }
+  ],
+  "pairings": [
+    "8-day 3-island circuit (volcano + sultanate towns + Mohéli marine park)",
+    "Pair with Nairobi / Kenya safari via Kenya Airways"
+  ],
+  "costs": {
+    "hotel_nightly": "Not researched",
+    "eating_out": "Not researched",
+    "daily_budget": "Not researched",
+    "flights_from_london": "Via Nairobi (Kenya Airways) or Addis Ababa (Ethiopian)",
+    "vs_zanzibar": "Not researched"
+  },
+  "alcohol_wine": {
+    "availability": "Not researched (Muslim-majority; expect limited availability)",
+    "beer_price": "Not researched",
+    "wine_price": "Not researched",
+    "good_cheap_wine": "unknown",
+    "notes": "Needs research on alcohol rules and Ramadan impact."
+  },
+  "flights_status": {
+    "virgin_skyteam": "skyteam_partner",
+    "airlines": "Kenya Airways (SkyTeam) via Nairobi to Moroni (HAH)",
+    "gold_benefits": "SkyTeam Elite Plus on Kenya Airways leg",
+    "flight_stops": "1_stop",
+    "travel_time_from_london": "~13–16h (1 stop via Nairobi/Addis; thin schedules)",
+    "onward_transfer": "19-seat inter-island flights (AB Aviation / R'Komor) to Mohéli/Anjouan — avoid boats",
+    "routing_from_london": "London → Nairobi → Moroni (HAH)",
+    "visa_entry": "UK visa on arrival (€30 cash in EUR/USD, up to 45 days; 6 months passport validity)."
+  },
+  "ocean_activities": {
+    "snorkelling_quality": "good",
+    "snorkelling_notes": "Mohéli marine park has reefs, green turtles, and Jul–Sep humpback whales.",
+    "other_attractions": "Mount Karthala volcano, UNESCO sultanate cities, ylang-ylang distilleries."
+  },
+  "food_dining": {
+    "local_restaurant_scene": "unknown",
+    "notes": "Not researched."
+  },
+  "nut_allergy": {
+    "risk_level": "unknown",
+    "peanut_risk": "Not researched",
+    "tree_nut_risk": "Not researched",
+    "notes": "Healthcare is limited in Moroni and very limited in rural areas — major factor for severe anaphylaxis."
+  },
+  "weather_seasons": {
+    "best_months": "June to October (cool dry season); July–Sept for whales at Mohéli",
+    "avoid_months": "Cyclone/rainy season (Nov–Apr)",
+    "high_season": "June to October",
+    "low_shoulder_season": "Not researched",
+    "weather_patterns": "Dry Jun–Oct; wet/humid Nov–Apr.",
+    "festivals_religious": "Ramadan 2027 (approx. mid-Feb to mid-Mar 2027) — Muslim-majority country.",
+    "monthly_climate": [
+      {
+        "month": 1,
+        "high_c": 30,
+        "low_c": 23,
+        "rain_mm": 357,
+        "rain_days": 16,
+        "sea_c": 29,
+        "season": "avoid",
+        "note": "Wettest month; cyclone risk"
+      },
+      {
+        "month": 2,
+        "high_c": 31,
+        "low_c": 23,
+        "rain_mm": 291,
+        "rain_days": 14,
+        "sea_c": 29,
+        "season": "avoid",
+        "note": "Wet & humid; Ramadan 2027 starts mid-Feb"
+      },
+      {
+        "month": 3,
+        "high_c": 31,
+        "low_c": 23,
+        "rain_mm": 284,
+        "rain_days": 15,
+        "sea_c": 29,
+        "season": "avoid",
+        "note": "Wet; Ramadan 2027 ends mid-Mar"
+      },
+      {
+        "month": 4,
+        "high_c": 31,
+        "low_c": 23,
+        "rain_mm": 309,
+        "rain_days": 14,
+        "sea_c": 29,
+        "season": "avoid",
+        "note": "Heavy rains"
+      },
+      {
+        "month": 5,
+        "high_c": 31,
+        "low_c": 22,
+        "rain_mm": 211,
+        "rain_days": 9,
+        "sea_c": 28,
+        "season": "low",
+        "note": "Rains easing"
+      },
+      {
+        "month": 6,
+        "high_c": 29,
+        "low_c": 21,
+        "rain_mm": 217,
+        "rain_days": 10,
+        "sea_c": 26,
+        "season": "shoulder",
+        "note": "Cooler trade-wind season begins"
+      },
+      {
+        "month": 7,
+        "high_c": 28,
+        "low_c": 19,
+        "rain_mm": 194,
+        "rain_days": 10,
+        "sea_c": 25,
+        "season": "high",
+        "note": "Humpback whales arrive at Mohéli"
+      },
+      {
+        "month": 8,
+        "high_c": 28,
+        "low_c": 19,
+        "rain_mm": 141,
+        "rain_days": 8,
+        "sea_c": 25,
+        "season": "high",
+        "note": "Prime whale watching & dry hiking"
+      },
+      {
+        "month": 9,
+        "high_c": 28,
+        "low_c": 20,
+        "rain_mm": 131,
+        "rain_days": 9,
+        "sea_c": 26,
+        "season": "high",
+        "note": "Dry, comfortable, whales"
+      },
+      {
+        "month": 10,
+        "high_c": 29,
+        "low_c": 21,
+        "rain_mm": 89,
+        "rain_days": 9,
+        "sea_c": 27,
+        "season": "high",
+        "note": "Driest month of the year"
+      },
+      {
+        "month": 11,
+        "high_c": 30,
+        "low_c": 22,
+        "rain_mm": 105,
+        "rain_days": 9,
+        "sea_c": 28,
+        "season": "shoulder",
+        "note": "Warming up before rains"
+      },
+      {
+        "month": 12,
+        "high_c": 31,
+        "low_c": 23,
+        "rain_mm": 233,
+        "rain_days": 13,
+        "sea_c": 29,
+        "season": "avoid",
+        "note": "Wet & cyclone season returns"
+      }
+    ]
+  },
+  "safety_logistics": {
+    "safety_notes": "US Level 2; occasional protests can block airport road. Avoid inter-island boats (overloaded, no life jackets).",
+    "infrastructure": "Very few ATMs (bring cash); unreliable inter-island flight schedules (AB Aviation, R'Komor)."
+  },
+  "gaps": [
+    "Hotel, food, and flight prices",
+    "Alcohol availability and local restaurant scene",
+    "Nut allergy risk & medical evacuation considerations"
+  ]
+}

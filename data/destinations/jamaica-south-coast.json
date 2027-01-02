@@ -1,0 +1,198 @@
+{
+  "id": "jamaica-south-coast",
+  "name": "Jamaica (South Coast / Treasure Beach)",
+  "country": "Jamaica",
+  "region": "Caribbean",
+  "rank": 15,
+  "status": "needs_research",
+  "summary": "Community-focused, slow-paced bohemian escape on Jamaica's south coast, with direct Virgin Atlantic flights from London.",
+  "why_ranked": "Direct 9.5–10h Virgin Atlantic Gold flight and great vibe, but only briefly researched so far — needs cost, wine, snorkelling, and allergy checks.",
+  "sub_destinations": [
+    {
+      "name": "Treasure Beach",
+      "vibe": "Community + bohemian",
+      "notes": "Black sand beaches, Jakes Hotel (reopened 2026), anti-resort feel."
+    }
+  ],
+  "pairings": [
+    "Blue Mountains hiking/coffee + Treasure Beach"
+  ],
+  "costs": {
+    "hotel_nightly": "Not researched",
+    "eating_out": "Not researched",
+    "daily_budget": "Not researched",
+    "flights_from_london": "Direct Virgin Atlantic LHR–MBJ",
+    "vs_zanzibar": "Not researched"
+  },
+  "alcohol_wine": {
+    "availability": "Widely available",
+    "beer_price": "Not researched",
+    "wine_price": "Not researched",
+    "good_cheap_wine": "unknown",
+    "notes": "Rum & Red Stripe easy; wine prices need checking."
+  },
+  "flights_status": {
+    "virgin_skyteam": "direct_virgin",
+    "airlines": "Virgin Atlantic direct from London Heathrow",
+    "gold_benefits": "Full Virgin Atlantic Gold benefits (Clubhouse, priority, extra bag)",
+    "flight_stops": "direct",
+    "travel_time_from_london": "~9.5–10h direct",
+    "onward_transfer": "~2.5h road transfer from Montego Bay (MBJ) to Treasure Beach",
+    "routing_from_london": "Direct LHR → Montego Bay (MBJ)",
+    "visa_entry": "Not researched (typically visa-free for UK passports)"
+  },
+  "ocean_activities": {
+    "snorkelling_quality": "unknown",
+    "snorkelling_notes": "Not researched (South Coast can be rougher than north coast).",
+    "other_attractions": "Pelican Bar, YS Falls, Black River, Blue Mountains."
+  },
+  "food_dining": {
+    "local_restaurant_scene": "unknown",
+    "notes": "Known for independent local spots in Treasure Beach — needs research."
+  },
+  "nut_allergy": {
+    "risk_level": "unknown",
+    "peanut_risk": "Not researched (watch peanut punch/snacks)",
+    "tree_nut_risk": "Not researched",
+    "notes": "English spoken; needs research."
+  },
+  "weather_seasons": {
+    "best_months": "Dec–Apr (dry season)",
+    "avoid_months": "Aug–Nov (hurricane season)",
+    "high_season": "Dec–Apr",
+    "low_shoulder_season": "May–June",
+    "weather_patterns": "Tropical; Treasure Beach is drier than Montego Bay; recovering from Hurricane Melissa (Jakes reopened 2026).",
+    "festivals_religious": "Not researched",
+    "monthly_climate": [
+      {
+        "month": 1,
+        "high_c": 29,
+        "low_c": 21,
+        "rain_mm": 40,
+        "rain_days": 5,
+        "sea_c": 27,
+        "season": "high",
+        "note": "Dry, sunny peak winter sun"
+      },
+      {
+        "month": 2,
+        "high_c": 29,
+        "low_c": 21,
+        "rain_mm": 35,
+        "rain_days": 4,
+        "sea_c": 27,
+        "season": "high",
+        "note": "Driest & sunniest month"
+      },
+      {
+        "month": 3,
+        "high_c": 30,
+        "low_c": 21,
+        "rain_mm": 45,
+        "rain_days": 5,
+        "sea_c": 27,
+        "season": "high",
+        "note": "Dry, warm, calm"
+      },
+      {
+        "month": 4,
+        "high_c": 30,
+        "low_c": 22,
+        "rain_mm": 60,
+        "rain_days": 7,
+        "sea_c": 28,
+        "season": "high",
+        "note": "Warm; end of dry peak"
+      },
+      {
+        "month": 5,
+        "high_c": 31,
+        "low_c": 23,
+        "rain_mm": 110,
+        "rain_days": 10,
+        "sea_c": 28,
+        "season": "shoulder",
+        "note": "Brief showers; good value"
+      },
+      {
+        "month": 6,
+        "high_c": 32,
+        "low_c": 23,
+        "rain_mm": 75,
+        "rain_days": 8,
+        "sea_c": 29,
+        "season": "shoulder",
+        "note": "Hot; early hurricane season"
+      },
+      {
+        "month": 7,
+        "high_c": 32,
+        "low_c": 23,
+        "rain_mm": 65,
+        "rain_days": 8,
+        "sea_c": 29,
+        "season": "low",
+        "note": "Warmest month; summer lull"
+      },
+      {
+        "month": 8,
+        "high_c": 32,
+        "low_c": 23,
+        "rain_mm": 95,
+        "rain_days": 10,
+        "sea_c": 29,
+        "season": "avoid",
+        "note": "Peak hurricane window begins"
+      },
+      {
+        "month": 9,
+        "high_c": 32,
+        "low_c": 23,
+        "rain_mm": 110,
+        "rain_days": 12,
+        "sea_c": 30,
+        "season": "avoid",
+        "note": "Warmest sea (30°C); hurricane risk"
+      },
+      {
+        "month": 10,
+        "high_c": 31,
+        "low_c": 23,
+        "rain_mm": 145,
+        "rain_days": 14,
+        "sea_c": 29,
+        "season": "avoid",
+        "note": "Wettest month; hurricane risk"
+      },
+      {
+        "month": 11,
+        "high_c": 30,
+        "low_c": 22,
+        "rain_mm": 85,
+        "rain_days": 9,
+        "sea_c": 28,
+        "season": "low",
+        "note": "Rains easing; late hurricane tail"
+      },
+      {
+        "month": 12,
+        "high_c": 29,
+        "low_c": 21,
+        "rain_mm": 55,
+        "rain_days": 6,
+        "sea_c": 27,
+        "season": "high",
+        "note": "Dry season returns; festive peak"
+      }
+    ]
+  },
+  "safety_logistics": {
+    "safety_notes": "Not researched (check FCDO advice for Jamaica).",
+    "infrastructure": "Good tourist transfers from MBJ."
+  },
+  "gaps": [
+    "Full cost breakdown (hotels, dining, wine) vs Zanzibar",
+    "Snorkelling quality on South Coast",
+    "Nut allergy risk & FCDO safety update"
+  ]
+}

@@ -1,0 +1,208 @@
+{
+  "id": "philippines",
+  "name": "Philippines (Camiguin, Siquijor, Romblon)",
+  "country": "Philippines",
+  "region": "Southeast Asia",
+  "rank": 12,
+  "status": "maybe",
+  "summary": "Very friendly people, cheap hotels and food, volcanoes and sandbars on quiet islands like Camiguin and Siquijor.",
+  "why_ranked": "Great value on the ground and 30-day visa-free entry, but long 2-stop + ferry journey and peanut stews/allergy risk.",
+  "sub_destinations": [
+    {
+      "name": "Camiguin",
+      "vibe": "Volcanoes + quiet",
+      "notes": "7 volcanoes, hot springs, sandbar, sunken cemetery; airport & ring road; FCDO exception in Mindanao."
+    },
+    {
+      "name": "Siquijor",
+      "vibe": "Waterfalls + snorkelling",
+      "notes": "Easy ferry from Dumaguete/Bohol/Cebu; busier with backpackers; treehouses ~€30/night."
+    },
+    {
+      "name": "Romblon",
+      "vibe": "Off-beat",
+      "notes": "Bonbon sandbar, cheap boat trips; tricky ferry schedules."
+    }
+  ],
+  "pairings": [
+    "Cebu/Bohol + Siquijor + Camiguin (2–3 weeks)"
+  ],
+  "costs": {
+    "hotel_nightly": "€20–60/night for two (homestays to treehouses)",
+    "eating_out": "Cheap local eateries",
+    "daily_budget": "€30–71 pp/day excl. flights",
+    "flights_from_london": "Not researched (long haul + domestic hops)",
+    "vs_zanzibar": "Much cheaper on the ground"
+  },
+  "alcohol_wine": {
+    "availability": "Widely available",
+    "beer_price": "Not researched (San Miguel beer is cheap)",
+    "wine_price": "Not researched",
+    "good_cheap_wine": "unknown",
+    "notes": "Beer and rum are cheap; wine selection on small islands likely limited."
+  },
+  "flights_status": {
+    "virgin_skyteam": "skyteam_partner",
+    "airlines": "KLM / Korean Air / China Airlines (SkyTeam) to Manila/Cebu",
+    "gold_benefits": "SkyTeam Elite Plus on partner long-haul legs",
+    "flight_stops": "2_plus_stops",
+    "travel_time_from_london": "~17–22h+ (1 stop to Manila/Cebu + domestic flight/ferry)",
+    "onward_transfer": "Domestic flight to Cebu/Camiguin or ferry to Siquijor",
+    "routing_from_london": "Long haul via Europe/Asia/Gulf to Manila or Cebu + domestic flight/ferry",
+    "visa_entry": "30 days visa-free for UK passports; free eTravel registration within 72h; onward ticket required."
+  },
+  "ocean_activities": {
+    "snorkelling_quality": "good",
+    "snorkelling_notes": "Siquijor and Camiguin (Giant Clam sanctuary, sunken cemetery) offer good snorkelling.",
+    "other_attractions": "Volcanoes, hot springs, waterfalls, traditional healing heritage."
+  },
+  "food_dining": {
+    "local_restaurant_scene": "moderate",
+    "notes": "Good independent cafes on Siquijor; simpler on Camiguin."
+  },
+  "nut_allergy": {
+    "risk_level": "moderate",
+    "peanut_risk": "Moderate–high — avoid kare-kare (peanut stew) and peanut sauces/snacks.",
+    "tree_nut_risk": "Not researched",
+    "notes": "English is widely spoken, which helps communication."
+  },
+  "weather_seasons": {
+    "best_months": "Nov–May (Siquijor); Mar–Jun (Camiguin)",
+    "avoid_months": "June to November (typhoon season — ~20/year)",
+    "high_season": "Dec–Apr",
+    "low_shoulder_season": "May",
+    "weather_patterns": "Tropical; typhoon risk Jun–Nov (chart shows Visayas: Cebu/Siquijor).",
+    "festivals_religious": "Holy Week / Easter (busy domestic travel).",
+    "monthly_climate": [
+      {
+        "month": 1,
+        "high_c": 30,
+        "low_c": 24,
+        "rain_mm": 105,
+        "rain_days": 10,
+        "sea_c": 27,
+        "season": "high",
+        "note": "Pleasant & mostly dry"
+      },
+      {
+        "month": 2,
+        "high_c": 30,
+        "low_c": 24,
+        "rain_mm": 70,
+        "rain_days": 7,
+        "sea_c": 27,
+        "season": "high",
+        "note": "Dry, calm seas"
+      },
+      {
+        "month": 3,
+        "high_c": 31,
+        "low_c": 24,
+        "rain_mm": 55,
+        "rain_days": 6,
+        "sea_c": 28,
+        "season": "high",
+        "note": "Sunny; Holy Week busy"
+      },
+      {
+        "month": 4,
+        "high_c": 33,
+        "low_c": 25,
+        "rain_mm": 45,
+        "rain_days": 5,
+        "sea_c": 29,
+        "season": "high",
+        "note": "Driest month; hot & clear"
+      },
+      {
+        "month": 5,
+        "high_c": 33,
+        "low_c": 25,
+        "rain_mm": 120,
+        "rain_days": 10,
+        "sea_c": 30,
+        "season": "shoulder",
+        "note": "Warm; Camiguin great"
+      },
+      {
+        "month": 6,
+        "high_c": 32,
+        "low_c": 25,
+        "rain_mm": 190,
+        "rain_days": 15,
+        "sea_c": 29,
+        "season": "low",
+        "note": "Wet/typhoon season starts"
+      },
+      {
+        "month": 7,
+        "high_c": 32,
+        "low_c": 25,
+        "rain_mm": 215,
+        "rain_days": 17,
+        "sea_c": 29,
+        "season": "avoid",
+        "note": "Typhoon risk; wet"
+      },
+      {
+        "month": 8,
+        "high_c": 32,
+        "low_c": 25,
+        "rain_mm": 195,
+        "rain_days": 16,
+        "sea_c": 29,
+        "season": "avoid",
+        "note": "SW monsoon; rough ferries"
+      },
+      {
+        "month": 9,
+        "high_c": 32,
+        "low_c": 25,
+        "rain_mm": 210,
+        "rain_days": 16,
+        "sea_c": 29,
+        "season": "avoid",
+        "note": "Wet & typhoon risk"
+      },
+      {
+        "month": 10,
+        "high_c": 32,
+        "low_c": 25,
+        "rain_mm": 210,
+        "rain_days": 17,
+        "sea_c": 29,
+        "season": "avoid",
+        "note": "Peak typhoon season"
+      },
+      {
+        "month": 11,
+        "high_c": 31,
+        "low_c": 25,
+        "rain_mm": 165,
+        "rain_days": 14,
+        "sea_c": 29,
+        "season": "low",
+        "note": "Rains easing late month"
+      },
+      {
+        "month": 12,
+        "high_c": 31,
+        "low_c": 24,
+        "rain_mm": 135,
+        "rain_days": 12,
+        "sea_c": 28,
+        "season": "high",
+        "note": "High season begins"
+      }
+    ]
+  },
+  "safety_logistics": {
+    "safety_notes": "FCDO advises against western/central Mindanao & Sulu, with explicit exceptions for Camiguin, Dinagat & Siargao.",
+    "infrastructure": "Ferries and domestic flights eat time; best for 2–3 weeks."
+  },
+  "gaps": [
+    "Wine prices & availability on Camiguin/Siquijor",
+    "SkyTeam LHR–MNL/CEB fares",
+    "Tree nut risk in Filipino desserts"
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "madagascar",
+  "name": "Madagascar (Nosy Be & Mainland)",
+  "country": "Madagascar",
+  "region": "East Africa / Indian Ocean",
+  "rank": 17,
+  "status": "discounted",
+  "summary": "Unique wildlife and Nosy Be beaches, but demanding logistics, poor roads, and limited medical care.",
+  "why_ranked": "Discounted for now due to US Level 2 safety warnings, poor roads, and very limited medical infrastructure (bad for severe allergy).",
+  "sub_destinations": [
+    {
+      "name": "Nosy Be",
+      "vibe": "Beach + diving",
+      "notes": "Main island beach hub; stays attractive even in wet season."
+    }
+  ],
+  "pairings": [
+    "Mainland lemur parks + Nosy Be"
+  ],
+  "costs": {
+    "hotel_nightly": "Not researched",
+    "eating_out": "Not researched",
+    "daily_budget": "Not researched",
+    "flights_from_london": "Air France (SkyTeam) via Paris / Kenya Airways via Nairobi",
+    "vs_zanzibar": "Not researched"
+  },
+  "alcohol_wine": {
+    "availability": "Available",
+    "beer_price": "Not researched",
+    "wine_price": "Not researched",
+    "good_cheap_wine": "unknown",
+    "notes": "Not researched."
+  },
+  "flights_status": {
+    "virgin_skyteam": "skyteam_partner",
+    "airlines": "Air France / Kenya Airways (SkyTeam)",
+    "gold_benefits": "SkyTeam Elite Plus",
+    "flight_stops": "1_stop",
+    "travel_time_from_london": "~14–16h (1 stop via Paris/Nairobi)",
+    "onward_transfer": "Domestic flight or boat to Nosy Be",
+    "routing_from_london": "London → Paris/Nairobi → Antananarivo or Nosy Be",
+    "visa_entry": "Tourist visa required"
+  },
+  "ocean_activities": {
+    "snorkelling_quality": "good",
+    "snorkelling_notes": "Nosy Be known for diving and snorkelling.",
+    "other_attractions": "Lemurs, baobabs, national parks."
+  },
+  "food_dining": {
+    "local_restaurant_scene": "unknown",
+    "notes": "Not researched."
+  },
+  "nut_allergy": {
+    "risk_level": "unknown",
+    "peanut_risk": "Not researched",
+    "tree_nut_risk": "Not researched",
+    "notes": "Very limited medical infrastructure — serious emergencies require evacuation."
+  },
+  "weather_seasons": {
+    "best_months": "April to November",
+    "avoid_months": "December to March (rainy season, inland roads impassable)",
+    "high_season": "Jul–Oct",
+    "low_shoulder_season": "Apr–May",
+    "weather_patterns": "Cyclone/rainy season Dec–Mar.",
+    "festivals_religious": "Not researched"
+  },
+  "safety_logistics": {
+    "safety_notes": "US Level 2 (crime, unrest, health). Violent crime occurs after dark/remote areas.",
+    "infrastructure": "Poor roads; local operator advised."
+  },
+  "gaps": [
+    "Discounted — only revisit if wanting a guided wildlife expedition"
+  ]
+}

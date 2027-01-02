@@ -1,0 +1,79 @@
+{
+  "id": "bioko",
+  "name": "Bioko Island (Malabo)",
+  "country": "Equatorial Guinea",
+  "region": "West/Central Africa",
+  "rank": 20,
+  "status": "discounted",
+  "summary": "Volcanic rainforest island with black-sand Ureca beach and crater lakes, but almost no tourist infrastructure.",
+  "why_ranked": "Discounted: permits required, expensive monopoly guides (~€215/day), crime warnings, and poor medical care.",
+  "sub_destinations": [
+    {
+      "name": "Ureca Beach",
+      "vibe": "Remote 4x4 jungle",
+      "notes": "Black volcanic sand, turtle nesting Nov–Feb."
+    },
+    {
+      "name": "Moka & Lago Biaó",
+      "vibe": "Highland crater lake",
+      "notes": "Research/conservation area."
+    }
+  ],
+  "pairings": [
+    "None recommended"
+  ],
+  "costs": {
+    "hotel_nightly": "Not researched",
+    "eating_out": "Not researched",
+    "daily_budget": "Guides ~€215/day",
+    "flights_from_london": "£774–883 return (1-stop via Paris/Frankfurt/Casablanca)",
+    "vs_zanzibar": "More expensive and much harder"
+  },
+  "alcohol_wine": {
+    "availability": "Not researched",
+    "beer_price": "Not researched",
+    "wine_price": "Not researched",
+    "good_cheap_wine": "unknown",
+    "notes": "Not researched."
+  },
+  "flights_status": {
+    "virgin_skyteam": "skyteam_partner",
+    "airlines": "Air France (SkyTeam) via Paris",
+    "gold_benefits": "SkyTeam Elite Plus on Air France",
+    "flight_stops": "1_stop",
+    "travel_time_from_london": "~10–13h (1 stop via Paris/Frankfurt/Casablanca)",
+    "onward_transfer": "4x4 with permit/guide outside Malabo",
+    "routing_from_london": "London → Paris → Malabo (SSG)",
+    "visa_entry": "Pre-arrival e-visa (~$75), Yellow Fever certificate required, permits outside Malabo."
+  },
+  "ocean_activities": {
+    "snorkelling_quality": "limited",
+    "snorkelling_notes": "No lifeguards; Arena Blanca poorly rated.",
+    "other_attractions": "Lago Biaó, Ureca turtles."
+  },
+  "food_dining": {
+    "local_restaurant_scene": "limited",
+    "notes": "No formal tourism infrastructure."
+  },
+  "nut_allergy": {
+    "risk_level": "high",
+    "peanut_risk": "Not researched",
+    "tree_nut_risk": "Not researched",
+    "notes": "US State Dept & reviewers warn of very limited emergency/medical care."
+  },
+  "weather_seasons": {
+    "best_months": "Nov–Feb (turtles, drier)",
+    "avoid_months": "Heavy rain months (mountain landslides)",
+    "high_season": "Not applicable",
+    "low_shoulder_season": "Not applicable",
+    "weather_patterns": "Heavy tropical rain; landslides.",
+    "festivals_religious": "Not researched"
+  },
+  "safety_logistics": {
+    "safety_notes": "Armed robberies and petty crime common in Malabo; authorities must be notified before leaving Malabo.",
+    "infrastructure": "Almost no tourist infrastructure."
+  },
+  "gaps": [
+    "Discounted on infrastructure, permits, cost, and safety"
+  ]
+}

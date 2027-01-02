@@ -1,0 +1,208 @@
+{
+  "id": "andamans",
+  "name": "Andaman Islands (Neil & Havelock)",
+  "country": "India",
+  "region": "Indian Ocean / Bay of Bengal",
+  "rank": 4,
+  "status": "good",
+  "summary": "Very cheap village-pace beaches on Neil Island paired with coral snorkelling on Havelock, reachable via Virgin Atlantic to mainland India.",
+  "why_ranked": "Cheapest hotels found so far, Virgin Atlantic Gold direct to India, and good shore snorkelling, though long travel time and untested allergy risk.",
+  "sub_destinations": [
+    {
+      "name": "Neil Island (Shaheed Dweep)",
+      "vibe": "Quiet village + walkable beaches",
+      "notes": "Closest match to Jambiani's slow pace; flat, rural, fruit orchards, minimal internet."
+    },
+    {
+      "name": "Havelock (Swaraj Dweep)",
+      "vibe": "Main hub + coral + diving",
+      "notes": "Radhanagar Beach, Elephant Beach shore snorkelling; busier in Dec–Jan."
+    },
+    {
+      "name": "Little Andaman",
+      "vibe": "Remote",
+      "notes": "Fewer facilities, no RAP needed."
+    }
+  ],
+  "pairings": [
+    "Mainland India city/culture (Delhi, Mumbai, or Bengaluru via Virgin) + Havelock & Neil (10–14 days)"
+  ],
+  "costs": {
+    "hotel_nightly": "£22–32/night budget on Neil; £80–107 pool resorts",
+    "eating_out": "Budget ~₹800/day pp (~£8)",
+    "daily_budget": "6-day couple budget ~₹54,000 (~£500) incl. Indian domestic flights",
+    "flights_from_london": "Virgin Atlantic direct LHR to DEL/BOM/BLR + IndiGo to Port Blair",
+    "vs_zanzibar": "Much cheaper on the ground"
+  },
+  "alcohol_wine": {
+    "availability": "Not researched",
+    "beer_price": "Not researched",
+    "wine_price": "Not researched",
+    "good_cheap_wine": "unknown",
+    "notes": "Need to check alcohol licensing and wine availability on Neil/Havelock."
+  },
+  "flights_status": {
+    "virgin_skyteam": "direct_virgin",
+    "airlines": "Virgin Atlantic (LHR–DEL/BOM/BLR) + IndiGo partner (earn Virgin Points only) to Port Blair",
+    "gold_benefits": "Full Virgin Gold perks (Clubhouse, priority, extra bag) on UK–India leg",
+    "flight_stops": "1_stop",
+    "travel_time_from_london": "~15–18h total (9–10h direct to India + 2.5–3.5h domestic)",
+    "onward_transfer": "1.5–2h ferry Port Blair → Havelock, 1h ferry Havelock → Neil",
+    "routing_from_london": "London → Delhi/Mumbai/Bengaluru → Port Blair → Ferry to Havelock/Neil",
+    "visa_entry": "Indian e-Visa required; 30-day island stay permit on arrival (RAP waived for main islands until 31 Dec 2027 — verify UK rules)."
+  },
+  "ocean_activities": {
+    "snorkelling_quality": "good",
+    "snorkelling_notes": "Elephant Beach (Havelock) has shallow coral reefs right off the shore (best 8–11am before crowds).",
+    "other_attractions": "Radhanagar Beach, Baratang limestone caves & mangroves, Port Blair colonial/prison history."
+  },
+  "food_dining": {
+    "local_restaurant_scene": "unknown",
+    "notes": "Needs research on independent cafes/restaurants on Neil vs Havelock."
+  },
+  "nut_allergy": {
+    "risk_level": "unknown",
+    "peanut_risk": "Not researched (Indian cuisine uses cashews, almonds, peanuts in curries/gravies)",
+    "tree_nut_risk": "High potential — cashews and almonds are common in Indian gravies and sweets",
+    "notes": "Needs thorough research, plus emergency medical access on Neil/Havelock."
+  },
+  "weather_seasons": {
+    "best_months": "November, February, March (calm seas, fewer crowds)",
+    "avoid_months": "June to September (monsoon — boats suspended, murky water)",
+    "high_season": "December to January (book ferries 1+ week ahead)",
+    "low_shoulder_season": "April (cheapest hotels, still mostly dry)",
+    "weather_patterns": "Jan–Apr averages 26–28 dry days/month.",
+    "festivals_religious": "Not researched (check Diwali / Indian holiday peaks)",
+    "monthly_climate": [
+      {
+        "month": 1,
+        "high_c": 30,
+        "low_c": 23,
+        "rain_mm": 35,
+        "rain_days": 3,
+        "sea_c": 28,
+        "season": "high",
+        "note": "Dry, calm seas; busy peak"
+      },
+      {
+        "month": 2,
+        "high_c": 31,
+        "low_c": 23,
+        "rain_mm": 20,
+        "rain_days": 2,
+        "sea_c": 28,
+        "season": "high",
+        "note": "Sweet spot: dry & quieter than Jan"
+      },
+      {
+        "month": 3,
+        "high_c": 32,
+        "low_c": 24,
+        "rain_mm": 10,
+        "rain_days": 1,
+        "sea_c": 29,
+        "season": "high",
+        "note": "Driest month; top snorkelling"
+      },
+      {
+        "month": 4,
+        "high_c": 33,
+        "low_c": 25,
+        "rain_mm": 70,
+        "rain_days": 4,
+        "sea_c": 30,
+        "season": "shoulder",
+        "note": "Hottest & cheapest dry month"
+      },
+      {
+        "month": 5,
+        "high_c": 31,
+        "low_c": 25,
+        "rain_mm": 345,
+        "rain_days": 19,
+        "sea_c": 30,
+        "season": "avoid",
+        "note": "SW monsoon hits; cyclone risk"
+      },
+      {
+        "month": 6,
+        "high_c": 29,
+        "low_c": 24,
+        "rain_mm": 455,
+        "rain_days": 23,
+        "sea_c": 29,
+        "season": "avoid",
+        "note": "Peak monsoon; rough seas"
+      },
+      {
+        "month": 7,
+        "high_c": 29,
+        "low_c": 24,
+        "rain_mm": 400,
+        "rain_days": 22,
+        "sea_c": 29,
+        "season": "avoid",
+        "note": "Monsoon; murky water"
+      },
+      {
+        "month": 8,
+        "high_c": 29,
+        "low_c": 24,
+        "rain_mm": 425,
+        "rain_days": 23,
+        "sea_c": 29,
+        "season": "avoid",
+        "note": "Monsoon; ferry disruptions"
+      },
+      {
+        "month": 9,
+        "high_c": 29,
+        "low_c": 24,
+        "rain_mm": 405,
+        "rain_days": 20,
+        "sea_c": 29,
+        "season": "avoid",
+        "note": "Heavy monsoon rain"
+      },
+      {
+        "month": 10,
+        "high_c": 30,
+        "low_c": 24,
+        "rain_mm": 295,
+        "rain_days": 18,
+        "sea_c": 29,
+        "season": "low",
+        "note": "Monsoon easing; cyclone window"
+      },
+      {
+        "month": 11,
+        "high_c": 30,
+        "low_c": 24,
+        "rain_mm": 255,
+        "rain_days": 15,
+        "sea_c": 29,
+        "season": "shoulder",
+        "note": "Transition to dry; quieter"
+      },
+      {
+        "month": 12,
+        "high_c": 30,
+        "low_c": 23,
+        "rain_mm": 120,
+        "rain_days": 8,
+        "sea_c": 28,
+        "season": "high",
+        "note": "High season; book ferries early"
+      }
+    ]
+  },
+  "safety_logistics": {
+    "safety_notes": "Generally safe; very limited mobile/internet on Neil & Havelock.",
+    "infrastructure": "High-speed ferries (1h between Havelock & Neil); book ahead in peak season."
+  },
+  "gaps": [
+    "Peanut & tree nut (cashew/almond) allergy safety and hospital access on Havelock/Neil",
+    "Alcohol & wine availability and pricing",
+    "Local non-hotel restaurant scene on Neil Island"
+  ]
+}

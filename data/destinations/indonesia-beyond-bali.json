@@ -1,0 +1,209 @@
+{
+  "id": "indonesia-beyond-bali",
+  "name": "Indonesia beyond Bali (Flores, Sumba, Lombok & Gilis)",
+  "country": "Indonesia",
+  "region": "Southeast Asia",
+  "rank": 6,
+  "status": "good",
+  "summary": "Quiet islands, warm Muslim-majority hospitality, guaranteed turtles on the Gilis, Komodo trips from Flores, and very cheap rooms.",
+  "why_ranked": "Great value, SkyTeam Garuda link, and top snorkelling, but heavily penalised by high peanut + candlenut allergy risk and 2–4× taxed wine.",
+  "sub_destinations": [
+    {
+      "name": "Flores (Labuan Bajo, Bajawa, Maumere)",
+      "vibe": "Volcanoes + Komodo gateway",
+      "notes": "No big resorts; rooms from $26–57/night; warungs very cheap outside Labuan Bajo waterfront."
+    },
+    {
+      "name": "Lombok & SW Gilis / Gili Meno",
+      "vibe": "Uncrowded beaches + turtles",
+      "notes": "Homestays from $12/night; Gili Meno & Air offer shore snorkelling with green & hawksbill turtles."
+    },
+    {
+      "name": "Sumba",
+      "vibe": "Secluded beaches",
+      "notes": "Weekuri Lagoon, stays from ~$23/night."
+    }
+  ],
+  "pairings": [
+    "Komodo National Park boat trip + Flores volcanoes",
+    "Lombok beaches + Gili Meno snorkelling"
+  ],
+  "costs": {
+    "hotel_nightly": "$12–57/night (homestays to 3-star)",
+    "eating_out": "Very cheap at local warungs (Rp 50,000 / ~$3); pricier on Labuan Bajo waterfront",
+    "daily_budget": "$20–50/day pp shoestring",
+    "flights_from_london": "Long haul (Garuda / KLM SkyTeam via Amsterdam/Jakarta)",
+    "vs_zanzibar": "Much cheaper on the ground"
+  },
+  "alcohol_wine": {
+    "availability": "Open in tourist areas (Gilis, Kuta Lombok, Labuan Bajo); discreet elsewhere",
+    "beer_price": "IDR 20,000–45,000 (~£1–2.50 for Bintang)",
+    "wine_price": "IDR 350,000–900,000/bottle (~£18–45+) — 2–4× European prices due to heavy import tax",
+    "good_cheap_wine": "no",
+    "notes": "Bring duty-free if you want wine/spirits. Spirits on Gilis carry up to 300% tax."
+  },
+  "flights_status": {
+    "virgin_skyteam": "skyteam_partner",
+    "airlines": "Garuda Indonesia + KLM (SkyTeam)",
+    "gold_benefits": "SkyTeam Elite Plus lounges, priority, extra bag on KLM/Garuda",
+    "flight_stops": "2_plus_stops",
+    "travel_time_from_london": "~18–22h+ (2 stops via AMS/SIN/CGK/DPS)",
+    "onward_transfer": "1–1.5h domestic flight from Bali/Jakarta to Lombok/Labuan Bajo + fast boat to Gilis",
+    "routing_from_london": "London → Amsterdam (KLM) → Jakarta/Bali (Garuda) → Lombok/Flores",
+    "visa_entry": "Not researched (check UK Visa on Arrival / e-VOA)"
+  },
+  "ocean_activities": {
+    "snorkelling_quality": "excellent",
+    "snorkelling_notes": "Gilis have near-guaranteed turtles straight off the beach (27–29°C water); Komodo has world-class reefs/mantas (some dead coral near busy Gili spots).",
+    "other_attractions": "Komodo dragons, Kelimutu crater lakes, traditional villages, surfing."
+  },
+  "food_dining": {
+    "local_restaurant_scene": "strong",
+    "notes": "Abundant local warungs and beach cafes outside hotels."
+  },
+  "nut_allergy": {
+    "risk_level": "high",
+    "peanut_risk": "HIGH — peanut sauce is central (satay, gado-gado, snacks); 'kacang' covers peanuts, beans, and nuts.",
+    "tree_nut_risk": "HIGH — kemiri (candlenut) is ground into spice pastes and sauces invisibly.",
+    "notes": "High cross-contact risk in warungs/street stalls. Requires Bahasa Indonesia allergy card, strict avoidance of sauces, and careful hospital planning."
+  },
+  "weather_seasons": {
+    "best_months": "May to October (dry season, calmest crossings, clearest water)",
+    "avoid_months": "December to March (wet season)",
+    "high_season": "July to August",
+    "low_shoulder_season": "May–June, September–October",
+    "weather_patterns": "Dry May–Oct; warm water year-round (27–29°C).",
+    "festivals_religious": "Ramadan 2027 (approx. mid-Feb to mid-Mar 2027) — affects Muslim-majority Lombok more than Christian-majority Flores.",
+    "monthly_climate": [
+      {
+        "month": 1,
+        "high_c": 27,
+        "low_c": 24,
+        "rain_mm": 396,
+        "rain_days": 21,
+        "sea_c": 28,
+        "season": "avoid",
+        "note": "Wettest month; rough boat crossings"
+      },
+      {
+        "month": 2,
+        "high_c": 27,
+        "low_c": 24,
+        "rain_mm": 361,
+        "rain_days": 20,
+        "sea_c": 28,
+        "season": "avoid",
+        "note": "Wet season; Ramadan 2027 starts mid-Feb"
+      },
+      {
+        "month": 3,
+        "high_c": 28,
+        "low_c": 24,
+        "rain_mm": 310,
+        "rain_days": 20,
+        "sea_c": 28,
+        "season": "avoid",
+        "note": "Wet; Ramadan 2027 ends mid-Mar"
+      },
+      {
+        "month": 4,
+        "high_c": 28,
+        "low_c": 24,
+        "rain_mm": 154,
+        "rain_days": 12,
+        "sea_c": 29,
+        "season": "low",
+        "note": "Transition to dry season"
+      },
+      {
+        "month": 5,
+        "high_c": 28,
+        "low_c": 24,
+        "rain_mm": 120,
+        "rain_days": 8,
+        "sea_c": 29,
+        "season": "shoulder",
+        "note": "Dry season begins; fewer crowds"
+      },
+      {
+        "month": 6,
+        "high_c": 28,
+        "low_c": 23,
+        "rain_mm": 51,
+        "rain_days": 5,
+        "sea_c": 28,
+        "season": "shoulder",
+        "note": "Dry, clear water for Komodo/Gilis"
+      },
+      {
+        "month": 7,
+        "high_c": 28,
+        "low_c": 23,
+        "rain_mm": 28,
+        "rain_days": 3,
+        "sea_c": 28,
+        "season": "high",
+        "note": "Driest peak; calm seas"
+      },
+      {
+        "month": 8,
+        "high_c": 28,
+        "low_c": 23,
+        "rain_mm": 29,
+        "rain_days": 2,
+        "sea_c": 27,
+        "season": "high",
+        "note": "Driest & busiest month"
+      },
+      {
+        "month": 9,
+        "high_c": 28,
+        "low_c": 24,
+        "rain_mm": 45,
+        "rain_days": 5,
+        "sea_c": 27,
+        "season": "shoulder",
+        "note": "Great dry shoulder month"
+      },
+      {
+        "month": 10,
+        "high_c": 29,
+        "low_c": 24,
+        "rain_mm": 99,
+        "rain_days": 8,
+        "sea_c": 28,
+        "season": "shoulder",
+        "note": "Warm; manta season in Komodo"
+      },
+      {
+        "month": 11,
+        "high_c": 29,
+        "low_c": 25,
+        "rain_mm": 193,
+        "rain_days": 17,
+        "sea_c": 29,
+        "season": "low",
+        "note": "Rains return"
+      },
+      {
+        "month": 12,
+        "high_c": 28,
+        "low_c": 24,
+        "rain_mm": 298,
+        "rain_days": 19,
+        "sea_c": 29,
+        "season": "avoid",
+        "note": "Wet season; festive peak"
+      }
+    ]
+  },
+  "safety_logistics": {
+    "safety_notes": "Generally safe; watch currents when snorkelling; limited medical care on smaller islands.",
+    "infrastructure": "Good tourist transport in Lombok/Gilis/Labuan Bajo; basic in Sumba/rural Flores."
+  },
+  "gaps": [
+    "Exact KLM + Garuda LHR flight costs",
+    "UK e-VOA current fees",
+    "Whether Christian-majority Flores is easier than Lombok during Ramadan"
+  ]
+}

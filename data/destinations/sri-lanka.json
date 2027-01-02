@@ -1,0 +1,203 @@
+{
+  "id": "sri-lanka",
+  "name": "Sri Lanka (Kalpitiya & East Coast)",
+  "country": "Sri Lanka",
+  "region": "South Asia / Indian Ocean",
+  "rank": 16,
+  "status": "needs_research",
+  "summary": "Relaxed island life, unhurried east-coast beaches, wildlife safaris, and cultural triangle.",
+  "why_ranked": "Direct 11h flight and strong beach + safari/culture pairing potential, but only briefly researched so far.",
+  "sub_destinations": [
+    {
+      "name": "Kalpitiya",
+      "vibe": "Relaxed + wind sports",
+      "notes": "Tipped for 2027; dolphins, lagoon."
+    },
+    {
+      "name": "East Coast (Trincomalee / Passikudah / Arugam Bay)",
+      "vibe": "Peaceful + unhurried",
+      "notes": "Best in summer (May–Sep)."
+    }
+  ],
+  "pairings": [
+    "Cultural Triangle + Yala/Minneriya Safari + East Coast beaches"
+  ],
+  "costs": {
+    "hotel_nightly": "Not researched",
+    "eating_out": "Not researched",
+    "daily_budget": "Not researched",
+    "flights_from_london": "Not researched",
+    "vs_zanzibar": "Likely cheaper on the ground"
+  },
+  "alcohol_wine": {
+    "availability": "Not researched (licensed venues; closed on Poya full-moon days)",
+    "beer_price": "Not researched",
+    "wine_price": "Not researched",
+    "good_cheap_wine": "unknown",
+    "notes": "Watch Buddhist Poya (full moon) dry days."
+  },
+  "flights_status": {
+    "virgin_skyteam": "none",
+    "airlines": "SriLankan Airlines (direct) / Qatar / Emirates (or Virgin to India + short hop)",
+    "gold_benefits": "Only if connecting via Virgin to India",
+    "flight_stops": "direct",
+    "travel_time_from_london": "~10.5–11h direct to Colombo (or ~14h 1-stop)",
+    "onward_transfer": "3–6h private driver / scenic train to Kalpitiya or East Coast",
+    "routing_from_london": "Direct or 1-stop to Colombo (CMB)",
+    "visa_entry": "Sri Lanka ETA required"
+  },
+  "ocean_activities": {
+    "snorkelling_quality": "unknown",
+    "snorkelling_notes": "Pigeon Island (Trincomalee) known for snorkelling — needs research.",
+    "other_attractions": "Safaris (elephants, leopards), Sigiriya, Kandy, Ella hill country."
+  },
+  "food_dining": {
+    "local_restaurant_scene": "unknown",
+    "notes": "Not researched."
+  },
+  "nut_allergy": {
+    "risk_level": "unknown",
+    "peanut_risk": "Not researched",
+    "tree_nut_risk": "Not researched (cashews used in some Sri Lankan curries)",
+    "notes": "Needs dedicated allergy research."
+  },
+  "weather_seasons": {
+    "best_months": "May–Sep (East Coast); Dec–Apr (South/West Coast)",
+    "avoid_months": "Opposite monsoon by coast (Oct–Dec wet on East Coast)",
+    "high_season": "Dec–Mar (south), Jul–Aug (east)",
+    "low_shoulder_season": "March–April (east drying)",
+    "weather_patterns": "Dual monsoon system (chart shows East Coast: Trincomalee).",
+    "festivals_religious": "Monthly Poya (full moon) days — alcohol sales banned.",
+    "monthly_climate": [
+      {
+        "month": 1,
+        "high_c": 28,
+        "low_c": 24,
+        "rain_mm": 125,
+        "rain_days": 7,
+        "sea_c": 27,
+        "season": "low",
+        "note": "East drying; south/west coast prime"
+      },
+      {
+        "month": 2,
+        "high_c": 29,
+        "low_c": 25,
+        "rain_mm": 106,
+        "rain_days": 5,
+        "sea_c": 27,
+        "season": "low",
+        "note": "South/west prime; east still choppy"
+      },
+      {
+        "month": 3,
+        "high_c": 31,
+        "low_c": 25,
+        "rain_mm": 56,
+        "rain_days": 4,
+        "sea_c": 29,
+        "season": "shoulder",
+        "note": "East coast seas settling"
+      },
+      {
+        "month": 4,
+        "high_c": 33,
+        "low_c": 26,
+        "rain_mm": 55,
+        "rain_days": 6,
+        "sea_c": 30,
+        "season": "shoulder",
+        "note": "Warm, calm; east season starts"
+      },
+      {
+        "month": 5,
+        "high_c": 35,
+        "low_c": 26,
+        "rain_mm": 49,
+        "rain_days": 4,
+        "sea_c": 30,
+        "season": "high",
+        "note": "Flat water; Pigeon Island snorkelling"
+      },
+      {
+        "month": 6,
+        "high_c": 35,
+        "low_c": 27,
+        "rain_mm": 25,
+        "rain_days": 2,
+        "sea_c": 29,
+        "season": "high",
+        "note": "Driest month on East Coast"
+      },
+      {
+        "month": 7,
+        "high_c": 34,
+        "low_c": 26,
+        "rain_mm": 63,
+        "rain_days": 4,
+        "sea_c": 29,
+        "season": "high",
+        "note": "Prime East Coast & safari"
+      },
+      {
+        "month": 8,
+        "high_c": 34,
+        "low_c": 26,
+        "rain_mm": 84,
+        "rain_days": 5,
+        "sea_c": 29,
+        "season": "high",
+        "note": "Prime East Coast; Minneriya elephants"
+      },
+      {
+        "month": 9,
+        "high_c": 34,
+        "low_c": 25,
+        "rain_mm": 96,
+        "rain_days": 6,
+        "sea_c": 29,
+        "season": "shoulder",
+        "note": "Good east beach; rains late month"
+      },
+      {
+        "month": 10,
+        "high_c": 32,
+        "low_c": 25,
+        "rain_mm": 223,
+        "rain_days": 12,
+        "sea_c": 29,
+        "season": "avoid",
+        "note": "Inter-monsoon storms"
+      },
+      {
+        "month": 11,
+        "high_c": 29,
+        "low_c": 24,
+        "rain_mm": 343,
+        "rain_days": 16,
+        "sea_c": 28,
+        "season": "avoid",
+        "note": "NE monsoon; rough seas on east"
+      },
+      {
+        "month": 12,
+        "high_c": 28,
+        "low_c": 24,
+        "rain_mm": 367,
+        "rain_days": 16,
+        "sea_c": 27,
+        "season": "avoid",
+        "note": "Wettest on east; south/west prime"
+      }
+    ]
+  },
+  "safety_logistics": {
+    "safety_notes": "Not researched.",
+    "infrastructure": "Good private driver network, scenic trains."
+  },
+  "gaps": [
+    "Full cost breakdown (hotels, dining, alcohol/wine)",
+    "Snorkelling quality & nut allergy risk (especially cashews)",
+    "Best pairing itinerary"
+  ]
+}

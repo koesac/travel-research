@@ -1,0 +1,209 @@
+{
+  "id": "madeira",
+  "name": "Madeira",
+  "country": "Portugal",
+  "region": "North Atlantic",
+  "rank": 2,
+  "status": "top_pick",
+  "summary": "Lush volcanic peaks, levada walks, natural lava pools, cheap Portuguese wine, and warmer/sunnier weather than the Azores.",
+  "why_ranked": "Direct 3h45 flight from London, very affordable local dining and supermarket wine (€1.60–€10), great walking, and manageable EU allergen standards.",
+  "sub_destinations": [
+    {
+      "name": "Funchal",
+      "vibe": "Historic city + food/wine",
+      "notes": "Widest restaurant choice, Blandy's Wine Lodge, markets; pricier on the waterfront."
+    },
+    {
+      "name": "Porto Moniz / North Coast",
+      "vibe": "Wild + lava pools",
+      "notes": "Natural volcanic swimming pools, dramatic cliffs, quieter villages."
+    },
+    {
+      "name": "Porto Santo (nearby island)",
+      "vibe": "Beach",
+      "notes": "Not researched in detail yet — known for long sandy beach."
+    }
+  ],
+  "pairings": [
+    "Funchal city + levada/ridge hiking + Porto Santo beach hop",
+    "Lisbon stopover + Madeira"
+  ],
+  "costs": {
+    "hotel_nightly": "Not researched (economy 7-day all-in estimate ~£2,000–2,500 solo in one guide)",
+    "eating_out": "Menu do dia lunch €10–16; dinner with drinks €20–35 pp; daily food ~€30–45 pp",
+    "daily_budget": "€30–70 pp for food & drinks",
+    "flights_from_london": "Direct flights from London (~3h45) or via Lisbon (1.5h)",
+    "vs_zanzibar": "Cheaper flights and dining"
+  },
+  "alcohol_wine": {
+    "availability": "Widely available everywhere",
+    "beer_price": "€1.50–3 (local Coral lager); €1–1.50 in supermarkets",
+    "wine_price": "Supermarket wine from €1.60 (decent €5–10); restaurant house wine €4–7/glass, bottles ~€16–20",
+    "good_cheap_wine": "yes",
+    "notes": "Poncha (€3.50–6) and Madeira fortified wine tastings at Blandy's (€15 standard)."
+  },
+  "flights_status": {
+    "virgin_skyteam": "none",
+    "airlines": "BA, easyJet, Jet2, TAP",
+    "gold_benefits": "No Virgin/SkyTeam coverage",
+    "flight_stops": "direct",
+    "travel_time_from_london": "~3h45 direct",
+    "onward_transfer": "Short road transfer from FNC (optional ferry to Porto Santo)",
+    "routing_from_london": "Direct from London airports to Funchal (FNC)",
+    "visa_entry": "Visa-free for UK passports (Schengen 90/180 days)"
+  },
+  "ocean_activities": {
+    "snorkelling_quality": "limited",
+    "snorkelling_notes": "Rocky volcanic coast with lava pools (Porto Moniz) rather than tropical coral reefs.",
+    "other_attractions": "Pico do Arieiro to Pico Ruivo ridge hike, levada walks, laurel forests, whale watching, wine lodges."
+  },
+  "food_dining": {
+    "local_restaurant_scene": "strong",
+    "notes": "Excellent local tascas, espetada, bolo do caco, and Pingo Doce supermarket buffets."
+  },
+  "nut_allergy": {
+    "risk_level": "moderate",
+    "peanut_risk": "Low — peanuts rarely structural in Portuguese cooking.",
+    "tree_nut_risk": "Moderate — almonds in traditional sweets/bakeries; check sauces/pesto.",
+    "notes": "EU 14-allergen rules; tourist-corridor restaurants in Madeira generally handle allergies well in English. Carry Portuguese card. Emergency: 112; Madeira health line: 800 24 24 20."
+  },
+  "weather_seasons": {
+    "best_months": "Year-round mild; spring & autumn ideal for hiking",
+    "avoid_months": "None strictly (winter has more rain on north coast)",
+    "high_season": "Summer + Christmas/New Year",
+    "low_shoulder_season": "April–June, September–November",
+    "weather_patterns": "Subtropical microclimates; south coast (Funchal) sunnier than north.",
+    "festivals_religious": "Not researched (check Madeira Flower Festival in spring & Wine Festival in Sept)",
+    "monthly_climate": [
+      {
+        "month": 1,
+        "high_c": 20,
+        "low_c": 14,
+        "rain_mm": 67,
+        "rain_days": 6,
+        "sea_c": 19,
+        "season": "low",
+        "note": "Mild Funchal; peaks can be cold"
+      },
+      {
+        "month": 2,
+        "high_c": 20,
+        "low_c": 14,
+        "rain_mm": 72,
+        "rain_days": 6,
+        "sea_c": 18,
+        "season": "low",
+        "note": "Coolest sea (18°C)"
+      },
+      {
+        "month": 3,
+        "high_c": 21,
+        "low_c": 14,
+        "rain_mm": 62,
+        "rain_days": 6,
+        "sea_c": 18,
+        "season": "low",
+        "note": "Good winter-escape hiking"
+      },
+      {
+        "month": 4,
+        "high_c": 21,
+        "low_c": 15,
+        "rain_mm": 45,
+        "rain_days": 5,
+        "sea_c": 18,
+        "season": "shoulder",
+        "note": "Spring blooms; drier"
+      },
+      {
+        "month": 5,
+        "high_c": 22,
+        "low_c": 16,
+        "rain_mm": 27,
+        "rain_days": 3,
+        "sea_c": 19,
+        "season": "shoulder",
+        "note": "Excellent hiking; manageable crowds"
+      },
+      {
+        "month": 6,
+        "high_c": 24,
+        "low_c": 18,
+        "rain_mm": 8,
+        "rain_days": 1,
+        "sea_c": 21,
+        "season": "shoulder",
+        "note": "Very dry; sea warming"
+      },
+      {
+        "month": 7,
+        "high_c": 25,
+        "low_c": 20,
+        "rain_mm": 2,
+        "rain_days": 1,
+        "sea_c": 22,
+        "season": "high",
+        "note": "Peak summer; almost zero rain"
+      },
+      {
+        "month": 8,
+        "high_c": 27,
+        "low_c": 21,
+        "rain_mm": 1,
+        "rain_days": 1,
+        "sea_c": 23,
+        "season": "high",
+        "note": "Hottest & driest month"
+      },
+      {
+        "month": 9,
+        "high_c": 27,
+        "low_c": 20,
+        "rain_mm": 23,
+        "rain_days": 3,
+        "sea_c": 24,
+        "season": "shoulder",
+        "note": "Local favourite; warmest sea (24°C)"
+      },
+      {
+        "month": 10,
+        "high_c": 25,
+        "low_c": 19,
+        "rain_mm": 91,
+        "rain_days": 7,
+        "sea_c": 23,
+        "season": "shoulder",
+        "note": "Warm sea; rain returns mid-month"
+      },
+      {
+        "month": 11,
+        "high_c": 23,
+        "low_c": 17,
+        "rain_mm": 80,
+        "rain_days": 7,
+        "sea_c": 21,
+        "season": "low",
+        "note": "Mild but wetter"
+      },
+      {
+        "month": 12,
+        "high_c": 21,
+        "low_c": 16,
+        "rain_mm": 95,
+        "rain_days": 9,
+        "sea_c": 20,
+        "season": "high",
+        "note": "Wettest month; NYE peak pricing"
+      }
+    ]
+  },
+  "safety_logistics": {
+    "safety_notes": "Very safe, modern European infrastructure.",
+    "infrastructure": "Good roads (steep/tunnels); easy car hire."
+  },
+  "gaps": [
+    "Boutique/mid-range hotel nightly prices",
+    "Porto Santo beach details & ferry schedule",
+    "Direct London flight prices for target month"
+  ]
+}

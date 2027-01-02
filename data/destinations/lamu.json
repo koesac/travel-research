@@ -1,0 +1,208 @@
+{
+  "id": "lamu",
+  "name": "Lamu Island",
+  "country": "Kenya",
+  "region": "East Africa / Indian Ocean",
+  "rank": 13,
+  "status": "maybe",
+  "summary": "700-year-old UNESCO Swahili Old Town with carved doors, donkeys, and dhows — nearest cultural match to Stone Town/Zanzibar.",
+  "why_ranked": "Incredible Swahili culture and 1-stop Kenya Airways SkyTeam access, but FCDO restricts travel to Lamu & Manda islands only and costs/wine/allergy are unresearched.",
+  "sub_destinations": [
+    {
+      "name": "Shela Village",
+      "vibe": "Beach + boutique",
+      "notes": "Long beach, dhow sailing, boutique guesthouses."
+    },
+    {
+      "name": "Lamu Old Town",
+      "vibe": "UNESCO heritage",
+      "notes": "Car-free Swahili stone town."
+    },
+    {
+      "name": "Manda Island",
+      "vibe": "Airstrip + quiet",
+      "notes": "Where flights land; quiet resorts."
+    }
+  ],
+  "pairings": [
+    "Kenyan safari (Masai Mara / Amboseli) + Lamu Island"
+  ],
+  "costs": {
+    "hotel_nightly": "Not researched",
+    "eating_out": "Not researched",
+    "daily_budget": "Not researched",
+    "flights_from_london": "Kenya Airways (SkyTeam) LHR–NBO + domestic flight to Manda",
+    "vs_zanzibar": "Not researched"
+  },
+  "alcohol_wine": {
+    "availability": "Limited (conservative Muslim island; mainly at hotels/Shela)",
+    "beer_price": "Not researched",
+    "wine_price": "Not researched",
+    "good_cheap_wine": "no",
+    "notes": "Not researched in detail."
+  },
+  "flights_status": {
+    "virgin_skyteam": "skyteam_partner",
+    "airlines": "Kenya Airways (SkyTeam) direct LHR–Nairobi",
+    "gold_benefits": "SkyTeam Elite Plus on Kenya Airways",
+    "flight_stops": "1_stop",
+    "travel_time_from_london": "~12–14h (8.5h direct to Nairobi + 1h15 domestic)",
+    "onward_transfer": "10–15m boat from Manda airstrip to Lamu/Shela",
+    "routing_from_london": "London → Nairobi → Manda airstrip (LAU)",
+    "visa_entry": "Kenya eTA required"
+  },
+  "ocean_activities": {
+    "snorkelling_quality": "unknown",
+    "snorkelling_notes": "Not researched (known more for dhow sailing than reefs).",
+    "other_attractions": "Lamu Old Town UNESCO site, Takwa ruins, dhow trips."
+  },
+  "food_dining": {
+    "local_restaurant_scene": "unknown",
+    "notes": "Not researched."
+  },
+  "nut_allergy": {
+    "risk_level": "unknown",
+    "peanut_risk": "Not researched",
+    "tree_nut_risk": "Not researched",
+    "notes": "Not researched."
+  },
+  "weather_seasons": {
+    "best_months": "July–October & December–March",
+    "avoid_months": "April–June (long rains)",
+    "high_season": "Dec–Jan, Jul–Sep",
+    "low_shoulder_season": "Oct–Nov",
+    "weather_patterns": "Hot tropical coast; very dry Jan–Mar, heavy long rains in May.",
+    "festivals_religious": "Ramadan 2027 (mid-Feb to mid-Mar 2027); Lamu Cultural Festival (usually Nov).",
+    "monthly_climate": [
+      {
+        "month": 1,
+        "high_c": 32,
+        "low_c": 24,
+        "rain_mm": 6,
+        "rain_days": 1,
+        "sea_c": 28,
+        "season": "high",
+        "note": "Very dry, hot & sunny"
+      },
+      {
+        "month": 2,
+        "high_c": 32,
+        "low_c": 24,
+        "rain_mm": 4,
+        "rain_days": 1,
+        "sea_c": 28,
+        "season": "high",
+        "note": "Driest month; Ramadan 2027 starts mid-Feb"
+      },
+      {
+        "month": 3,
+        "high_c": 33,
+        "low_c": 25,
+        "rain_mm": 25,
+        "rain_days": 3,
+        "sea_c": 29,
+        "season": "shoulder",
+        "note": "Hottest month; Ramadan ends mid-Mar"
+      },
+      {
+        "month": 4,
+        "high_c": 33,
+        "low_c": 26,
+        "rain_mm": 130,
+        "rain_days": 10,
+        "sea_c": 29,
+        "season": "avoid",
+        "note": "Long rains start; very humid"
+      },
+      {
+        "month": 5,
+        "high_c": 31,
+        "low_c": 25,
+        "rain_mm": 330,
+        "rain_days": 15,
+        "sea_c": 29,
+        "season": "avoid",
+        "note": "Wettest month (long rains)"
+      },
+      {
+        "month": 6,
+        "high_c": 30,
+        "low_c": 24,
+        "rain_mm": 165,
+        "rain_days": 15,
+        "sea_c": 27,
+        "season": "low",
+        "note": "Rains easing; cooler breeze"
+      },
+      {
+        "month": 7,
+        "high_c": 29,
+        "low_c": 24,
+        "rain_mm": 75,
+        "rain_days": 11,
+        "sea_c": 26,
+        "season": "high",
+        "note": "Cooler, drier; great dhow weather"
+      },
+      {
+        "month": 8,
+        "high_c": 29,
+        "low_c": 23,
+        "rain_mm": 40,
+        "rain_days": 8,
+        "sea_c": 26,
+        "season": "high",
+        "note": "Pleasant & dry"
+      },
+      {
+        "month": 9,
+        "high_c": 30,
+        "low_c": 23,
+        "rain_mm": 40,
+        "rain_days": 7,
+        "sea_c": 26,
+        "season": "high",
+        "note": "Dry, sunny, calm"
+      },
+      {
+        "month": 10,
+        "high_c": 31,
+        "low_c": 24,
+        "rain_mm": 40,
+        "rain_days": 5,
+        "sea_c": 27,
+        "season": "shoulder",
+        "note": "Sunniest month (10h/day)"
+      },
+      {
+        "month": 11,
+        "high_c": 32,
+        "low_c": 24,
+        "rain_mm": 40,
+        "rain_days": 6,
+        "sea_c": 28,
+        "season": "shoulder",
+        "note": "Lamu Cultural Festival"
+      },
+      {
+        "month": 12,
+        "high_c": 32,
+        "low_c": 24,
+        "rain_mm": 30,
+        "rain_days": 3,
+        "sea_c": 28,
+        "season": "high",
+        "note": "Dry festive peak"
+      }
+    ]
+  },
+  "safety_logistics": {
+    "safety_notes": "FCDO advises against all travel to Lamu County EXCEPT Lamu Island and Manda Island (fly in, do not travel overland).",
+    "infrastructure": "Car-free island; boats and donkeys."
+  },
+  "gaps": [
+    "Hotel, food, and Kenya Airways flight costs",
+    "Alcohol rules and Shela restaurant scene",
+    "Nut allergy risk"
+  ]
+}

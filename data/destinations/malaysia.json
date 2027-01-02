@@ -1,0 +1,209 @@
+{
+  "id": "malaysia",
+  "name": "Malaysia (Penang, Langkawi, Perhentians / Tioman)",
+  "country": "Malaysia",
+  "region": "Southeast Asia",
+  "rank": 9,
+  "status": "good",
+  "summary": "Easy winter-sun west coast (Penang heritage & food + Langkawi beaches) or summer east-coast islands, very affordable.",
+  "why_ranked": "Easy, cheap, and great food, with 1-stop KLM SkyTeam to KUL, though alcohol is taxed on mainland (duty-free on Langkawi) and peanut/satay allergy risk is high.",
+  "sub_destinations": [
+    {
+      "name": "Penang (George Town)",
+      "vibe": "Heritage city + food",
+      "notes": "UNESCO colonial architecture, temples, legendary street food (~RM120–160/day)."
+    },
+    {
+      "name": "Langkawi",
+      "vibe": "Beach island + duty-free",
+      "notes": "Muslim Malay majority, Tanjung Rhu quiet beach, RM150–280/day thrifty."
+    },
+    {
+      "name": "Perhentians / Redang / Tioman",
+      "vibe": "East coast snorkelling",
+      "notes": "Best March–Oct; mostly closed in Oct–Mar monsoon."
+    }
+  ],
+  "pairings": [
+    "Penang heritage/food city + Langkawi beaches (winter)",
+    "Kuala Lumpur + Perhentians/Tioman (summer)"
+  ],
+  "costs": {
+    "hotel_nightly": "Not researched in detail",
+    "eating_out": "Very cheap hawker/local food",
+    "daily_budget": "$30–40/day budget",
+    "flights_from_london": "Not researched (KLM flies AMS–KUL via SkyTeam)",
+    "vs_zanzibar": "Much cheaper on the ground"
+  },
+  "alcohol_wine": {
+    "availability": "Available in non-Muslim venues; Langkawi is duty-free",
+    "beer_price": "Not researched",
+    "wine_price": "Not researched (high tax on mainland, cheaper on duty-free Langkawi)",
+    "good_cheap_wine": "unknown",
+    "notes": "Langkawi's duty-free status makes alcohol noticeably cheaper than mainland Malaysia."
+  },
+  "flights_status": {
+    "virgin_skyteam": "skyteam_partner",
+    "airlines": "KLM (SkyTeam) via Amsterdam to Kuala Lumpur (or direct BA/MAS)",
+    "gold_benefits": "SkyTeam Elite Plus on KLM leg",
+    "flight_stops": "1_stop",
+    "travel_time_from_london": "~13h direct to KUL (or ~15–16h 1-stop KLM)",
+    "onward_transfer": "1h domestic flight KUL → Penang/Langkawi (or boat for Perhentians)",
+    "routing_from_london": "London → Kuala Lumpur → short hop to Penang/Langkawi",
+    "visa_entry": "Not researched (typically 90 days visa-free for UK passports — verify MDAC)"
+  },
+  "ocean_activities": {
+    "snorkelling_quality": "unknown",
+    "snorkelling_notes": "East coast (Perhentians/Redang) known for snorkelling; Langkawi water is less clear.",
+    "other_attractions": "George Town UNESCO heritage, rainforests, night markets."
+  },
+  "food_dining": {
+    "local_restaurant_scene": "strong",
+    "notes": "Penang is one of Asia's top independent food destinations."
+  },
+  "nut_allergy": {
+    "risk_level": "high",
+    "peanut_risk": "HIGH — satay, rojak, nasi lemak peanuts, and hawker cross-contact.",
+    "tree_nut_risk": "Moderate — cashews/candlenuts in some curries/pastes.",
+    "notes": "English is widely spoken, which helps, but hawker cross-contact requires caution."
+  },
+  "weather_seasons": {
+    "best_months": "Dec–Mar for west coast (Penang/Langkawi); Mar–Oct for east coast (Perhentians/Tioman)",
+    "avoid_months": "Oct–Mar on east coast (monsoon closures)",
+    "high_season": "Dec–Feb (west); Jun–Aug (east)",
+    "low_shoulder_season": "Not researched",
+    "weather_patterns": "Opposite monsoon coasts allow year-round planning (chart shows West Coast: Langkawi).",
+    "festivals_religious": "Ramadan 2027 (mid-Feb to mid-Mar 2027) & Chinese New Year (Feb 2027).",
+    "monthly_climate": [
+      {
+        "month": 1,
+        "high_c": 33,
+        "low_c": 23,
+        "rain_mm": 50,
+        "rain_days": 4,
+        "sea_c": 28,
+        "season": "high",
+        "note": "Dry, sunny west coast peak"
+      },
+      {
+        "month": 2,
+        "high_c": 34,
+        "low_c": 23,
+        "rain_mm": 47,
+        "rain_days": 4,
+        "sea_c": 29,
+        "season": "high",
+        "note": "Driest month; CNY & Ramadan 2027"
+      },
+      {
+        "month": 3,
+        "high_c": 34,
+        "low_c": 23,
+        "rain_mm": 91,
+        "rain_days": 9,
+        "sea_c": 29,
+        "season": "high",
+        "note": "Warm & mostly dry; east coast opens"
+      },
+      {
+        "month": 4,
+        "high_c": 33,
+        "low_c": 24,
+        "rain_mm": 169,
+        "rain_days": 15,
+        "sea_c": 30,
+        "season": "shoulder",
+        "note": "Showers increase on west coast"
+      },
+      {
+        "month": 5,
+        "high_c": 32,
+        "low_c": 24,
+        "rain_mm": 256,
+        "rain_days": 18,
+        "sea_c": 30,
+        "season": "low",
+        "note": "Wet west coast; east coast prime"
+      },
+      {
+        "month": 6,
+        "high_c": 32,
+        "low_c": 24,
+        "rain_mm": 218,
+        "rain_days": 15,
+        "sea_c": 30,
+        "season": "low",
+        "note": "East coast (Perhentians) prime"
+      },
+      {
+        "month": 7,
+        "high_c": 31,
+        "low_c": 23,
+        "rain_mm": 233,
+        "rain_days": 16,
+        "sea_c": 30,
+        "season": "low",
+        "note": "East coast prime; wet west"
+      },
+      {
+        "month": 8,
+        "high_c": 31,
+        "low_c": 23,
+        "rain_mm": 249,
+        "rain_days": 17,
+        "sea_c": 30,
+        "season": "low",
+        "note": "East coast prime; wet west"
+      },
+      {
+        "month": 9,
+        "high_c": 31,
+        "low_c": 23,
+        "rain_mm": 339,
+        "rain_days": 22,
+        "sea_c": 29,
+        "season": "avoid",
+        "note": "Heavy west-coast monsoon"
+      },
+      {
+        "month": 10,
+        "high_c": 31,
+        "low_c": 23,
+        "rain_mm": 344,
+        "rain_days": 22,
+        "sea_c": 29,
+        "season": "avoid",
+        "note": "Wettest month on Langkawi"
+      },
+      {
+        "month": 11,
+        "high_c": 32,
+        "low_c": 23,
+        "rain_mm": 215,
+        "rain_days": 19,
+        "sea_c": 29,
+        "season": "low",
+        "note": "West drying; east coast closes"
+      },
+      {
+        "month": 12,
+        "high_c": 32,
+        "low_c": 23,
+        "rain_mm": 94,
+        "rain_days": 10,
+        "sea_c": 29,
+        "season": "high",
+        "note": "Dry season returns to Penang/Langkawi"
+      }
+    ]
+  },
+  "safety_logistics": {
+    "safety_notes": "Very safe and easy to navigate.",
+    "infrastructure": "Excellent roads, Grab taxis, modern healthcare."
+  },
+  "gaps": [
+    "Langkawi duty-free wine prices",
+    "KLM SkyTeam routing & fares to KUL",
+    "Detailed peanut/tree nut dining guide for Penang & Langkawi"
+  ]
+}

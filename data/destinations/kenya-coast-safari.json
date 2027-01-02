@@ -1,0 +1,217 @@
+{
+  "id": "kenya-coast-safari",
+  "name": "Kenya Coast & Safari (Kilifi / Watamu / Msambweni + Tsavo)",
+  "country": "Kenya",
+  "region": "East Africa / Indian Ocean",
+  "rank": 22,
+  "status": "strong",
+  "summary": "Quiet Swahili-coast beaches paired with a road-accessible Tsavo East safari; Kilifi and Watamu offer local dining outside hotels, with SkyTeam partner Kenya Airways flying direct from LHR to Nairobi.",
+  "why_ranked": "Strong bush-and-beach pairing with direct SkyTeam (Kenya Airways) flights from London, manageable hotel costs (£100–£150/night target), and quieter coastal alternatives to Diani, though Kilifi requires trading off direct beachfront against walking into town.",
+  "sub_destinations": [
+    {
+      "name": "Kilifi (Bofa Beach & Creek)",
+      "vibe": "Laid-back + creek bars + uncrowded beach",
+      "notes": "Long, quiet Bofa Beach with thin crowds even in high season. Best fit for leaving the hotel to eat/drink (e.g. Kilifi Boatyard for craft beer/pizza). Shortlist: Salty's Kitesurf Village (12 rooms, beachfront, $94–$143/night, check pool/AC/live-music noise), Maison Müge Boutique Resort (12 suites/villas around a pool, ~1.9 km to town, ~400 m walk to beach), Baobab Sea Lodge (quiet shaded beachfront cottages + pool + AC), Mnarani Beach Club (creek-mouth waterfront + pool, ~20-min walk over bridge to town)."
+    },
+    {
+      "name": "Watamu",
+      "vibe": "Walkable village + marine park + seafood",
+      "notes": "More developed than Kilifi but far quieter than Diani. Compact, walkable village with good independent seafood restaurants and reef-protected marine park snorkelling. Some recent reviews note seaweed and beach sellers in certain months."
+    },
+    {
+      "name": "Msambweni (South Coast)",
+      "vibe": "Remote + quietest + cheapest",
+      "notes": "Named among Kenya's quietest beaches (with Tiwi and Galu), close to Ukunda airport. Hotels from ~$31–$94/night, but very limited independent restaurant options outside your stay."
+    },
+    {
+      "name": "Diani Beach",
+      "vibe": "Main hub + lively + larger resorts",
+      "notes": "17 km white sand behind a reef and 30+ independent restaurants, but the Kenyan equivalent of Nungwi — busier and pricier in peak season."
+    }
+  ],
+  "pairings": [
+    "Tsavo East (2–3 nights by road from Mombasa, no internal flights) + Kilifi or Watamu (5–6 nights) — est. £2,100–£4,100 for two",
+    "Tsavo East + Amboseli (3 nights) + Watamu (5–6 nights) — est. £2,900–£4,700 for two",
+    "Masai Mara in January (half-price ~$100/day park fee, direct 1.5h flight to Ukunda) + Msambweni or South Coast — est. £2,900–£3,600+ plus domestic flight"
+  ],
+  "costs": {
+    "hotel_nightly": "Kilifi: Salty's $94–$143/night (double en-suite); Watamu Airbnbs median KES 15,300 (~£90), entry-level ≤KES 8,045 (~£47); Msambweni from $31–$94/night",
+    "eating_out": "Local street meal KES 300–600 (~£2–£3.50); Kilifi Boatyard KES 1,500–3,000 pp (~£9–£18); Watamu fish KES 550–2,000",
+    "daily_budget": "Kilifi mid-range stay + restaurant meals ~KES 8,000–18,000/day (~£47–£106)",
+    "flights_from_london": "London–Mombasa returns typically £658–£991 pp (January cheapest); LHR–NBO direct on Kenya Airways (25,500 Virgin Points one-way + taxes)",
+    "vs_zanzibar": "Comparable to slightly cheaper than Zanzibar if pairing road-accessible Tsavo East with Kilifi/Watamu guesthouses"
+  },
+  "alcohol_wine": {
+    "availability": "Widely available in tourist bars, beach clubs, hotels, and liquor shops; local Swahili coastal cafes are halal by default",
+    "beer_price": "Retail ~KES 240–280 (~£1.50); beach bars higher",
+    "wine_price": "Not researched (imported wines carry duty)",
+    "good_cheap_wine": "no",
+    "notes": "Craft beer available at spots like Kilifi Boatyard; imported wine is generally pricier than Europe. Check Ramadan 2027 coastal bar/restaurant hours if travelling mid-Feb to mid-Mar."
+  },
+  "flights_status": {
+    "virgin_skyteam": "skyteam_partner",
+    "airlines": "Kenya Airways (SkyTeam, direct LHR–NBO + domestic to Mombasa/Malindi); British Airways (direct LHR–NBO); KLM/Air France (1-stop)",
+    "gold_benefits": "Virgin Gold = SkyTeam Elite Plus: lounge access (airline-designated T3/T4 lounge at LHR, not Virgin Clubhouse unless on VS/DL/AM), priority check-in/boarding, extra bag, and Virgin Points earn/redeem on Kenya Airways (phone ticketing may be required for some partner awards)",
+    "flight_stops": "1_stop",
+    "travel_time_from_london": "~8h30–9h direct LHR–NBO + ~1h domestic flight to Mombasa (MBA) or Malindi (MYD)",
+    "onward_transfer": "~1–1.5h road transfer from Mombasa (MBA) or Malindi (MYD) to Kilifi; Tsavo East is 2–3h by road from Mombasa",
+    "routing_from_london": "London Heathrow (LHR) → Nairobi (NBO) direct on Kenya Airways → Mombasa (MBA) or Malindi (MYD)",
+    "visa_entry": "Kenya Electronic Travel Authorisation (eTA) required for UK passports; Yellow Fever certificate required only if arriving from an endemic country"
+  },
+  "ocean_activities": {
+    "snorkelling_quality": "good",
+    "snorkelling_notes": "Best water clarity October–March (especially Jan–Feb); Watamu Marine Park and Kisite-Mpunguti offer strong reef snorkelling. May–September kusi winds make seas choppier and reduce visibility.",
+    "other_attractions": "Tsavo East & West / Amboseli / Masai Mara safaris, Kilifi Creek dhow sunset trips, Mnarani Ruins, kitesurfing on Bofa Beach, humpback whales (Jul–Oct)."
+  },
+  "food_dining": {
+    "local_restaurant_scene": "moderate",
+    "notes": "Kilifi has a social creek/beach bar scene (e.g. Kilifi Boatyard, Salty's) though Bofa Beach hotels sit 2–3 km from town; Watamu has a more compact walkable village with seafood restaurants; Msambweni is mostly hotel-based."
+  },
+  "nut_allergy": {
+    "risk_level": "moderate",
+    "peanut_risk": "Moderate — peanuts (groundnuts / karanga) appear as roasted snacks, in some sauces/stews, street food, and Indian-Kenyan dishes; always check cooking oils and shared fryers.",
+    "tree_nut_risk": "Moderate — coastal cashews (korosho) are grown locally and turn up in curries, salads, and desserts; coconut is ubiquitous in Swahili cooking (confirm individual coconut tolerance).",
+    "notes": "English is widely spoken. Swahili phrase: 'Nina mzio wa karanga' (peanut allergy). Safari camps cook from scratch and generally manage severe allergies well with written notice 4–6 weeks ahead + 48–72h reconfirmation, but cannot guarantee nut-free kitchens. Carry two epinephrine auto-injectors and ensure travel insurance covers medical evacuation from remote parks."
+  },
+  "weather_seasons": {
+    "best_months": "Late January to early February (best overall beach + safari balance, outside UK half-term) or early October",
+    "avoid_months": "April to May (long rains; some safari camps close, muddy roads, poor sea visibility)",
+    "high_season": "July–October (safari migration peak) and mid-December–February",
+    "low_shoulder_season": "Early June, early October, and November (short rains, cheapest decent option)",
+    "weather_patterns": "NE kaskazi monsoon (Nov–Mar) brings hot, dry weather and calm, clear seas; SE kusi monsoon (May–Sep) brings cooler, breezier conditions, choppier seas, and possible seaweed.",
+    "festivals_religious": "Check Ramadan 2027 (expected roughly mid-Feb to mid-Mar 2027) for daytime dining/alcohol adjustments on the predominantly Muslim Swahili coast. Avoid UK Feb half-term (around 15–19 Feb 2027) and Christmas/NYE peaks.",
+    "monthly_climate": [
+      {
+        "month": 1,
+        "high_c": 32,
+        "low_c": 23,
+        "rain_mm": 30,
+        "rain_days": 3,
+        "sea_c": 27,
+        "season": "high",
+        "note": "Top pick: dry, calm clear seas, good Tsavo/Mara (half-price Mara fee)"
+      },
+      {
+        "month": 2,
+        "high_c": 32,
+        "low_c": 24,
+        "rain_mm": 15,
+        "rain_days": 2,
+        "sea_c": 28,
+        "season": "high",
+        "note": "Top pick early Feb; avoid UK half-term (~15–19 Feb) & Ramadan start"
+      },
+      {
+        "month": 3,
+        "high_c": 33,
+        "low_c": 24,
+        "rain_mm": 55,
+        "rain_days": 5,
+        "sea_c": 28,
+        "season": "shoulder",
+        "note": "Hottest month; rains build late March; Ramadan overlap"
+      },
+      {
+        "month": 4,
+        "high_c": 31,
+        "low_c": 24,
+        "rain_mm": 165,
+        "rain_days": 12,
+        "sea_c": 28,
+        "season": "avoid",
+        "note": "Long rains begin; some safari camps close"
+      },
+      {
+        "month": 5,
+        "high_c": 29,
+        "low_c": 23,
+        "rain_mm": 240,
+        "rain_days": 15,
+        "sea_c": 27,
+        "season": "avoid",
+        "note": "Peak long rains; wettest month on coast"
+      },
+      {
+        "month": 6,
+        "high_c": 28,
+        "low_c": 22,
+        "rain_mm": 90,
+        "rain_days": 9,
+        "sea_c": 25,
+        "season": "shoulder",
+        "note": "Inland dries for safari; coast still breezy/choppy"
+      },
+      {
+        "month": 7,
+        "high_c": 27,
+        "low_c": 21,
+        "rain_mm": 70,
+        "rain_days": 8,
+        "sea_c": 24,
+        "season": "high",
+        "note": "Cooler, windy kusi seas; peak safari & UK summer starts"
+      },
+      {
+        "month": 8,
+        "high_c": 27,
+        "low_c": 21,
+        "rain_mm": 65,
+        "rain_days": 8,
+        "sea_c": 24,
+        "season": "high",
+        "note": "Peak Mara crowds & UK holidays; humpback whales on coast"
+      },
+      {
+        "month": 9,
+        "high_c": 28,
+        "low_c": 21,
+        "rain_mm": 65,
+        "rain_days": 7,
+        "sea_c": 25,
+        "season": "shoulder",
+        "note": "Winds easing; whale season continues"
+      },
+      {
+        "month": 10,
+        "high_c": 29,
+        "low_c": 22,
+        "rain_mm": 95,
+        "rain_days": 8,
+        "sea_c": 26,
+        "season": "shoulder",
+        "note": "Strong alternative early Oct: dry safari & calmer seas"
+      },
+      {
+        "month": 11,
+        "high_c": 31,
+        "low_c": 23,
+        "rain_mm": 105,
+        "rain_days": 9,
+        "sea_c": 27,
+        "season": "low",
+        "note": "Short rains (afternoon showers); quiet & best value"
+      },
+      {
+        "month": 12,
+        "high_c": 31,
+        "low_c": 23,
+        "rain_mm": 65,
+        "rain_days": 6,
+        "sea_c": 27,
+        "season": "high",
+        "note": "Rains clear mid-month; Christmas/NYE peak pricing & crowds"
+      }
+    ]
+  },
+  "safety_logistics": {
+    "safety_notes": "Check region-specific UK FCDO travel advice before booking (parts of the far northern coast carry warnings; Kilifi, Watamu, Diani, and Tsavo are standard tourist corridors).",
+    "infrastructure": "Good domestic flight links (Nairobi–Mombasa/Malindi/Ukunda) and SGR train between Nairobi and Mombasa; road transfers to Kilifi and Tsavo East are straightforward."
+  },
+  "gaps": [
+    "Dated 2027 nightly room quotes for Maison Müge, Baobab Sea Lodge, and Mnarani Beach Club",
+    "Confirm Salty's Kitesurf Village pool status, AC availability, and live-music nights",
+    "Verify exact walking routes to independent dinner restaurants from Maison Müge and Bofa Beach",
+    "Exact wine pricing in Kilifi/Watamu restaurants and supermarkets",
+    "Nearest emergency hospital / anaphylaxis care details in Kilifi and Tsavo East"
+  ]
+}

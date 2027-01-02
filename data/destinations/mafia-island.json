@@ -1,0 +1,208 @@
+{
+  "id": "mafia-island",
+  "name": "Mafia Island",
+  "country": "Tanzania",
+  "region": "East Africa / Indian Ocean",
+  "rank": 11,
+  "status": "maybe",
+  "summary": "Quiet mainland-Tanzania island famous for snorkelling with whale sharks (Oct–Feb) and sheltered Chole Bay diving.",
+  "why_ranked": "Amazing marine wildlife, but 2-stop journey, mangrove-heavy beaches, lodge-centric dining, and unresearched costs/wine/allergy.",
+  "sub_destinations": [
+    {
+      "name": "Kilindoni",
+      "vibe": "Whale shark hub + airstrip",
+      "notes": "Shallow bay where whale sharks feed close to shore (Nov–Jan core, 80–90% success)."
+    },
+    {
+      "name": "Chole Bay / Chole Mjini / Juani",
+      "vibe": "Marine park + ruins",
+      "notes": "Sheltered diving, 19th-century ruins, Kua Shirazi ruins, turtle nesting."
+    },
+    {
+      "name": "Ras Mbisi",
+      "vibe": "Quiet beach",
+      "notes": "Pale sand, casuarina trees, sunsets."
+    }
+  ],
+  "pairings": [
+    "Tanzanian safari (Nyerere/Selous) + Mafia Island (4–7 nights)",
+    "Zanzibar + Mafia via Dar es Salaam"
+  ],
+  "costs": {
+    "hotel_nightly": "Not researched",
+    "eating_out": "Mostly lodge-based",
+    "daily_budget": "Not researched",
+    "flights_from_london": "15–18h via hub to Dar es Salaam ($600–2,200) + 30–45m light aircraft",
+    "vs_zanzibar": "Not researched"
+  },
+  "alcohol_wine": {
+    "availability": "At lodges",
+    "beer_price": "Not researched",
+    "wine_price": "Not researched",
+    "good_cheap_wine": "no",
+    "notes": "Remote island — imported wine will be pricey."
+  },
+  "flights_status": {
+    "virgin_skyteam": "skyteam_partner",
+    "airlines": "KLM or Kenya Airways (SkyTeam) to Dar es Salaam + light aircraft to MFA",
+    "gold_benefits": "SkyTeam Elite Plus on KLM/KQ leg",
+    "flight_stops": "2_plus_stops",
+    "travel_time_from_london": "~15–18h (via hub + Dar es Salaam)",
+    "onward_transfer": "30–45m light aircraft from Dar es Salaam to Kilindoni (MFA)",
+    "routing_from_london": "London → Amsterdam/Nairobi → Dar es Salaam → Mafia (30–45m)",
+    "visa_entry": "Tanzania visa required"
+  },
+  "ocean_activities": {
+    "snorkelling_quality": "excellent",
+    "snorkelling_notes": "Whale sharks (Oct–Feb/Mar) and Tanzania's first marine park (Chole Bay).",
+    "other_attractions": "Kua Ruins on Juani, Chole village, dhow sailing."
+  },
+  "food_dining": {
+    "local_restaurant_scene": "limited",
+    "notes": "Primarily eco-lodges rather than a village restaurant strip."
+  },
+  "nut_allergy": {
+    "risk_level": "unknown",
+    "peanut_risk": "Not researched",
+    "tree_nut_risk": "Not researched",
+    "notes": "Remote island with limited medical facilities."
+  },
+  "weather_seasons": {
+    "best_months": "Nov–Jan (core whale sharks); Feb (fewer rainy days)",
+    "avoid_months": "March–May (heavy rains)",
+    "high_season": "Nov–Feb",
+    "low_shoulder_season": "Not researched",
+    "weather_patterns": "31–32°C air, 28–29°C water in peak whale shark season.",
+    "festivals_religious": "Ramadan 2027 (mid-Feb to mid-Mar 2027)",
+    "monthly_climate": [
+      {
+        "month": 1,
+        "high_c": 32,
+        "low_c": 24,
+        "rain_mm": 75,
+        "rain_days": 8,
+        "sea_c": 29,
+        "season": "high",
+        "note": "Peak whale shark season"
+      },
+      {
+        "month": 2,
+        "high_c": 32,
+        "low_c": 24,
+        "rain_mm": 50,
+        "rain_days": 6,
+        "sea_c": 29,
+        "season": "high",
+        "note": "Whale sharks; Ramadan 2027 starts mid-Feb"
+      },
+      {
+        "month": 3,
+        "high_c": 32,
+        "low_c": 24,
+        "rain_mm": 160,
+        "rain_days": 13,
+        "sea_c": 29,
+        "season": "low",
+        "note": "Long rains begin; Ramadan ends mid-Mar"
+      },
+      {
+        "month": 4,
+        "high_c": 31,
+        "low_c": 23,
+        "rain_mm": 340,
+        "rain_days": 18,
+        "sea_c": 29,
+        "season": "avoid",
+        "note": "Peak long rains; many lodges close"
+      },
+      {
+        "month": 5,
+        "high_c": 30,
+        "low_c": 22,
+        "rain_mm": 240,
+        "rain_days": 15,
+        "sea_c": 28,
+        "season": "avoid",
+        "note": "Wet & windy"
+      },
+      {
+        "month": 6,
+        "high_c": 29,
+        "low_c": 21,
+        "rain_mm": 65,
+        "rain_days": 7,
+        "sea_c": 27,
+        "season": "shoulder",
+        "note": "Dry season starts; Chole Bay diving"
+      },
+      {
+        "month": 7,
+        "high_c": 28,
+        "low_c": 20,
+        "rain_mm": 45,
+        "rain_days": 7,
+        "sea_c": 25,
+        "season": "shoulder",
+        "note": "Cool & dry; reef diving"
+      },
+      {
+        "month": 8,
+        "high_c": 29,
+        "low_c": 20,
+        "rain_mm": 40,
+        "rain_days": 6,
+        "sea_c": 25,
+        "season": "shoulder",
+        "note": "Dry; humpback whales pass"
+      },
+      {
+        "month": 9,
+        "high_c": 30,
+        "low_c": 21,
+        "rain_mm": 40,
+        "rain_days": 6,
+        "sea_c": 26,
+        "season": "shoulder",
+        "note": "Dry; warm seas return"
+      },
+      {
+        "month": 10,
+        "high_c": 31,
+        "low_c": 22,
+        "rain_mm": 70,
+        "rain_days": 8,
+        "sea_c": 27,
+        "season": "high",
+        "note": "Whale sharks arrive"
+      },
+      {
+        "month": 11,
+        "high_c": 31,
+        "low_c": 23,
+        "rain_mm": 120,
+        "rain_days": 11,
+        "sea_c": 28,
+        "season": "high",
+        "note": "Core whale shark season"
+      },
+      {
+        "month": 12,
+        "high_c": 32,
+        "low_c": 24,
+        "rain_mm": 110,
+        "rain_days": 11,
+        "sea_c": 29,
+        "season": "high",
+        "note": "Peak whale sharks; festive season"
+      }
+    ]
+  },
+  "safety_logistics": {
+    "safety_notes": "Very quiet and relaxed.",
+    "infrastructure": "Small airstrip; no direct flights from Zanzibar (connect via Dar)."
+  },
+  "gaps": [
+    "Lodge prices and total trip cost vs Zanzibar",
+    "Allergy safety & medical evacuation"
+  ]
+}

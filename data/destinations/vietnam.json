@@ -1,0 +1,209 @@
+{
+  "id": "vietnam",
+  "name": "Vietnam (Quy Nhon, An Bang / Hoi An, Phu Quoc)",
+  "country": "Vietnam",
+  "region": "Southeast Asia",
+  "rank": 7,
+  "status": "maybe",
+  "summary": "Very cheap coastal towns and food, 45-day UK visa-free entry, and SkyTeam Vietnam Airlines direct/partner links.",
+  "why_ranked": "Direct LHR–Vietnam SkyTeam flights and great value, but peanut garnishes/oils raise allergy risk and wine/snorkelling details are still unverified.",
+  "sub_destinations": [
+    {
+      "name": "Quy Nhon & Phu Yen",
+      "vibe": "Quiet coast",
+      "notes": "120 km of near-empty beaches; simple rooms 150k–400k VND; Ky Co beach ~$15/night."
+    },
+    {
+      "name": "An Bang Beach (Hoi An)",
+      "vibe": "Beach + historic town",
+      "notes": "Quiet beach 10–15 mins from Hoi An old town."
+    },
+    {
+      "name": "Phu Quoc (Ong Lang / Cua Can) & Con Dao",
+      "vibe": "Islands",
+      "notes": "Ong Lang ($18–59/night) quieter for couples; Con Dao has nature/diving & prison history."
+    }
+  ],
+  "pairings": [
+    "Hanoi or Ho Chi Minh City + Hoi An/An Bang or Quy Nhon",
+    "Hoi An culture + quiet central beaches"
+  ],
+  "costs": {
+    "hotel_nightly": "$18–59/night (central mid-range $35–50)",
+    "eating_out": "Very cheap street food & local restaurants",
+    "daily_budget": "$30–45 pp backpacker; $60–90 pp mid-range",
+    "flights_from_london": "Vietnam Airlines (SkyTeam) flies LHR–HAN/SGN",
+    "vs_zanzibar": "Much cheaper on the ground"
+  },
+  "alcohol_wine": {
+    "availability": "Widely available",
+    "beer_price": "Not researched (known to be very cheap)",
+    "wine_price": "Not researched",
+    "good_cheap_wine": "unknown",
+    "notes": "Local Dalat wine exists; imported wine prices need checking."
+  },
+  "flights_status": {
+    "virgin_skyteam": "skyteam_partner",
+    "airlines": "Vietnam Airlines (SkyTeam)",
+    "gold_benefits": "SkyTeam Elite Plus lounges, priority, extra bag on Vietnam Airlines",
+    "flight_stops": "direct",
+    "travel_time_from_london": "~12–13h direct to HAN/SGN (+ 1h domestic hop)",
+    "onward_transfer": "1h domestic flight to Da Nang (Hoi An), Quy Nhon, or Phu Quoc",
+    "routing_from_london": "Direct LHR to Hanoi or Ho Chi Minh City + short domestic flight",
+    "visa_entry": "UK passports 45 days visa-free (valid until 14 March 2028); 6 months passport validity + 2 blank pages."
+  },
+  "ocean_activities": {
+    "snorkelling_quality": "unknown",
+    "snorkelling_notes": "Con Dao has diving/nature; central coast snorkelling not yet researched.",
+    "other_attractions": "Hoi An old town, Phong Nha caves, street food, temples."
+  },
+  "food_dining": {
+    "local_restaurant_scene": "strong",
+    "notes": "World-class street food and independent local restaurants."
+  },
+  "nut_allergy": {
+    "risk_level": "high",
+    "peanut_risk": "HIGH — peanuts used in garnishes (vermicelli salads), dipping sauces (spring rolls/satay), and some kitchens cook in peanut oil.",
+    "tree_nut_risk": "Moderate — cashews used in some dishes/snacks.",
+    "notes": "Carry Vietnamese allergy card; ask about cooking oil before ordering and request sauces on the side."
+  },
+  "weather_seasons": {
+    "best_months": "South (Phu Quoc) dry from Dec; Central coast (Hoi An/Quy Nhon) best from Feb onwards",
+    "avoid_months": "Oct–Dec on central coast (heavy rain)",
+    "high_season": "Dec–Apr (south); Feb–Aug (central)",
+    "low_shoulder_season": "Not researched",
+    "weather_patterns": "Distinct north/central/south climate zones (chart shows Central Coast: Hoi An/Da Nang).",
+    "festivals_religious": "Tet (Lunar New Year, early Feb 2027) — major domestic travel peak, many local businesses close.",
+    "monthly_climate": [
+      {
+        "month": 1,
+        "high_c": 25,
+        "low_c": 19,
+        "rain_mm": 96,
+        "rain_days": 11,
+        "sea_c": 23,
+        "season": "shoulder",
+        "note": "Cooler central coast; Phu Quoc dry"
+      },
+      {
+        "month": 2,
+        "high_c": 26,
+        "low_c": 20,
+        "rain_mm": 48,
+        "rain_days": 7,
+        "sea_c": 23,
+        "season": "high",
+        "note": "Tet 2027 (early Feb); dry season starts"
+      },
+      {
+        "month": 3,
+        "high_c": 28,
+        "low_c": 21,
+        "rain_mm": 25,
+        "rain_days": 5,
+        "sea_c": 25,
+        "season": "high",
+        "note": "Warm, dry, calm beach weather"
+      },
+      {
+        "month": 4,
+        "high_c": 30,
+        "low_c": 23,
+        "rain_mm": 35,
+        "rain_days": 6,
+        "sea_c": 26,
+        "season": "high",
+        "note": "Ideal central coast weather"
+      },
+      {
+        "month": 5,
+        "high_c": 32,
+        "low_c": 25,
+        "rain_mm": 75,
+        "rain_days": 9,
+        "sea_c": 28,
+        "season": "high",
+        "note": "Hot & sunny; great beach season"
+      },
+      {
+        "month": 6,
+        "high_c": 33,
+        "low_c": 26,
+        "rain_mm": 85,
+        "rain_days": 9,
+        "sea_c": 29,
+        "season": "high",
+        "note": "Hot summer; clear seas"
+      },
+      {
+        "month": 7,
+        "high_c": 33,
+        "low_c": 26,
+        "rain_mm": 90,
+        "rain_days": 10,
+        "sea_c": 29,
+        "season": "high",
+        "note": "Peak heat & sun on central coast"
+      },
+      {
+        "month": 8,
+        "high_c": 33,
+        "low_c": 25,
+        "rain_mm": 120,
+        "rain_days": 12,
+        "sea_c": 29,
+        "season": "shoulder",
+        "note": "Warm; late-month showers start"
+      },
+      {
+        "month": 9,
+        "high_c": 31,
+        "low_c": 24,
+        "rain_mm": 320,
+        "rain_days": 16,
+        "sea_c": 28,
+        "season": "low",
+        "note": "Central wet season starts"
+      },
+      {
+        "month": 10,
+        "high_c": 29,
+        "low_c": 23,
+        "rain_mm": 610,
+        "rain_days": 20,
+        "sea_c": 27,
+        "season": "avoid",
+        "note": "Peak rain & flood risk in Hoi An"
+      },
+      {
+        "month": 11,
+        "high_c": 27,
+        "low_c": 22,
+        "rain_mm": 430,
+        "rain_days": 19,
+        "sea_c": 25,
+        "season": "avoid",
+        "note": "Heavy rain on central coast"
+      },
+      {
+        "month": 12,
+        "high_c": 26,
+        "low_c": 20,
+        "rain_mm": 210,
+        "rain_days": 16,
+        "sea_c": 24,
+        "season": "low",
+        "note": "Wet central; dry in Phu Quoc"
+      }
+    ]
+  },
+  "safety_logistics": {
+    "safety_notes": "Generally very safe; watch traffic.",
+    "infrastructure": "Good domestic flights, trains, and Grab taxis."
+  },
+  "gaps": [
+    "Wine prices and quality",
+    "Snorkelling quality at Con Dao / Phu Quoc / Cham Islands",
+    "Exact Vietnam Airlines LHR return fares"
+  ]
+}
