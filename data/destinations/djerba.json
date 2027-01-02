@@ -1,0 +1,214 @@
+{
+  "id": "djerba",
+  "name": "Djerba",
+  "country": "Tunisia",
+  "region": "North Africa / southern Mediterranean",
+  "coords": [
+    33.8,
+    10.883
+  ],
+  "rank": 31,
+  "status": "maybe",
+  "summary": "Potentially good-value beach-and-culture break, especially June or September, with Erriadh courtyard guesthouses, Houmt Souk markets and north-east sandy beaches. Not a tropical winter-sun replacement: January averages 16°C by day and 15°C sea. Severe peanut and tree-nut allergy management is a booking-critical unresolved constraint.",
+  "why_ranked": "Maybe rather than a top pick: appealing short-haul access, characterful inland villages and affordable independent dining, but the main beach accommodation strip is resort-led, the island lacks Azores-style mountain walking, and restaurant allergen procedures and emergency-care access are not verified. Appended at rank 31 to preserve existing rankings; this is not a scored comparison against all destinations.",
+  "sub_destinations": [
+    {
+      "name": "Erriadh / Djerbahood",
+      "vibe": "Whitewashed village lanes, street art, courtyard guesthouses",
+      "notes": "Best cultural-base candidate for independent exploration. Dar Dhiafa is a characterful accommodation lead with Tunisian/Mediterranean dining and pools, not a beachfront stay. Combine with coastal nights or arrange beach transport. Confirm kitchen allergy procedures before booking."
+    },
+    {
+      "name": "Houmt Souk",
+      "vibe": "Working market town, cafes, crafts and harbour",
+      "notes": "Best starting point for markets and everyday island life. Tourism portal suggests buying fish at the market and having it cooked nearby; this is not an allergy endorsement. Town-base rather than immediate swimming-beach choice."
+    },
+    {
+      "name": "Sidi Mahres / north-east coast near Midoun",
+      "vibe": "Long sandy beaches, watersports and resort development",
+      "notes": "Better for easy beach access than inland Erriadh, but select the precise property carefully to avoid an enclosed all-inclusive holiday. Check walkable independent restaurants, public beach access, water depth and current beach conditions; do not assume every beachfront location offers deep-water swimming."
+    },
+    {
+      "name": "Guellala",
+      "vibe": "Pottery workshops and island craft traditions",
+      "notes": "Cultural excursion rather than first-choice swimming base. Combine with Erriadh and Houmt Souk; more relevant to this trip than spending every day in a resort."
+    }
+  ],
+  "pairings": [
+    "Suggested 7-night structure: 3 nights Erriadh plus 4 nights north-east coast, conditional on suitable kitchens and transfers.",
+    "Mainland cultural/desert extension via Matmata and the south is a research lead, not a verified itinerary: allow overnight time rather than promise a comfortable Sahara day trip; check the exact route against FCDO exclusion zones and insurance.",
+    "Tunis / Carthage as a separate city pairing requires additional transport planning and current flight or surface-journey verification."
+  ],
+  "costs": {
+    "hotel_nightly": "Planning allowance £70–£130 per double room per night, not a dated booking quote. Dar Dhiafa price lead: €90–€119 for 2 with breakfast for 20–21 April 2027, reported by Only Good Rooms as checked 26 December 2026; reprice directly. Aim within the preferred £100–£150 ceiling. Add applicable hotel tax.",
+    "eating_out": "Djerba Lina published menu accessed 2 January 2027: tuna brik TND10, grilled sea bream TND30, sea bass TND35, fish couscous TND40, water TND4. Prices per listed item, not GBP conversions or allergy-vetted meals. Restaurant advertises closure 1 November 2026–1 March 2027.",
+    "daily_budget": "Illustrative couple budget £120–£200/day excluding international flights, based on £70–£130 room plus £50–£70 meals/local transport allowance; not a supplier quote. Private excursions, extensive taxis, alcohol and specialist dietary arrangements may add materially.",
+    "flights_from_london": "easyJet official page accessed 2 January 2027 advertises London Luton–Djerba from £31.13 one-way in March. Promotional fare only; no verified return price or selected travel dates. Price baggage, seats, transfers and return separately.",
+    "vs_zanzibar": "Plausible lower-total-cost candidate due to short-haul flights and lower accommodation/dining leads, but no like-for-like dated trip comparison has been priced. Not equivalent for December/January sea warmth."
+  },
+  "alcohol_wine": {
+    "availability": "Alcohol is legal but not universal in independent restaurants; verify each venue. FCDO: supermarket alcohol sales prohibited Fridays; hotels/bars can serve. Ramadan restricts sales and reduces serving venues, with holiday-resort exceptions.",
+    "beer_price": "Not researched",
+    "wine_price": "Not researched",
+    "good_cheap_wine": "unknown",
+    "notes": "Do not infer easy affordable wine from the existence of resort bars. Independent licensed restaurant availability, Tunisian wine selection and dated bottle prices remain unresolved."
+  },
+  "flights_status": {
+    "virgin_skyteam": "none",
+    "airlines": "easyJet London Luton–Djerba verified on the airline destination page. TUI Gatwick seasonal service appears in comparison results but conflicts with another schedule source; treat LGW direct availability as unverified.",
+    "gold_benefits": "No Virgin Gold/SkyTeam benefits verified on the easyJet routing: do not budget lounge access, priority, extra baggage or Virgin/Tier Points from status. Virgin confirms Air France-operated qualifying itineraries can offer Gold lounge/SkyPriority benefits, but a qualifying through-routing to DJE has not been established. No points or benefit entitlement assumed for Transavia, Tunisair or Nouvelair.",
+    "flight_stops": "direct",
+    "travel_time_from_london": "Approximately 3.5 hours flying nonstop (planning estimate); allow roughly 7–9 hours London-door-to-hotel depending on Luton access, check-in and transfer.",
+    "onward_transfer": "Private taxi transfer from DJE; allow approximately 20–45 minutes depending on base as a planning estimate, not a checked journey time or fare. Confirm hotel pickup and emergency access.",
+    "routing_from_london": "Verified direct lead: LTN → DJE on easyJet, outside preferred LHR/LGW. Confirm operating days for selected dates. LHR/LGW one-stop and status-friendly options not verified; do not assume a Paris booking is Air France-operated or airport-change-free.",
+    "visa_entry": "For full British citizen passports, FCDO says visa-free visits up to 90 days and passport valid for the duration of stay. Border officials can request return/onward ticket and accommodation evidence; get passport stamped. Crown Dependency rules can differ. FCDO lists hotel tax TND8/person/night at 3-star and TND12 at 4/5-star, up to 10 nights. Recheck before booking."
+  },
+  "ocean_activities": {
+    "snorkelling_quality": "limited",
+    "snorkelling_notes": "Conservative suitability assessment: reviewed sources establish sandy beaches and watersports, not high-quality reef snorkelling. Do not select as a coral-reef substitute for Zanzibar; visibility, boat operators and specific snorkelling sites remain unverified.",
+    "other_attractions": "Djerbahood street art, Houmt Souk crafts and fish market, Guellala pottery, coastal walks and beach time. Flat-island walking rather than volcanic/mountain hiking. Verify watersports operators, weather and safety before paddleboarding or swimming."
+  },
+  "food_dining": {
+    "local_restaurant_scene": "moderate",
+    "notes": "Independent Tunisian and seafood dining is a genuine attraction rather than a hotel-only proposition. Published local menu gives grilled fish, brik, couscous and lamb gargoulette leads; Dar Dhiafa offers Tunisian/Mediterranean dining. None has been checked for peanut/tree-nut controls. Restaurant seasonality matters: Djerba Lina currently advertises winter maintenance closure through 1 March 2027."
+  },
+  "nut_allergy": {
+    "risk_level": "high",
+    "peanut_risk": "Exposure frequency in Djerban savoury cooking has not been reliably established. Explicitly check peanuts/groundnuts, peanut oil, mixed oils, sauces, garnishes, snacks, frying oil and shared utensils. A dish without obvious peanuts or an omitted menu warning is not evidence of suitability.",
+    "tree_nut_risk": "Clear ingredient concern in Tunisian sweets: commercial baklawa ranges explicitly contain almonds, pistachios and mixed nuts. Check pastries, desserts, breakfast spreads, drinks/garnishes and all savoury dishes individually. No assumption that grilled fish, brik or couscous is free from cross-contact.",
+    "notes": "High is a conservative planning judgement for this severe dual allergy, not measured incidence. Tunisia-specific packaged-food and restaurant allergen obligations/enforcement were not verified; do not assume UK/EU protections. Obtain professionally translated French and Arabic cards explicitly separating peanuts and tree nuts and discussing oils/cross-contact. Require direct kitchen confirmation, clean utensils/surfaces and ingredient checks; decline food if uncertain. No accommodation or restaurant has confirmed suitable protocols. Carry two prescribed in-date adrenaline devices and action plan; discuss extra supplies for remote excursions with clinician. FCDO ambulance number 190; foreign visitors pay for care, sometimes up front. Exact nearest 24-hour emergency facility, anaphylaxis capability and realistic transfer time must be confirmed for chosen hotel before booking."
+  },
+  "weather_seasons": {
+    "best_months": "June and September for a beach-plus-culture compromise; May for exploration with cooler water; October for warm sea but more rain.",
+    "avoid_months": "December–February if warm-water beach swimming is essential. July–August less suited to long daytime walks because of heat/humidity and summer demand.",
+    "high_season": "Summer resort peak is distinct from traveller suitability: June/September marked high in the calendar for this couple, not a hotel-occupancy claim.",
+    "low_shoulder_season": "April–May and October for exploration; winter low for this beach-led brief.",
+    "weather_patterns": "Hot, dry summer and mild, wetter winter. Long-term averages from Weather2Travel (processed CRU/Met Office/KNMI data) are climatology, not a forecast; reference normal period not stated on the extracted page. July published rainfall rounds to 0mm, not a missing-value placeholder. Sea averages 14–15°C in Jan/Feb and 27–28°C Aug/Sep. October is wettest in this table (48mm). Wind and short-lived sea conditions need checking locally; no tropical monsoon timing is implied.",
+    "festivals_religious": "Ramadan 2027 expected approximately 8 February–9 March, subject to Tunisia moon-sighting announcements; daylight restaurant hours and alcohol availability can be reduced. El Ghriba pilgrimage can change access, security and demand; current visit access and 2027 dates not verified.",
+    "monthly_climate": [
+      {
+        "month": 1,
+        "high_c": 16,
+        "low_c": 9,
+        "rain_mm": 22,
+        "rain_days": 4,
+        "sea_c": 15,
+        "season": "low"
+      },
+      {
+        "month": 2,
+        "high_c": 18,
+        "low_c": 9,
+        "rain_mm": 18,
+        "rain_days": 4,
+        "sea_c": 14,
+        "season": "low"
+      },
+      {
+        "month": 3,
+        "high_c": 20,
+        "low_c": 11,
+        "rain_mm": 21,
+        "rain_days": 3,
+        "sea_c": 15,
+        "season": "low"
+      },
+      {
+        "month": 4,
+        "high_c": 22,
+        "low_c": 13,
+        "rain_mm": 18,
+        "rain_days": 3,
+        "sea_c": 17,
+        "season": "shoulder"
+      },
+      {
+        "month": 5,
+        "high_c": 26,
+        "low_c": 16,
+        "rain_mm": 7,
+        "rain_days": 2,
+        "sea_c": 20,
+        "season": "shoulder"
+      },
+      {
+        "month": 6,
+        "high_c": 29,
+        "low_c": 20,
+        "rain_mm": 2,
+        "rain_days": 1,
+        "sea_c": 23,
+        "season": "high"
+      },
+      {
+        "month": 7,
+        "high_c": 32,
+        "low_c": 22,
+        "rain_mm": 0,
+        "rain_days": 1,
+        "sea_c": 26,
+        "season": "shoulder"
+      },
+      {
+        "month": 8,
+        "high_c": 32,
+        "low_c": 23,
+        "rain_mm": 1,
+        "rain_days": 1,
+        "sea_c": 28,
+        "season": "shoulder"
+      },
+      {
+        "month": 9,
+        "high_c": 30,
+        "low_c": 21,
+        "rain_mm": 22,
+        "rain_days": 2,
+        "sea_c": 27,
+        "season": "high"
+      },
+      {
+        "month": 10,
+        "high_c": 26,
+        "low_c": 18,
+        "rain_mm": 48,
+        "rain_days": 4,
+        "sea_c": 25,
+        "season": "shoulder"
+      },
+      {
+        "month": 11,
+        "high_c": 22,
+        "low_c": 13,
+        "rain_mm": 26,
+        "rain_days": 4,
+        "sea_c": 22,
+        "season": "low"
+      },
+      {
+        "month": 12,
+        "high_c": 18,
+        "low_c": 10,
+        "rain_mm": 32,
+        "rain_days": 4,
+        "sea_c": 18,
+        "season": "low"
+      }
+    ]
+  },
+  "safety_logistics": {
+    "safety_notes": "FCDO accessed 2 January 2027: Djerba lies outside the specifically advised-against areas, but terrorists are likely to try attacks in Tunisia. Religious/tourist sites and gatherings require particular caution. FCDO records a fatal 2023 attack at a Djerba Jewish pilgrimage site; do not present unrestricted synagogue access or guaranteed safety. Review exact mainland routes against Algeria/Libya-border and southern military-zone exclusions; avoid demonstrations and recheck advice and insurance before booking.",
+    "infrastructure": "DJE airport and road/causeway/ferry connections support island travel, but no need to rent a car assumed. Arrange taxis/driver and compare costs. FCDO warns about hazardous night driving, variable driving standards and possible heat-related power cuts. For UK driving, check 1968 IDP, UK licence and insurance documentation. Carry accessible funds for medical care; Tunisia restricts exporting dinars. No verified emergency-care catchment time for shortlisted hotels."
+  },
+  "gaps": [
+    "Confirm actual travel dates, direct Luton schedule and return fares including baggage; resolve conflicting Gatwick service information.",
+    "Verify any realistic LHR/LGW SkyTeam routing to DJE, exact operating carriers, connections/airport changes, lounge, priority, baggage and Virgin/Tier Point eligibility separately.",
+    "Obtain dated hotel quotes and suitable kitchen protocols; confirm Dar Dhiafa location, beach transport and tax applicability.",
+    "Confirm separate peanut/tree-nut cross-contact protocols with actual kitchens; verify Tunisia allergen-labelling obligations and professional French/Arabic cards.",
+    "Identify nearest open 24-hour emergency department with anaphylaxis capability, telephone and actual transfer time for chosen hotel; assess mainland excursion evacuation.",
+    "Verify independent licensed restaurants, Tunisian wine quality and current beer/wine prices.",
+    "Check precise swimming beach depth, access, wind, sea conditions and watersports safety; snorkelling quality is not site-verified.",
+    "Verify any mainland overnight itinerary against current FCDO zones, road times and insurance; do not assume Sahara excursions are short day trips.",
+    "Confirm 2027 El Ghriba pilgrimage dates, access restrictions and local Ramadan announcements.",
+    "Browser List/Map/Year, drawer, filters and mobile checks remain pending after local application."
+  ]
+}
