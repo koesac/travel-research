@@ -5,75 +5,94 @@
   "region": "Southern Africa / Indian Ocean",
   "rank": 18,
   "status": "discounted",
-  "summary": "Stunning white-sand marine national park off southern Mozambique, but resort-only on the islands.",
-  "why_ranked": "Discounted on cost: island stays average $1,850–$2,390/night. Only viable on a budget if based in mainland Vilanculos for day trips.",
+  "summary": "Stunning 1,430 km² marine national park off southern Mozambique with pristine reefs, dunes, and easy 1-stop Virgin Atlantic routing via Johannesburg, but ultra-luxury on the islands and high nut-allergy risk.",
+  "why_ranked": "Discounted on island cost ($500–$2,390/night plus $300–$500 transfers) and high peanut/cashew allergy risk. Only viable on a budget if based in mainland Vilankulo for dhow day trips.",
   "sub_destinations": [
     {
-      "name": "Bazaruto / Benguerra Islands",
-      "vibe": "Ultra-luxury resort",
-      "notes": "$1,850–2,390/night; little local community life."
+      "name": "Vilankulo (Mainland)",
+      "vibe": "Laid-back coastal gateway town (closest to Jambiani feel)",
+      "notes": "Mid-range guesthouses ($58–$123/night) and boutique stays ($174–$188/night); local seafood restaurants, markets, and dhow/speedboat day trips to the islands."
     },
     {
-      "name": "Vilanculos (Mainland)",
-      "vibe": "Sleepy gateway town",
-      "notes": "Backpacker/mid-range stays; dhow/speedboat day trips to Two-Mile Reef."
+      "name": "Bazaruto & Benguerra Islands",
+      "vibe": "Ultra-luxury barefoot resort inside the national park",
+      "notes": "Towering dunes, freshwater lakes, and exclusive all-inclusive lodges ($500–$2,390/night plus $300–$500 boat/helicopter transfers); little independent exploration."
+    },
+    {
+      "name": "Santa Carolina, Magaruque & Bangué",
+      "vibe": "Uninhabited or tiny coral/sandbar islets",
+      "notes": "Ideal for dhow day trips; Santa Carolina ('Paradise Island') is a rocky island with shore-accessible coral reefs."
     }
   ],
   "pairings": [
-    "South Africa safari (Kruger via Johannesburg) + Vilanculos/Bazaruto"
+    "South Africa safari (Kruger via Johannesburg) + Vilankulo/Bazaruto"
   ],
   "costs": {
-    "hotel_nightly": "$1,850–2,390/night on islands; much cheaper in Vilanculos",
-    "eating_out": "Not researched",
-    "daily_budget": "Marine park & island landing fees add up",
-    "flights_from_london": "Virgin Atlantic direct LHR–JNB + Airlink to Vilankulo (VNX)",
-    "vs_zanzibar": "Far more expensive on the islands"
+    "hotel_nightly": "$58–$188/night in mainland Vilankulo; $500–$2,390/night on Bazaruto/Benguerra islands",
+    "eating_out": "$8–$12 USD per main dish at local Vilankulo restaurants; $20–$35 USD at upmarket resorts",
+    "daily_budget": "~$91/day mid-range base in Vilankulo plus marine park fees and dhow day trips",
+    "flights_from_london": "Virgin Atlantic direct LHR–JNB + Airlink JNB–Vilankulo (VNX) (~$466 return for JNB–VNX leg)",
+    "vs_zanzibar": "Cheaper or comparable if based in mainland Vilankulo; far more expensive if staying on the islands"
   },
   "alcohol_wine": {
-    "availability": "Available",
-    "beer_price": "Not researched",
-    "wine_price": "South African wines available",
-    "good_cheap_wine": "unknown",
-    "notes": "Not researched."
+    "availability": "Widely available in Vilankulo and resorts; no religious licensing restrictions",
+    "beer_price": "~$2 USD for local beers (2M, Laurentina)",
+    "wine_price": "South African and Portuguese wines available at mid-range/resort restaurants (pricier than Europe/South Africa)",
+    "good_cheap_wine": "moderate",
+    "notes": "Easy access to beer and imported South African/Portuguese wines, though wine is not as cheap as in Europe."
   },
   "flights_status": {
     "virgin_skyteam": "direct_virgin",
-    "airlines": "Virgin Atlantic LHR–Johannesburg + Airlink/LAM to VNX",
-    "gold_benefits": "Full Virgin Gold on LHR–JNB leg",
+    "airlines": "Virgin Atlantic LHR–Johannesburg (JNB) + Airlink or LAM Mozambique JNB–Vilankulo (VNX)",
+    "gold_benefits": "Full Virgin Atlantic Flying Club Gold perks on LHR–JNB leg; Airlink is not SkyTeam so Gold perks do not apply on JNB–VNX",
     "flight_stops": "1_stop",
-    "travel_time_from_london": "~15–17h (11h direct to JNB + 1.5h to VNX)",
-    "onward_transfer": "30–60m boat or 10–15m helicopter to islands",
-    "routing_from_london": "London → Johannesburg → Vilankulo (VNX) → boat/heli",
-    "visa_entry": "UK eTA required online at least 5 working days before travel; 6 months validity + 2 blank pages."
+    "travel_time_from_london": "~15–17h (11h direct LHR–JNB + ~2h JNB–VNX)",
+    "onward_transfer": "10–15m taxi to Vilankulo town; 30–60m boat or 10–15m helicopter ($300–$500 return) to offshore islands",
+    "routing_from_london": "London (LHR) → Johannesburg (JNB) → Vilankulo (VNX) → boat/heli",
+    "visa_entry": "UK citizens visa-exempt for 30 days, but mandatory online eTA (~$10 / MZN 650) via evisa.gov.mz before travel; carry a printed copy."
   },
   "ocean_activities": {
     "snorkelling_quality": "excellent",
-    "snorkelling_notes": "Two-Mile Reef, dugongs, whale sharks (Oct–early Dec).",
-    "other_attractions": "Dunes, dhow sailing."
+    "snorkelling_notes": "One of Southern Africa's best marine reserves: Two-Mile Reef, pristine corals, all 5 regional sea turtle species, manta rays, whale sharks (Oct–early Dec), and the Western Indian Ocean's last viable dugong population.",
+    "other_attractions": "Towering sand dunes, traditional dhow sailing, horseback riding, and humpback whale watching (June–November, peaking August–October)."
   },
   "food_dining": {
-    "local_restaurant_scene": "limited",
-    "notes": "Resort-only on islands; small expat/beach town scene in Vilanculos."
+    "local_restaurant_scene": "moderate",
+    "notes": "Resort-only on the islands, but mainland Vilankulo has a relaxed beach-town dining scene (seafood spots and cafés such as Casbah, Casa Mika, and Vilanculos Beach Lodge)."
   },
   "nut_allergy": {
-    "risk_level": "unknown",
-    "peanut_risk": "Not researched (peanuts used in some Mozambican stews like matapa)",
-    "tree_nut_risk": "Not researched (cashews are a major Mozambican crop)",
-    "notes": "Both peanuts and cashews are common in Mozambican cuisine."
+    "risk_level": "high",
+    "peanut_risk": "High: ground peanuts (amendoim) are a foundational staple in southern Mozambican cooking, especially matapa (cassava leaves stewed in ground peanuts and coconut milk) and peanut curries.",
+    "tree_nut_risk": "High: Mozambique is a major cashew (castanha de caju) producer; cashews appear widely in savoury dishes, street snacks, and desserts like bolo polana (cashew-potato cake).",
+    "notes": "No formal EU-style allergen labelling; Portuguese is the official language (carry Portuguese allergy cards); Vilankulo has limited emergency medical care compared with Maputo or Johannesburg."
   },
   "weather_seasons": {
-    "best_months": "May to October (cooler, drier); Nov–Mar for diving",
-    "avoid_months": "Dec–Mar (rainy season)",
-    "high_season": "Jun–Oct",
-    "low_shoulder_season": "Not researched",
-    "weather_patterns": "Dry winter May–Oct.",
-    "festivals_religious": "Not researched"
+    "best_months": "May to October (dry winter, calm seas, humpback whales Jun–Nov)",
+    "avoid_months": "December to March (hot, humid, wettest months, cyclone season)",
+    "high_season": "June to October (and Christmas/New Year)",
+    "low_shoulder_season": "April–May and November (warm shoulder months with lower rainfall before/after peak wet season)",
+    "weather_patterns": "Tropical savanna climate (~780 mm rain/year). Dry, mild winter May–Oct; hot, muggy rainy season Nov–Mar with official cyclone risk Nov–Apr (though major systems usually track further north).",
+    "festivals_religious": "Christian/secular majority in southern Mozambique; no Ramadan alcohol or dining restrictions.",
+    "monthly_climate": [
+      { "month": 1, "high_c": 31, "low_c": 23, "rain_mm": 150, "rain_days": 9, "sea_c": 28, "season": "avoid", "note": "Hot, muggy, peak wet & cyclone season" },
+      { "month": 2, "high_c": 31, "low_c": 24, "rain_mm": 160, "rain_days": 10, "sea_c": 28, "season": "avoid", "note": "Wettest & warmest month; cyclone window" },
+      { "month": 3, "high_c": 31, "low_c": 23, "rain_mm": 80, "rain_days": 9, "sea_c": 28, "season": "avoid", "note": "Hot, humid, late rainy season" },
+      { "month": 4, "high_c": 29, "low_c": 21, "rain_mm": 40, "rain_days": 6, "sea_c": 27, "season": "shoulder", "note": "Drying out, warm seas" },
+      { "month": 5, "high_c": 28, "low_c": 18, "rain_mm": 35, "rain_days": 6, "sea_c": 26, "season": "shoulder", "note": "Start of dry season, pleasant" },
+      { "month": 6, "high_c": 26, "low_c": 16, "rain_mm": 25, "rain_days": 6, "sea_c": 25, "season": "high", "note": "Dry, mild, humpback whales arrive" },
+      { "month": 7, "high_c": 25, "low_c": 15, "rain_mm": 20, "rain_days": 6, "sea_c": 24, "season": "high", "note": "Coolest & dry, calm seas, whales" },
+      { "month": 8, "high_c": 26, "low_c": 17, "rain_mm": 25, "rain_days": 4, "sea_c": 24, "season": "high", "note": "Peak humpback whale season, dry" },
+      { "month": 9, "high_c": 27, "low_c": 19, "rain_mm": 10, "rain_days": 3, "sea_c": 24, "season": "high", "note": "Driest month, peak whales" },
+      { "month": 10, "high_c": 28, "low_c": 21, "rain_mm": 40, "rain_days": 5, "sea_c": 25, "season": "high", "note": "Warming up, whales & whale sharks" },
+      { "month": 11, "high_c": 29, "low_c": 23, "rain_mm": 60, "rain_days": 6, "sea_c": 26, "season": "shoulder", "note": "Windiest month, whale sharks, rain building" },
+      { "month": 12, "high_c": 30, "low_c": 24, "rain_mm": 140, "rain_days": 9, "sea_c": 27, "season": "avoid", "note": "Hot, wet, festive peak pricing" }
+    ]
   },
   "safety_logistics": {
-    "safety_notes": "Inhambane Province is far from northern Cabo Delgado FCDO no-go zone, but violent crime/road accidents occur elsewhere.",
-    "infrastructure": "Easy flights from JNB."
+    "safety_notes": "FCDO advises against travel to northern Mozambique (Cabo Delgado, parts of Nampula and Niassa), not Inhambane Province where Vilankulo and Bazaruto sit.",
+    "infrastructure": "Easy regional flights from JNB to VNX; major lodges accept Visa/Mastercard, but cash is essential in Vilankulo; limited emergency medical facilities."
   },
   "gaps": [
-    "Discounted on cost — revisit only if pairing with South Africa via Vilanculos"
+    "Discounted on island cost and high peanut/cashew allergy risk — revisit only if pairing with South Africa via mainland Vilankulo"
   ]
 }
