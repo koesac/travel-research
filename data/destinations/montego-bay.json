@@ -1,0 +1,93 @@
+{
+  "id": "montego-bay",
+  "name": "Montego Bay (Jamaica)",
+  "country": "Jamaica",
+  "region": "Caribbean",
+  "rank": 24,
+  "status": "discounted",
+  "summary": "Direct Virgin Atlantic hub from London Heathrow (~10h 15m, from ~£592 return), but discounted as a stay-base because it is a heavily built-up all-inclusive resort and cruise strip with elevated FCDO safety warnings—use MBJ only as a transit airport for Treasure Beach or Port Antonio.",
+  "why_ranked": "Discounted as a destination base despite nonstop Virgin Atlantic Gold flights. Montego Bay is the opposite of the couple's Jambiani/Azores preference: dominated by walled all-inclusive resorts, cruise-ship crowds, and duty-free strips, with FCDO warnings on violent crime in parts of the city and incidents in tourist areas. Keep Jamaica in play via the separate jamaica-south-coast (Treasure Beach) entry instead.",
+  "sub_destinations": [
+    {
+      "name": "Hip Strip (Gloucester Avenue) & Doctor's Cave Beach",
+      "vibe": "Busy, touristy, cruise-port",
+      "notes": "Main tourist strip with bars, souvenir shops, and paid-entry Doctor's Cave Beach. Lively but heavily commercialised and hassle-prone."
+    },
+    {
+      "name": "Rose Hall & Ironshore",
+      "vibe": "Walled all-inclusive mega-resorts",
+      "notes": "Strip of large gated all-inclusive resorts and golf courses east of the airport; little independent local culture or walkable dining."
+    }
+  ],
+  "pairings": [
+    "Use Montego Bay (MBJ) strictly as the arrival airport, then transfer directly to Treasure Beach (jamaica-south-coast, ~2.5h) or Port Antonio"
+  ],
+  "costs": {
+    "hotel_nightly": "£150–£350+ (USD $190–$450+) for all-inclusive/beachfront resorts; cheaper guesthouses exist but are poorly located for independent walking",
+    "eating_out": "USD $8–$18 local jerk centres (Scotchies, Pork Pit); USD $35–$70+ at tourist/resort restaurants",
+    "daily_budget": "£160–£280 (USD $200–$350) per person",
+    "flights_from_london": "Virgin Atlantic nonstop LHR–MBJ from ~£592–£618 return (2026–2027 deals)",
+    "vs_zanzibar": "More expensive than Zanzibar for comparable beachfront quality, with a much more enclosed resort dynamic."
+  },
+  "alcohol_wine": {
+    "availability": "Widely available everywhere with no religious restrictions",
+    "beer_price": "USD $2.50–$5 for local Red Stripe beer",
+    "wine_price": "High due to import duties; restaurant bottles typically USD $40–$70+",
+    "good_cheap_wine": "no",
+    "notes": "Red Stripe beer and Appleton/Wray & Nephew rum are cheap and everywhere; good cheap wine is unavailable."
+  },
+  "flights_status": {
+    "virgin_skyteam": "direct_virgin",
+    "airlines": "Virgin Atlantic (nonstop LHR–MBJ), TUI (direct LGW–MBJ)",
+    "gold_benefits": "Full Virgin Atlantic Flying Club Gold benefits on LHR–MBJ: LHR Clubhouse, priority check-in/boarding, extra checked bag, Virgin Points & Tier Points (Club Mobay lounge at MBJ)",
+    "flight_stops": "direct",
+    "travel_time_from_london": "~10h 15m nonstop",
+    "onward_transfer": "10–25 min taxi from Sangster International Airport (MBJ) to Hip Strip / Rose Hall",
+    "routing_from_london": "Nonstop LHR → MBJ on Virgin Atlantic",
+    "visa_entry": "Visa-free for UK citizens (valid passport, return ticket, online C5 immigration/customs form)"
+  },
+  "ocean_activities": {
+    "snorkelling_quality": "moderate",
+    "snorkelling_notes": "Montego Bay Marine Park and Doctor's Cave Beach offer decent calm-water snorkelling, though reefs are more impacted by tourism and cruise traffic than Tobago Cays or Grenada.",
+    "other_attractions": "Martha Brae bamboo river rafting, Rose Hall Great House, Greenwood Great House, Luminous Lagoon (Falmouth, ~40 min east)."
+  },
+  "food_dining": {
+    "local_restaurant_scene": "moderate",
+    "notes": "Famous local jerk spots (Scotchies, The Pork Pit) are excellent, but overall dining is skewed heavily toward gated all-inclusive resorts and tourist-strip venues."
+  },
+  "nut_allergy": {
+    "risk_level": "moderate",
+    "peanut_risk": "Moderate: main jerk/ackee/rice & peas dishes are typically peanut-free, but peanut punch, peanut drops/brittle, and street-vendor cross-contamination are common.",
+    "tree_nut_risk": "Low-to-moderate: coconut is widely used; almonds and cashews appear in resort desserts and cocktails.",
+    "notes": "English-speaking staff help with communication, though no EU-style mandatory allergen labelling exists. Emergency care: Hospiten Montego Bay (private international hospital in Rose Hall)."
+  },
+  "weather_seasons": {
+    "best_months": "December to April (dry, sunny)",
+    "avoid_months": "August to October (peak hurricane/wet season)",
+    "high_season": "Mid-December to mid-April",
+    "low_shoulder_season": "May–June and November (shoulder); July–October (low/wet)",
+    "weather_patterns": "Warm year-round (28–32°C); north-west coast is slightly wetter than Treasure Beach on the south coast. Hurricane season runs Jun–Nov.",
+    "festivals_religious": "Reggae Sumfest (mid-Jul in Montego Bay, very crowded), Jamaica Independence Day (6 Aug). Predominantly Christian; no Ramadan restrictions.",
+    "monthly_climate": [
+      { "month": 1, "high_c": 29, "low_c": 21, "rain_mm": 70, "rain_days": 9, "sea_c": 27, "season": "high", "note": "Dry, sunny peak winter sun" },
+      { "month": 2, "high_c": 29, "low_c": 21, "rain_mm": 55, "rain_days": 7, "sea_c": 27, "season": "high", "note": "Driest month" },
+      { "month": 3, "high_c": 30, "low_c": 22, "rain_mm": 55, "rain_days": 7, "sea_c": 27, "season": "high", "note": "Sunny and calm" },
+      { "month": 4, "high_c": 30, "low_c": 22, "rain_mm": 75, "rain_days": 8, "sea_c": 28, "season": "high", "note": "Warm; end of peak season" },
+      { "month": 5, "high_c": 31, "low_c": 23, "rain_mm": 135, "rain_days": 12, "sea_c": 28, "season": "shoulder", "note": "Afternoon showers; lower prices" },
+      { "month": 6, "high_c": 32, "low_c": 24, "rain_mm": 115, "rain_days": 11, "sea_c": 29, "season": "shoulder", "note": "Hot; early hurricane season" },
+      { "month": 7, "high_c": 32, "low_c": 24, "rain_mm": 90, "rain_days": 10, "sea_c": 29, "season": "low", "note": "Reggae Sumfest mid-Jul" },
+      { "month": 8, "high_c": 32, "low_c": 24, "rain_mm": 125, "rain_days": 12, "sea_c": 29, "season": "avoid", "note": "Peak hurricane window begins" },
+      { "month": 9, "high_c": 32, "low_c": 24, "rain_mm": 140, "rain_days": 13, "sea_c": 30, "season": "avoid", "note": "Peak hurricane risk; warmest sea" },
+      { "month": 10, "high_c": 31, "low_c": 24, "rain_mm": 180, "rain_days": 15, "sea_c": 29, "season": "avoid", "note": "Wettest month; hurricane risk" },
+      { "month": 11, "high_c": 30, "low_c": 23, "rain_mm": 115, "rain_days": 12, "sea_c": 28, "season": "shoulder", "note": "Rains easing late Nov" },
+      { "month": 12, "high_c": 29, "low_c": 22, "rain_mm": 90, "rain_days": 10, "sea_c": 27, "season": "high", "note": "Dry season returns; festive peak" }
+    ]
+  },
+  "safety_logistics": {
+    "safety_notes": "FCDO advises heightened caution in Jamaica due to violent crime and gang activity in parts of Montego Bay, and updated advice in May 2026 noting reported incidents of sexual assault in tourist areas and beach resorts. Use only licensed JUTA/resort taxis and avoid walking alone in non-tourist areas or at night.",
+    "infrastructure": "Major international airport (MBJ) with good tourist transfer infrastructure to the rest of Jamaica."
+  },
+  "gaps": [
+    "No further research needed unless reconsidering Montego Bay as a base; focus Jamaica research on jamaica-south-coast (Treasure Beach)"
+  ]
+}

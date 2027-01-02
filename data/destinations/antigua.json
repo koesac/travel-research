@@ -1,0 +1,105 @@
+{
+  "id": "antigua",
+  "name": "Antigua",
+  "country": "Antigua and Barbuda",
+  "region": "Caribbean",
+  "rank": 11,
+  "status": "good",
+  "summary": "Nonstop 9-hour Virgin Atlantic flight from London Heathrow with great fares (from ~£508 return), 365 beaches, historic English Harbour sailing culture, and a 90-minute ferry to remote pink-sand Barbuda—though pricier and less hiking-rich than Grenada or St. Vincent.",
+  "why_ranked": "Beats Grenada and St. Vincent on flight convenience and price (nonstop LHR–ANU from ~£508 with full Virgin Atlantic Gold perks) and has a lively independent dining scene in English Harbour. Ranked slightly below Barbados and Grenada because it is more resort-leaning, pricier for beachfront stays than Zanzibar, and has less volcanic/rainforest hiking.",
+  "sub_destinations": [
+    {
+      "name": "English Harbour & Falmouth Harbour (South Coast)",
+      "vibe": "Historic, sailing, lively local dining",
+      "notes": "Best base for independent travellers: Nelson's Dockyard UNESCO site, Shirley Heights Sunday sunset BBQ, walkable bars/restaurants, and boutique inns rather than walled all-inclusives."
+    },
+    {
+      "name": "West Coast (Jolly Harbour, Valley Church, Darkwood)",
+      "vibe": "Calm turquoise beaches, sunset coast",
+      "notes": "Classic calm Caribbean swimming bays with beach bars and mid-range apartments/villas; easy to explore by rental car."
+    },
+    {
+      "name": "Dickenson Bay & North Coast",
+      "vibe": "Resort-heavy, cruise-adjacent",
+      "notes": "Home to large all-inclusives (e.g. Sandals) and closest to St. John's cruise port; less suited to an unbuilt/local vibe."
+    },
+    {
+      "name": "Barbuda (90-min ferry)",
+      "vibe": "Remote, unbuilt, pink-sand beaches",
+      "notes": "Sparsely developed sister island with 17-mile deserted pink-sand beach and Frigate Bird Sanctuary; doable as a long day trip or 1–2 night escape via Barbuda Express ferry."
+    }
+  ],
+  "pairings": [
+    "English Harbour base (5–6 nights) + Barbuda pink-sand escape (1–2 nights)",
+    "Antigua + Montserrat day trip/overnight (volcano & Azores-like green hills via short flight/ferry)"
+  ],
+  "costs": {
+    "hotel_nightly": "£110–£190 (USD $140–$240) mid-range boutique/guesthouses in shoulder/low; £180–£340+ (USD $225–$430+) peak",
+    "eating_out": "USD $12–$22 casual local spots/beach bars; USD $40–$75+ per person at English Harbour sit-down restaurants",
+    "daily_budget": "£150–£240 (USD $190–$300) per person mid-range",
+    "flights_from_london": "Virgin Atlantic nonstop LHR–ANU from ~£508 return (Feb–Apr 2027 deals seen)",
+    "vs_zanzibar": "More expensive than Zanzibar for hotels, dining, and taxis, though competitive nonstop Virgin Atlantic fares help offset the total trip cost."
+  },
+  "alcohol_wine": {
+    "availability": "Widely available everywhere with no religious restrictions",
+    "beer_price": "USD $3–$5 for local Wadadli beer at local bars; USD $6+ at resorts",
+    "wine_price": "Imported and expensive; restaurant bottles typically USD $40–$70+",
+    "good_cheap_wine": "no",
+    "notes": "Wadadli beer and English Harbour Rum are good and reasonably priced; wine is heavily marked up due to import duties."
+  },
+  "flights_status": {
+    "virgin_skyteam": "direct_virgin",
+    "airlines": "Virgin Atlantic (nonstop LHR–ANU 3–4x/week), British Airways (nonstop LGW–ANU)",
+    "gold_benefits": "Full Virgin Atlantic Flying Club Gold benefits on LHR–ANU: LHR Clubhouse, priority check-in/boarding, extra checked bag, Virgin Points & Tier Points (verify ANU return lounge access)",
+    "flight_stops": "direct",
+    "travel_time_from_london": "~9h 05m nonstop",
+    "onward_transfer": "30–35 min taxi from V.C. Bird International Airport (ANU) to English Harbour; 15–20 min to Dickenson Bay",
+    "routing_from_london": "Nonstop LHR → ANU on Virgin Atlantic",
+    "visa_entry": "Visa-free for UK citizens (valid passport and return/onward ticket)"
+  },
+  "ocean_activities": {
+    "snorkelling_quality": "good",
+    "snorkelling_notes": "Cades Reef (2-mile barrier reef on south-west coast), Galleon Beach (sea turtles right off shore near English Harbour), and Stingray City Antigua.",
+    "other_attractions": "Nelson's Dockyard UNESCO site, Shirley Heights Lookout & Sunday sunset party, Signal Hill / Fig Tree Drive walks, Devil's Bridge, Barbuda Express ferry to pink-sand beaches & Frigate Bird Sanctuary."
+  },
+  "food_dining": {
+    "local_restaurant_scene": "strong",
+    "notes": "Very good independent restaurant and bar scene around English Harbour and Falmouth Harbour (seafood, roti, beach grills, Italian/yachting-crowd bistros); less dependent on resort dining if based in the south."
+  },
+  "nut_allergy": {
+    "risk_level": "moderate",
+    "peanut_risk": "Low-to-moderate in main Antiguan dishes (fungi & pepperpot, ducana, grilled fish, roti), but peanuts appear in local snacks, peanut punch, and street-food cross-contamination.",
+    "tree_nut_risk": "Low-to-moderate: coconut is common; almonds, pine nuts, and hazelnuts appear in yachting-harbour Italian/European menus and resort desserts.",
+    "notes": "English-speaking island makes allergy communication easy, though no EU-style mandatory allergen labelling exists. Emergency care: Sir Lester Bird Medical Centre in St. John's (~30 min from English Harbour)."
+  },
+  "weather_seasons": {
+    "best_months": "December to April (dry, sunny, steady trade winds); May for lower prices",
+    "avoid_months": "August to October (peak hurricane season)",
+    "high_season": "Mid-December to April (plus Antigua Sailing Week late April)",
+    "low_shoulder_season": "May–June and November (shoulder); July–October (low/hurricane season)",
+    "weather_patterns": "Drier and sunnier than the volcanic Windward Islands (Grenada/St. Vincent), with warm 27–31°C temperatures year-round. Sits squarely in the Leeward Islands hurricane belt (Aug–Oct highest risk); sargassum can affect east-facing bays May–Oct.",
+    "festivals_religious": "Antigua Sailing Week (late Apr–early May, very busy/expensive in English Harbour), Antigua Carnival (late Jul–early Aug). Predominantly Christian; no Ramadan restrictions.",
+    "monthly_climate": [
+      { "month": 1, "high_c": 28, "low_c": 22, "rain_mm": 65, "rain_days": 11, "sea_c": 26, "season": "high", "note": "Dry, breezy peak winter sun" },
+      { "month": 2, "high_c": 28, "low_c": 22, "rain_mm": 50, "rain_days": 9, "sea_c": 26, "season": "high", "note": "Driest month; prime beach weather" },
+      { "month": 3, "high_c": 29, "low_c": 22, "rain_mm": 50, "rain_days": 8, "sea_c": 26, "season": "high", "note": "Sunny, low humidity" },
+      { "month": 4, "high_c": 29, "low_c": 23, "rain_mm": 65, "rain_days": 8, "sea_c": 27, "season": "high", "note": "Antigua Sailing Week late Apr (book early)" },
+      { "month": 5, "high_c": 30, "low_c": 24, "rain_mm": 95, "rain_days": 10, "sea_c": 28, "season": "shoulder", "note": "Good value shoulder; warm seas" },
+      { "month": 6, "high_c": 31, "low_c": 25, "rain_mm": 75, "rain_days": 10, "sea_c": 28, "season": "shoulder", "note": "Warm; early hurricane season" },
+      { "month": 7, "high_c": 31, "low_c": 25, "rain_mm": 90, "rain_days": 12, "sea_c": 28, "season": "low", "note": "Antigua Carnival late Jul; lower rates" },
+      { "month": 8, "high_c": 31, "low_c": 25, "rain_mm": 115, "rain_days": 13, "sea_c": 29, "season": "avoid", "note": "Peak hurricane risk begins" },
+      { "month": 9, "high_c": 31, "low_c": 25, "rain_mm": 140, "rain_days": 14, "sea_c": 29, "season": "avoid", "note": "Highest hurricane risk; warmest sea" },
+      { "month": 10, "high_c": 30, "low_c": 24, "rain_mm": 150, "rain_days": 14, "sea_c": 29, "season": "avoid", "note": "Wettest month; hurricane risk" },
+      { "month": 11, "high_c": 29, "low_c": 24, "rain_mm": 135, "rain_days": 14, "sea_c": 28, "season": "shoulder", "note": "Drying out late Nov" },
+      { "month": 12, "high_c": 29, "low_c": 23, "rain_mm": 90, "rain_days": 12, "sea_c": 27, "season": "high", "note": "Dry season returns; festive peak" }
+    ]
+  },
+  "safety_logistics": {
+    "safety_notes": "Generally safe for tourists, especially in English Harbour and west coast beaches; exercise standard precautions in St. John's after dark and avoid isolated beaches at night.",
+    "infrastructure": "Drive on the left; renting a car is the best way to explore beaches and avoid pricey taxis (temporary local driving permit required, ~USD $20)."
+  },
+  "gaps": [
+    "Confirm ANU return partner lounge access for Virgin Atlantic Gold",
+    "Verify current Barbuda Express ferry schedule and day-trip pricing for 2027"
+  ]
+}

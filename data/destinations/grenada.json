@@ -1,0 +1,100 @@
+{
+  "id": "grenada",
+  "name": "Grenada",
+  "country": "Grenada",
+  "region": "Caribbean",
+  "rank": 9,
+  "status": "good",
+  "summary": "Lush volcanic 'Spice Isle' combining rainforest waterfalls, nutmeg and chocolate estates, Grand Anse Beach, and an underwater sculpture park, with Virgin Atlantic flights from Heathrow via Barbados and noticeably lower mid-range hotel prices than Barbados or Antigua.",
+  "why_ranked": "Strong fit for the couple's beach + green walking/culture brief, with better mid-range hotel value than Barbados or Antigua, a relaxed local food scene, and Virgin Atlantic Gold routing. Ranked just behind St. Vincent & the Grenadines because the LHR–GND service is winter-seasonal via Barbados and good cheap wine is still limited.",
+  "sub_destinations": [
+    {
+      "name": "Grand Anse & L'Anse aux Epines",
+      "vibe": "Relaxed beach, walkable, mid-range",
+      "notes": "2-mile calm white-sand Grand Anse Beach with casual timber beach shacks, boutique hotels, and easy access to St. George's. L'Anse aux Epines is a quieter peninsula with independent guesthouses and waterfront dining."
+    },
+    {
+      "name": "St. George's & Interior (Grand Etang)",
+      "vibe": "Historic harbour, volcanic rainforest",
+      "notes": "Colourful hillside capital with spice market, forts, and quick access to Grand Etang National Park rainforest trails, Seven Sisters Falls, and chocolate/nutmeg estates."
+    },
+    {
+      "name": "Carriacou",
+      "vibe": "Unbuilt, slow-paced, Jambiani-like",
+      "notes": "90-minute Osprey ferry north of mainland Grenada. Quiet beaches, Sandy Island Marine Park snorkelling, and traditional boatbuilding culture."
+    }
+  ],
+  "pairings": [
+    "Grand Anse / L'Anse aux Epines (5 nights) + Carriacou quiet island stay (2–3 nights)",
+    "Grenada + St. Vincent & the Grenadines island-hop"
+  ],
+  "costs": {
+    "hotel_nightly": "£70–£120 (USD $90–$150) mid-range boutique/guesthouses in shoulder/low; £120–£210 (USD $150–$260) peak",
+    "eating_out": "USD $10–$20 local cookshops & Grand Anse beach shacks; USD $30–$55 per person at mid-range restaurants",
+    "daily_budget": "£130–£200 (USD $165–$250) per person mid-range",
+    "flights_from_london": "Not researched (Virgin Atlantic LHR–GND seasonal winter service via BGI; check 2027 fares)",
+    "vs_zanzibar": "Roughly comparable to Zanzibar in shoulder/low season for guesthouses and local food, and noticeably cheaper than Barbados or Antigua."
+  },
+  "alcohol_wine": {
+    "availability": "Widely available everywhere with no religious restrictions",
+    "beer_price": "USD $2–$4 (EC$5.50–$10) for local Carib beer at beach bars and cookshops",
+    "wine_price": "Mid-range supermarket bottle ~EC$39 (USD $14); restaurant bottles typically USD $35–$55+",
+    "good_cheap_wine": "no",
+    "notes": "Carib beer and local rum (River Antoine, Clarke's Court) are very affordable; wine is imported and pricier than Europe, though supermarket bottles are slightly cheaper than Barbados."
+  },
+  "flights_status": {
+    "virgin_skyteam": "direct_virgin",
+    "airlines": "Virgin Atlantic (LHR–GND seasonal winter service 3x/week via Barbados touchdown, A330neo), British Airways (LGW–GND via St. Lucia)",
+    "gold_benefits": "Full Virgin Atlantic Flying Club Gold benefits on LHR–GND: LHR Clubhouse, priority check-in/boarding, extra checked bag, Virgin Points & Tier Points (verify GND return lounge access)",
+    "flight_stops": "1_stop",
+    "travel_time_from_london": "~10h 30m – 11h total (includes short stay-on-board touchdown in Barbados)",
+    "onward_transfer": "10–15 min taxi from Maurice Bishop International Airport (GND) to Grand Anse or L'Anse aux Epines",
+    "routing_from_london": "LHR → GND (same-plane Virgin Atlantic service via BGI)",
+    "visa_entry": "Visa-free for UK citizens (valid passport and return/onward ticket)"
+  },
+  "ocean_activities": {
+    "snorkelling_quality": "good",
+    "snorkelling_notes": "Molinere Bay Underwater Sculpture Park (world's first, shallow reef and sculptures accessible by boat/kayak), Flamingo Bay, and Sandy Island Marine Park off Carriacou.",
+    "other_attractions": "Grand Etang National Park crater lake & rainforest hikes, Seven Sisters & Concord Waterfalls, Belmont Estate & House of Chocolate (bean-to-bar), Gouyave Nutmeg Station, River Antoine Rum Distillery, St. George's Fort George."
+  },
+  "food_dining": {
+    "local_restaurant_scene": "strong",
+    "notes": "Great non-resort dining: oil down (national dish), roti shops, Grand Anse beach shacks (Umbrellas, Esther's), BB's Crabback in St. George's, and Dodgy Dock street-food nights."
+  },
+  "nut_allergy": {
+    "risk_level": "moderate",
+    "peanut_risk": "Low-to-moderate in savoury Grenadian dishes (oil down, grilled fish, roti, callaloo), but watch for peanut punch, local nut cakes/fudge, and cross-contamination in small fryers.",
+    "tree_nut_risk": "Moderate: nutmeg (a seed, not a tree nut, though cross-reactivity varies—confirm with allergist) and coconut are ubiquitous; local chocolate/cocoa products and desserts may contain almonds or cashews.",
+    "notes": "English-speaking staff make allergy discussions straightforward, though no EU-style mandatory allergen labelling exists. Emergency care: St. George's General Hospital (15–20 min from Grand Anse)."
+  },
+  "weather_seasons": {
+    "best_months": "January to May (dry season, sunny, steady trade winds)",
+    "avoid_months": "August to October (wet/hurricane season)",
+    "high_season": "Mid-December to April",
+    "low_shoulder_season": "May–June and November (shoulder); July–October (low/wet)",
+    "weather_patterns": "Warm year-round (28–31°C). Dry season Jan–May; wet season Jun–Nov. Located at the southern edge of the hurricane belt, though storms can still occur (Carriacou was hit by Hurricane Beryl in 2024).",
+    "festivals_religious": "Grenada Chocolate Fest (May), Spicemas / Carnival (early–mid Aug, very lively and busy), Independence Day (7 Feb). Predominantly Christian; no Ramadan restrictions.",
+    "monthly_climate": [
+      { "month": 1, "high_c": 29, "low_c": 23, "rain_mm": 80, "rain_days": 13, "sea_c": 27, "season": "high", "note": "Dry, sunny peak winter sun" },
+      { "month": 2, "high_c": 29, "low_c": 23, "rain_mm": 55, "rain_days": 10, "sea_c": 27, "season": "high", "note": "Driest month; Independence Day (7 Feb)" },
+      { "month": 3, "high_c": 30, "low_c": 23, "rain_mm": 50, "rain_days": 9, "sea_c": 27, "season": "high", "note": "Prime dry weather" },
+      { "month": 4, "high_c": 30, "low_c": 24, "rain_mm": 60, "rain_days": 9, "sea_c": 27, "season": "high", "note": "Warm, dry, calm seas" },
+      { "month": 5, "high_c": 30, "low_c": 25, "rain_mm": 100, "rain_days": 12, "sea_c": 28, "season": "shoulder", "note": "Good value; Grenada Chocolate Fest" },
+      { "month": 6, "high_c": 30, "low_c": 25, "rain_mm": 165, "rain_days": 17, "sea_c": 28, "season": "shoulder", "note": "Wet season begins; lush waterfalls" },
+      { "month": 7, "high_c": 30, "low_c": 25, "rain_mm": 195, "rain_days": 19, "sea_c": 28, "season": "low", "note": "Brief heavy showers; low hotel rates" },
+      { "month": 8, "high_c": 31, "low_c": 25, "rain_mm": 200, "rain_days": 19, "sea_c": 29, "season": "avoid", "note": "Spicemas Carnival (crowded); hurricane window" },
+      { "month": 9, "high_c": 31, "low_c": 25, "rain_mm": 185, "rain_days": 17, "sea_c": 29, "season": "avoid", "note": "Peak hurricane risk; warmest sea" },
+      { "month": 10, "high_c": 30, "low_c": 25, "rain_mm": 215, "rain_days": 18, "sea_c": 29, "season": "avoid", "note": "Wettest month; hurricane risk" },
+      { "month": 11, "high_c": 30, "low_c": 24, "rain_mm": 210, "rain_days": 18, "sea_c": 28, "season": "shoulder", "note": "Drying out late Nov" },
+      { "month": 12, "high_c": 29, "low_c": 24, "rain_mm": 130, "rain_days": 15, "sea_c": 28, "season": "high", "note": "Dry season returns; festive peak" }
+    ]
+  },
+  "safety_logistics": {
+    "safety_notes": "Considered one of the safer Caribbean islands with low violent crime against tourists; exercise standard precautions against petty theft and on dark beaches at night.",
+    "infrastructure": "Drive on the left; winding hilly roads. Cheap, frequent local minibuses (EC$3) and easy taxis around Grand Anse and St. George's."
+  },
+  "gaps": [
+    "Verify 2027 Virgin Atlantic LHR–GND seasonal operating dates and return cash/points fares",
+    "Confirm GND return partner lounge access for Virgin Atlantic Gold"
+  ]
+}

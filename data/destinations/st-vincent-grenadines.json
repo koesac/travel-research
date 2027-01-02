@@ -1,0 +1,105 @@
+{
+  "id": "st-vincent-grenadines",
+  "name": "St. Vincent & the Grenadines",
+  "country": "Saint Vincent and the Grenadines",
+  "region": "Caribbean",
+  "rank": 8,
+  "status": "good",
+  "summary": "Arguably the strongest Caribbean match for an Azores + Jambiani vibe: volcanic hiking and black-sand beaches on St. Vincent paired with laid-back, unbuilt Bequia and world-class Tobago Cays snorkelling, served by Virgin Atlantic from Heathrow via a brief Barbados touchdown.",
+  "why_ranked": "Combines direct-plane Virgin Atlantic Gold routing from London (no plane change during the 1h Barbados touchdown), genuine volcano/rainforest walking on St. Vincent, a relaxed local-dining island base on Bequia, and elite turtle/reef snorkelling in the Tobago Cays. Held back from top_pick by expensive imported wine, peak-season hotel rates, and ferry/hop logistics.",
+  "sub_destinations": [
+    {
+      "name": "Bequia (Port Elizabeth, Belmont Walkway, Lower Bay)",
+      "vibe": "Laid-back, unbuilt, local-dining, Jambiani-like",
+      "notes": "1-hour ferry from St. Vincent. No mega-resorts; walkable harbourfront along Belmont Walkway with independent restaurants, beach bars, and calm swimming at Princess Margaret and Lower Bay beaches."
+    },
+    {
+      "name": "St. Vincent Mainland (Leeward Coast, Wallilabou, La Soufrière)",
+      "vibe": "Volcanic, lush, rugged, Azores-like",
+      "notes": "Dramatic green interior, La Soufrière volcano hike, Dark View Falls, and quiet black-sand beaches (Wallilabou Bay, Mount Wynne). Best for 2–3 nights of nature and hiking rather than classic white-sand lounging."
+    },
+    {
+      "name": "Tobago Cays & Mayreau",
+      "vibe": "Remote, marine-park paradise, sailing",
+      "notes": "Uninhabited horseshoe reef marine park famous for swimming with green sea turtles and rays, paired with tiny Mayreau (Saltwhistle Bay). Visited as a day sail from Bequia or short stay."
+    },
+    {
+      "name": "Mustique & Canouan",
+      "vibe": "Ultra-luxury, private-island",
+      "notes": "Billionaire villa/resort enclaves; skip for budget and independent-travel reasons."
+    }
+  ],
+  "pairings": [
+    "St. Vincent mainland hiking & black-sand coast (2–3 nights) + Bequia beach & local-dining base (5–6 nights) with Tobago Cays day sail",
+    "Eastern Caribbean island-hop combining St. Vincent & the Grenadines with Grenada via regional ferry/flight"
+  ],
+  "costs": {
+    "hotel_nightly": "£80–£150 (USD $100–$190) mid-range guesthouses/boutique hotels in St. Vincent & Bequia shoulder/low; £160–£280+ (USD $200–$350+) peak",
+    "eating_out": "USD $10–$20 casual local spots/beach bars; USD $30–$60 per person at waterfront restaurants in Bequia",
+    "daily_budget": "£130–£210 (USD $165–$265) per person mid-range",
+    "flights_from_london": "Virgin Atlantic LHR–SVD from ~£656 return in shoulder/low season (Apr–May, Sep 2027); higher in winter peak",
+    "vs_zanzibar": "Roughly comparable to Zanzibar if staying in Bequia/St. Vincent guesthouses in shoulder season, but pricier in Dec–Apr peak and for imported groceries/wine."
+  },
+  "alcohol_wine": {
+    "availability": "Widely available everywhere with no religious restrictions",
+    "beer_price": "USD $2.50–$4 for local Hairoun beer; USD $3–$5 for rum punch at beach bars",
+    "wine_price": "Imported and expensive; restaurant bottles typically USD $35–$65+",
+    "good_cheap_wine": "no",
+    "notes": "Local Hairoun beer and Sunset Strong Rum are cheap and ubiquitous, but good cheap wine is unavailable due to import duties."
+  },
+  "flights_status": {
+    "virgin_skyteam": "direct_virgin",
+    "airlines": "Virgin Atlantic (LHR–SVD 3x/week via 1h stay-on-board touchdown in Barbados; operates until at least Oct 2027)",
+    "gold_benefits": "Full Virgin Atlantic Flying Club Gold benefits on LHR–SVD: LHR Clubhouse, priority check-in/boarding, extra checked bag, Virgin Points & Tier Points (verify SVD return lounge access)",
+    "flight_stops": "1_stop",
+    "travel_time_from_london": "~11h total (includes 1h stay-on-board touchdown in Barbados)",
+    "onward_transfer": "20–30 min taxi from Argyle International Airport (SVD) to Kingstown ferry terminal + 1h ferry to Bequia",
+    "routing_from_london": "LHR → SVD (same-plane Virgin Atlantic service via BGI)",
+    "visa_entry": "Visa-free for UK citizens (valid passport and return/onward ticket)"
+  },
+  "ocean_activities": {
+    "snorkelling_quality": "excellent",
+    "snorkelling_notes": "Tobago Cays Marine Park offers some of the best turtle and coral reef snorkelling in the Caribbean. Good shore snorkelling also at Wallilabou Bay (St. Vincent) and Lower Bay / Friendship Bay (Bequia).",
+    "other_attractions": "La Soufrière volcano hike, Dark View Falls, Vermont Nature Trail, Botanical Gardens (oldest in Western Hemisphere), Belmont Walkway & Old Hegg Turtle Sanctuary on Bequia, day-sailing the Grenadines."
+  },
+  "food_dining": {
+    "local_restaurant_scene": "moderate",
+    "notes": "Strong independent, non-resort dining on Bequia (Belmont Walkway spots like Fig Tree, Laura's, Mac's Pizzeria, Keegan's) and local cookshops on St. Vincent; smaller overall range than Barbados."
+  },
+  "nut_allergy": {
+    "risk_level": "moderate",
+    "peanut_risk": "Low-to-moderate in main Vincentian dishes (grilled fish, roti, callaloo, breadfruit, rice & peas), but peanuts appear in local peanut punch, sugar cakes/brittle, and some street snacks.",
+    "tree_nut_risk": "Low-to-moderate: coconut is widely used; cashews and almonds appear in some bakery items and resort desserts.",
+    "notes": "English-speaking locals make allergy communication straightforward, though no EU-style mandatory allergen labelling exists. Emergency care: Milton Cato Memorial Hospital in Kingstown (St. Vincent); Bequia has a small clinic so severe emergencies require boat/air transfer to St. Vincent."
+  },
+  "weather_seasons": {
+    "best_months": "December to April (dry, sunny, steady trade winds); May for lower prices",
+    "avoid_months": "August to October (peak hurricane/wet season)",
+    "high_season": "Mid-December to mid-April",
+    "low_shoulder_season": "May–June and November (shoulder); July–October (low/wet)",
+    "weather_patterns": "Warm year-round (28–31°C). Dry season Dec–Apr; wet/hurricane season Jun–Nov (south of the main belt historically, though Hurricane Beryl in 2024 hit the southern Grenadines hard—most of Bequia and St. Vincent are operating normally).",
+    "festivals_religious": "Bequia Easter Regatta (Easter), Vincy Mas / Carnival (late Jun–early Jul), Nine Mornings Festival (Dec). Predominantly Christian; no Ramadan restrictions.",
+    "monthly_climate": [
+      { "month": 1, "high_c": 29, "low_c": 23, "rain_mm": 90, "rain_days": 14, "sea_c": 27, "season": "high", "note": "Dry, breezy peak season" },
+      { "month": 2, "high_c": 29, "low_c": 23, "rain_mm": 65, "rain_days": 11, "sea_c": 27, "season": "high", "note": "Driest month; ideal sailing" },
+      { "month": 3, "high_c": 29, "low_c": 23, "rain_mm": 65, "rain_days": 10, "sea_c": 27, "season": "high", "note": "Prime dry weather" },
+      { "month": 4, "high_c": 30, "low_c": 24, "rain_mm": 75, "rain_days": 10, "sea_c": 27, "season": "high", "note": "Bequia Easter Regatta" },
+      { "month": 5, "high_c": 30, "low_c": 25, "rain_mm": 115, "rain_days": 13, "sea_c": 28, "season": "shoulder", "note": "Good value shoulder; showers increase" },
+      { "month": 6, "high_c": 30, "low_c": 25, "rain_mm": 180, "rain_days": 17, "sea_c": 28, "season": "shoulder", "note": "Wet season begins; Vincy Mas late Jun" },
+      { "month": 7, "high_c": 30, "low_c": 25, "rain_mm": 210, "rain_days": 19, "sea_c": 28, "season": "low", "note": "Vincy Mas Carnival; tropical showers" },
+      { "month": 8, "high_c": 31, "low_c": 25, "rain_mm": 215, "rain_days": 19, "sea_c": 29, "season": "avoid", "note": "Peak hurricane/wet window" },
+      { "month": 9, "high_c": 31, "low_c": 25, "rain_mm": 210, "rain_days": 17, "sea_c": 29, "season": "avoid", "note": "Peak hurricane risk; warmest sea" },
+      { "month": 10, "high_c": 30, "low_c": 25, "rain_mm": 230, "rain_days": 19, "sea_c": 29, "season": "avoid", "note": "Wettest month; hurricane risk" },
+      { "month": 11, "high_c": 30, "low_c": 24, "rain_mm": 215, "rain_days": 18, "sea_c": 28, "season": "shoulder", "note": "Rains easing late Nov" },
+      { "month": 12, "high_c": 29, "low_c": 24, "rain_mm": 135, "rain_days": 16, "sea_c": 28, "season": "high", "note": "Dry season returns; Nine Mornings" }
+    ]
+  },
+  "safety_logistics": {
+    "safety_notes": "Generally safe and welcoming, especially on Bequia; exercise normal precautions in Kingstown at night and against petty theft.",
+    "infrastructure": "Drive on the left; winding mountainous roads on St. Vincent. Reliable ferries between Kingstown and Bequia (1h). Note medical transfer time from outer Grenadines."
+  },
+  "gaps": [
+    "Verify current 2027 FCDO advisory wording and SVD return partner lounge access for Virgin Atlantic Gold",
+    "Confirm post-Beryl recovery status of southern Grenadines (Union Island / Mayreau) if planning to stay overnight there"
+  ]
+}
