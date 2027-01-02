@@ -5,205 +5,103 @@
   "region": "North Atlantic",
   "rank": 2,
   "status": "top_pick",
-  "summary": "Lush volcanic peaks, levada walks, natural lava pools, cheap Portuguese wine, and warmer/sunnier weather than the Azores.",
-  "why_ranked": "Direct 3h45 flight from London, very affordable local dining and supermarket wine (€1.60–€10), great walking, and manageable EU allergen standards.",
+  "last_updated": "2027-01-02",
+  "summary": "Active shortlist for a relaxed seven-day trip in late May or early June 2027: one Funchal base, gardens, easy walks, volcanic pools and time to unwind. Target hotel budget: £100–150 per room per night for two.",
+  "why_ranked": "Strong match for the green volcanic scenery enjoyed on São Miguel, independent exploring and local dining. Hotel brief comes from The Loop in Jambiani: smaller scale, attractive pool/views, good facilities and strong reviews. No hotel or dates booked; early-June prices remain unverified.",
   "sub_destinations": [
-    {
-      "name": "Funchal",
-      "vibe": "Historic city + food/wine",
-      "notes": "Widest restaurant choice, Blandy's Wine Lodge, markets; pricier on the waterfront."
-    },
-    {
-      "name": "Porto Moniz / North Coast",
-      "vibe": "Wild + lava pools",
-      "notes": "Natural volcanic swimming pools, dramatic cliffs, quieter villages."
-    },
-    {
-      "name": "Porto Santo (nearby island)",
-      "vibe": "Beach",
-      "notes": "Not researched in detail yet — known for long sandy beach."
-    }
+    {"name":"Funchal — preferred single base","vibe":"Historic city, restaurants, gardens and pool afternoons","notes":"Central accommodation makes evenings out easy. Prefer a pool and pleasant terrace over extra resort facilities. Hotel Madeira is the central budget-shortlist option; Lido is an alternative for pool facilities and promenade access."},
+    {"name":"Hotel Madeira — budget shortlist","vibe":"Central, simpler three-star hotel with rooftop pool/bar","notes":"First check for a walkable Funchal base. Rooftop city/mountain views; balcony requires the relevant room category. Places snapshot on 2 Jan 2027: 4.3/5, about 640 reviews. A winter £80 example is not evidence of June availability: the hotel says March–October rates are higher. Candidate for £100–150 budget, NOT a verified June quote. Official: https://www.hotelmadeira.com/hotel-madeira/ ; pool facilities: https://www.hotelmadeira.com/hotel-madeira/facilities/"},
+    {"name":"Quinta da Penha de França / Penha de França Mar — budget shortlist","vibe":"Traditional gardens plus oceanfront pool setting","notes":"Two pools and sea access; garden and seafront sections offer different experiences. Compare garden/partial-sea-view rooms against sea-view balcony rooms in the Mar section. Around 108 rooms overall, so not an intimate boutique property. Places snapshot: 4.3/5, about 920 reviews; room condition and breakfast feedback mixed. General KAYAK averages around €122–132 are not June quotes. Candidate for £100–150 budget subject to dates/category. Official: http://www.penhafrancahotels.com/ ; indicative pricing: https://www.kayak.ie/Funchal-Hotels-Hotel-Quinta-da-Penha-de-Franca.310753.ksp"},
+    {"name":"Allegro Madeira — budget shortlist","vibe":"Modern adults-only hotel in Lido","notes":"Outdoor ground-level pool, panoramic rooftop BAR (not rooftop pool), spa and fitness facilities; around 124 rooms, so less boutique. Promenade about five minutes away; nearby restaurants and bus links. Places snapshot: 4.5/5, about 1,420 reviews. Official headline from £90 and a £120 booking-site example are not June quotes. Candidate for £100–150 budget, subject to availability. Official: https://www.barcelo.com/en-gb/allegro-madeira/"},
+    {"name":"Castanheiro / Quinta da Casa Branca — over-budget reference options","vibe":"Original boutique shortlist, not current budget recommendations","notes":"Castanheiro: 81 rooms, central historic buildings, rooftop pool and views. Casa Branca: 49 rooms, botanical gardens and heated pools, outside the historic centre. Earlier £200–280 / £280–380 estimates were broad planning allowances, NOT checked June 2027 rates. Retain as references only unless a date-specific offer fits £150. https://www.castanheiroboutiquehotel.com/ ; https://www.quintacasabranca.com/"},
+    {"name":"Porto Moniz / Seixal / Fanal","vibe":"Volcanic pools, black sand and laurel forest","notes":"One fuller north-west outing. Fanal forest, lunch/swim at managed Porto Moniz pools if open and conditions permit, then optional Seixal stop. Follow closures and lifeguards; rough sea means sightseeing rather than swimming."},
+    {"name":"Ribeiro Frio / Balcões / mountain viewpoints","vibe":"Accessible green walking and mountain scenery","notes":"Use the clearest mountain-weather day. Balcões PR11 is officially easy, 3 km return, about 1.5 hours. Pico do Arieiro viewpoint is optional; the full ridge hike is not part of this relaxed plan. Official trail status and reservations must be checked before travel."},
+    {"name":"Câmara de Lobos / Ponta do Sol / Calheta","vibe":"Harbour strolls, coastal lunch and swimming","notes":"Easy south-coast outing: pick two rather than rush all three. Ponta do Sol or Calheta could be quieter alternative bases, but Funchal remains preferred for this week."},
+    {"name":"Porto Santo (nearby island)","vibe":"Beach","notes":"Retain for future research; omit from this seven-day plan to avoid losing relaxation time. Ferry schedule and detailed beach logistics not researched."}
   ],
   "pairings": [
-    "Funchal city + levada/ridge hiking + Porto Santo beach hop",
-    "Lisbon stopover + Madeira"
+    "Day 1 — Arrive, settle into Funchal, waterfront/Old Town stroll and local dinner. No cross-island sightseeing.",
+    "Day 2 — Monte Palace gardens in the morning; pool afternoon or optional Funchal wine tasting. Check cable-car operation before relying on it.",
+    "Day 3 — Mountain scenery and Balcões easy walk; slow lunch. Optional Pico do Arieiro viewpoint only if conditions suit. Move this day to the best forecast.",
+    "Day 4 — Protected relaxation day: breakfast, pool and long lunch. Optional whale/dolphin boat trip, subject to conditions; sightings not guaranteed.",
+    "Day 5 — Fuller north-west outing: Fanal, Porto Moniz managed pools if safe/open, optional Seixal. Avoid adding numerous extra viewpoints.",
+    "Day 6 — Gentle south coast: choose two of Câmara de Lobos, Ponta do Sol and Calheta; keep several hours for lunch or swimming. Optional replacement: Ponta de São Lourenço walk and Machico, not an additional activity day.",
+    "Day 7 — Local breakfast, waterfront or pool, then departure. Arrival/departure flight times may change the available time.",
+    "Keep one hotel throughout. Consider car hire for the three exploring days, or two focused organised outings if not driving. Group rental days only if the forecast permits.",
+    "Lisbon stopover + Madeira remains a possible future alternative, not part of the current seven-day plan."
   ],
   "costs": {
-    "hotel_nightly": "Not researched (economy 7-day all-in estimate ~£2,000–2,500 solo in one guide)",
-    "eating_out": "Menu do dia lunch €10–16; dinner with drinks €20–35 pp; daily food ~€30–45 pp",
-    "daily_budget": "€30–70 pp for food & drinks",
-    "flights_from_london": "Direct flights from London (~3h45) or via Lisbon (1.5h)",
-    "vs_zanzibar": "Cheaper flights and dining"
+    "hotel_nightly": "Target £100–150 per ROOM for two (£700–1,050 for seven nights). Shortlist: Hotel Madeira, Quinta da Penha de França/Mar, Allegro Madeira. June 2027 rates NOT verified; no claim that any hotel is available within budget.",
+    "eating_out": "Existing indicative research: menu do dia lunch €10–16; dinner with drinks €20–35 pp; daily food ~€30–45 pp. Not rechecked for this update.",
+    "daily_budget": "Accommodation target £100–150 per couple, plus food, transport and activities. Existing €30–70 pp food/drink allowance not rechecked; full trip total still unpriced.",
+    "flights_from_london": "Direct London flights exist; target-date fares and schedules not researched. Via-Lisbon alternative also unpriced.",
+    "vs_zanzibar": "Goal: lower overall cost than the Zanzibar trip; confirm with a full flight/hotel/car/activities quote rather than assuming savings."
   },
   "alcohol_wine": {
     "availability": "Widely available everywhere",
     "beer_price": "€1.50–3 (local Coral lager); €1–1.50 in supermarkets",
     "wine_price": "Supermarket wine from €1.60 (decent €5–10); restaurant house wine €4–7/glass, bottles ~€16–20",
     "good_cheap_wine": "yes",
-    "notes": "Poncha (€3.50–6) and Madeira fortified wine tastings at Blandy's (€15 standard)."
+    "notes": "Poncha (€3.50–6) and Madeira fortified wine tastings at Blandy's (€15 standard). Existing price research retained, not rechecked in this update. Schedule tasting on a non-driving day."
   },
   "flights_status": {
     "virgin_skyteam": "none",
     "airlines": "BA, easyJet, Jet2, TAP",
-    "gold_benefits": "No Virgin/SkyTeam coverage",
+    "gold_benefits": "No Virgin/SkyTeam benefits on the listed direct/non-SkyTeam routings; target-date routing not rechecked.",
     "flight_stops": "direct",
-    "travel_time_from_london": "~3h45 direct",
-    "onward_transfer": "Short road transfer from FNC (optional ferry to Porto Santo)",
-    "routing_from_london": "Direct from London airports to Funchal (FNC)",
-    "visa_entry": "Visa-free for UK passports (Schengen 90/180 days)"
+    "travel_time_from_london": "~3h45 direct (existing estimate; schedule not rechecked)",
+    "onward_transfer": "Road transfer from FNC to Funchal; hotel-specific time/cost not researched",
+    "routing_from_london": "Direct London to Funchal (FNC); target airport and dates undecided",
+    "visa_entry": "Existing research: visa-free for UK passports under Schengen 90/180 rules; current entry requirements need checking before booking."
   },
   "ocean_activities": {
     "snorkelling_quality": "limited",
-    "snorkelling_notes": "Rocky volcanic coast with lava pools (Porto Moniz) rather than tropical coral reefs.",
-    "other_attractions": "Pico do Arieiro to Pico Ruivo ridge hike, levada walks, laurel forests, whale watching, wine lodges."
+    "snorkelling_notes": "Rocky volcanic coast with lava pools rather than tropical coral reefs. Swimming depends on local sea conditions and pool operation.",
+    "other_attractions": "Monte gardens, Funchal Old Town, wine tasting, Balcões easy walk, Fanal, volcanic pools and optional whale watching. Full ridge hike intentionally omitted from the relaxed week."
   },
   "food_dining": {
     "local_restaurant_scene": "strong",
-    "notes": "Excellent local tascas, espetada, bolo do caco, and Pingo Doce supermarket buffets."
+    "notes": "Prioritise independent local dining and accommodation with easy restaurant access. Existing examples include tascas, espetada and bolo do caco; no specific restaurant allergy procedures verified."
   },
   "nut_allergy": {
     "risk_level": "moderate",
-    "peanut_risk": "Low — peanuts rarely structural in Portuguese cooking.",
-    "tree_nut_risk": "Moderate — almonds in traditional sweets/bakeries; check sauces/pesto.",
-    "notes": "EU 14-allergen rules; tourist-corridor restaurants in Madeira generally handle allergies well in English. Carry Portuguese card. Emergency: 112; Madeira health line: 800 24 24 20."
+    "peanut_risk": "Peanut ingredients, oils, garnishes and cross-contact must be checked separately at every venue; no hotel kitchen assessed.",
+    "tree_nut_risk": "Almonds and other tree nuts may occur in sweets, pastries, sauces and breakfast buffets; cross-contact procedures require direct confirmation.",
+    "notes": "Severe peanut AND tree-nut allergy. Do not equate EU allergen information requirements or English-speaking service with safety. Carry a Portuguese allergy card and prescribed emergency medication; contact shortlisted hotels about both allergens before booking. Emergency number: 112. Hospital access and venue-specific procedures remain research gaps."
   },
   "weather_seasons": {
-    "best_months": "Year-round mild; spring & autumn ideal for hiking",
-    "avoid_months": "None strictly (winter has more rain on north coast)",
-    "high_season": "Summer + Christmas/New Year",
-    "low_shoulder_season": "April–June, September–November",
-    "weather_patterns": "Subtropical microclimates; south coast (Funchal) sunnier than north.",
-    "festivals_religious": "Not researched (check Madeira Flower Festival in spring & Wine Festival in Sept)",
+    "best_months": "Current target: late May or early June 2027; mild/warm sightseeing and pool time, not guaranteed hot beach weather.",
+    "avoid_months": "None strictly; winter is wetter. Mountain and sea conditions can disrupt activities at any time.",
+    "high_season": "Summer + Christmas/New Year; festival weekends can affect availability.",
+    "low_shoulder_season": "Existing classification: April–June and September–November; actual hotel prices depend on dates and events.",
+    "weather_patterns": "Strong microclimates: mountain weather can differ sharply from Funchal. Keep outdoor days interchangeable. Monthly values below are retained from earlier research, not newly verified climate normals.",
+    "festivals_religious": "Earlier discussion identified Flower Festival through 30 May 2027 (main parades 2 and 16 May), Atlantic Festival 4–27 June and fireworks 5/12/19/26 June. Treat these as provisional until rechecked against the official calendar before choosing dates: https://visitmadeira.com/en/whats-on/",
     "monthly_climate": [
-      {
-        "month": 1,
-        "high_c": 20,
-        "low_c": 14,
-        "rain_mm": 67,
-        "rain_days": 6,
-        "sea_c": 19,
-        "season": "low",
-        "note": "Mild Funchal; peaks can be cold"
-      },
-      {
-        "month": 2,
-        "high_c": 20,
-        "low_c": 14,
-        "rain_mm": 72,
-        "rain_days": 6,
-        "sea_c": 18,
-        "season": "low",
-        "note": "Coolest sea (18°C)"
-      },
-      {
-        "month": 3,
-        "high_c": 21,
-        "low_c": 14,
-        "rain_mm": 62,
-        "rain_days": 6,
-        "sea_c": 18,
-        "season": "low",
-        "note": "Good winter-escape hiking"
-      },
-      {
-        "month": 4,
-        "high_c": 21,
-        "low_c": 15,
-        "rain_mm": 45,
-        "rain_days": 5,
-        "sea_c": 18,
-        "season": "shoulder",
-        "note": "Spring blooms; drier"
-      },
-      {
-        "month": 5,
-        "high_c": 22,
-        "low_c": 16,
-        "rain_mm": 27,
-        "rain_days": 3,
-        "sea_c": 19,
-        "season": "shoulder",
-        "note": "Excellent hiking; manageable crowds"
-      },
-      {
-        "month": 6,
-        "high_c": 24,
-        "low_c": 18,
-        "rain_mm": 8,
-        "rain_days": 1,
-        "sea_c": 21,
-        "season": "shoulder",
-        "note": "Very dry; sea warming"
-      },
-      {
-        "month": 7,
-        "high_c": 25,
-        "low_c": 20,
-        "rain_mm": 2,
-        "rain_days": 1,
-        "sea_c": 22,
-        "season": "high",
-        "note": "Peak summer; almost zero rain"
-      },
-      {
-        "month": 8,
-        "high_c": 27,
-        "low_c": 21,
-        "rain_mm": 1,
-        "rain_days": 1,
-        "sea_c": 23,
-        "season": "high",
-        "note": "Hottest & driest month"
-      },
-      {
-        "month": 9,
-        "high_c": 27,
-        "low_c": 20,
-        "rain_mm": 23,
-        "rain_days": 3,
-        "sea_c": 24,
-        "season": "shoulder",
-        "note": "Local favourite; warmest sea (24°C)"
-      },
-      {
-        "month": 10,
-        "high_c": 25,
-        "low_c": 19,
-        "rain_mm": 91,
-        "rain_days": 7,
-        "sea_c": 23,
-        "season": "shoulder",
-        "note": "Warm sea; rain returns mid-month"
-      },
-      {
-        "month": 11,
-        "high_c": 23,
-        "low_c": 17,
-        "rain_mm": 80,
-        "rain_days": 7,
-        "sea_c": 21,
-        "season": "low",
-        "note": "Mild but wetter"
-      },
-      {
-        "month": 12,
-        "high_c": 21,
-        "low_c": 16,
-        "rain_mm": 95,
-        "rain_days": 9,
-        "sea_c": 20,
-        "season": "high",
-        "note": "Wettest month; NYE peak pricing"
-      }
+      {"month":1,"high_c":20,"low_c":14,"rain_mm":67,"rain_days":6,"sea_c":19,"season":"low","note":"Mild Funchal; peaks can be cold"},
+      {"month":2,"high_c":20,"low_c":14,"rain_mm":72,"rain_days":6,"sea_c":18,"season":"low","note":"Coolest sea (18°C)"},
+      {"month":3,"high_c":21,"low_c":14,"rain_mm":62,"rain_days":6,"sea_c":18,"season":"low","note":"Good winter-escape hiking"},
+      {"month":4,"high_c":21,"low_c":15,"rain_mm":45,"rain_days":5,"sea_c":18,"season":"shoulder","note":"Spring blooms; drier"},
+      {"month":5,"high_c":22,"low_c":16,"rain_mm":27,"rain_days":3,"sea_c":19,"season":"shoulder","note":"Target month; check exact Flower Festival dates"},
+      {"month":6,"high_c":24,"low_c":18,"rain_mm":8,"rain_days":1,"sea_c":21,"season":"shoulder","note":"Target month; Atlantic Festival weekends may affect rates"},
+      {"month":7,"high_c":25,"low_c":20,"rain_mm":2,"rain_days":1,"sea_c":22,"season":"high","note":"Peak summer; almost zero rain"},
+      {"month":8,"high_c":27,"low_c":21,"rain_mm":1,"rain_days":1,"sea_c":23,"season":"high","note":"Hottest & driest month"},
+      {"month":9,"high_c":27,"low_c":20,"rain_mm":23,"rain_days":3,"sea_c":24,"season":"shoulder","note":"Local favourite; warmest sea (24°C)"},
+      {"month":10,"high_c":25,"low_c":19,"rain_mm":91,"rain_days":7,"sea_c":23,"season":"shoulder","note":"Warm sea; rain returns mid-month"},
+      {"month":11,"high_c":23,"low_c":17,"rain_mm":80,"rain_days":7,"sea_c":21,"season":"low","note":"Mild but wetter"},
+      {"month":12,"high_c":21,"low_c":16,"rain_mm":95,"rain_days":9,"sea_c":20,"season":"high","note":"Wettest month; NYE peak pricing"}
     ]
   },
   "safety_logistics": {
-    "safety_notes": "Very safe, modern European infrastructure.",
-    "infrastructure": "Good roads (steep/tunnels); easy car hire."
+    "safety_notes": "Check official trail status, mountain forecasts and sea/pool closures shortly before activities. Never use a closed trail or swim against local guidance. PR trail booking and 2027 fees must be confirmed before travel: https://visitmadeira.com/en/what-to-do/nature-seekers/activities/hiking/",
+    "infrastructure": "Roads can be steep and tunnel-heavy. Consider a car for three exploring days, or focused tours from Funchal. Compare parking charges before renting for the full week. Balcões route reference: https://visitmadeira.com/en/what-to-do/nature-seekers/activities/hiking/pr-11-vereda-dos-balcoes/"
   },
   "gaps": [
-    "Boutique/mid-range hotel nightly prices",
-    "Porto Santo beach details & ferry schedule",
-    "Direct London flight prices for target month"
+    "Choose exact late-May/early-June 2027 dates and confirm flight times",
+    "Obtain live seven-night hotel quotes for two: £100–150 per room/night, breakfast, cancellation, taxes and balcony/view category compared like-for-like",
+    "Confirm severe peanut AND tree-nut allergy procedures directly with each shortlisted hotel; research emergency medical access",
+    "Recheck official 2027 festival dates, mountain/trail status, booking windows and hiking fees",
+    "Price London flights, airport transfers, three-day car hire/parking or focused tours, and optional boat trip",
+    "Porto Santo beach details and ferry schedule retained as future research, not needed for current relaxed week",
+    "Verify legacy climate normals, food/drink prices and current passport/entry requirements before booking"
   ]
 }
