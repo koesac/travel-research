@@ -1,0 +1,105 @@
+{
+  "id": "barbados",
+  "name": "Barbados",
+  "country": "Barbados",
+  "region": "Caribbean",
+  "rank": 10,
+  "status": "good",
+  "summary": "Direct Virgin Atlantic flight from London with full Gold benefits, English-speaking ease for nut allergies, strong local rum-shop and fish-fry dining, and a great mix of calm Caribbean beaches and rugged Azores-like East Coast walking—held back by higher hotel costs than Zanzibar and expensive imported wine.",
+  "why_ranked": "Scores very highly on flight convenience (direct Virgin Atlantic LHR–BGI with Gold perks), local food culture, safety/language ease for allergies, and coastal variety. Ranked below top picks because peak-season hotels are significantly pricier than Zanzibar and good cheap wine is unavailable due to import duties.",
+  "sub_destinations": [
+    {
+      "name": "South Coast (Worthing, Dover, Oistins, St. Lawrence Gap)",
+      "vibe": "Lively, walkable, mid-range, local dining",
+      "notes": "Best value base with independent guesthouses, rum shops, Worthing Square food trucks, and Oistins Friday Night Fish Fry. More wave action than the West Coast; sargassum can affect beaches May–Oct."
+    },
+    {
+      "name": "Speightstown (North-West Coast)",
+      "vibe": "Historic, low-key, authentic",
+      "notes": "Quieter, less resort-heavy alternative to Holetown with colonial architecture, local bakeries, calm Caribbean swimming, and a more grounded Bajan feel."
+    },
+    {
+      "name": "West Coast / Platinum Coast (Holetown, Paynes Bay)",
+      "vibe": "Upscale, calm water, resort-heavy",
+      "notes": "Calmest sea and best shore snorkelling (Folkestone Marine Park, Paynes Bay turtles), but dominated by luxury hotels and high restaurant/bar markups."
+    },
+    {
+      "name": "East Coast (Bathsheba, Cattlewash)",
+      "vibe": "Wild, rugged, unbuilt, Atlantic",
+      "notes": "Closest to an Azores-style landscape with dramatic cliffs, green hills, and coastal walks. Strong currents make it non-swimmable; ideal for 1–2 nights or day trips."
+    }
+  ],
+  "pairings": [
+    "South Coast or Speightstown beach base (5–6 nights) + East Coast / Bathsheba walking stay (2 nights)",
+    "Island-hop pairing with St. Lucia, Grenada, or St. Vincent & the Grenadines (short regional hop from BGI)"
+  ],
+  "costs": {
+    "hotel_nightly": "£120–£200 (USD $150–$250) mid-range shoulder/low; £175–£330+ (USD $220–$420) peak (+20% tax & service charge)",
+    "eating_out": "USD $5–$20 street/rum shops/Oistins; USD $40–$80+ per person at mid-range sit-down restaurants",
+    "daily_budget": "£145–£240 (USD $180–$300) per person mid-range",
+    "flights_from_london": "Not researched",
+    "vs_zanzibar": "More expensive than Zanzibar, particularly for beachfront hotels in Dec–Apr and imported groceries/wine; manageable only by staying in South Coast/Speightstown guesthouses in shoulder season and eating locally."
+  },
+  "alcohol_wine": {
+    "availability": "Widely available everywhere with no religious restrictions; vibrant rum-shop culture",
+    "beer_price": "USD $2 (BDS $4) for local Banks beer at rum shops; USD $6+ at West Coast hotels",
+    "wine_price": "High due to import duties and VAT; restaurant bottles typically USD $40–$70+",
+    "good_cheap_wine": "no",
+    "notes": "Local rum (Mount Gay, Foursquare) and Banks beer are cheap and excellent, but wine is imported and expensive compared to Europe."
+  },
+  "flights_status": {
+    "virgin_skyteam": "direct_virgin",
+    "airlines": "Virgin Atlantic (direct LHR–BGI), British Airways (direct LHR–BGI), TUI (seasonal direct)",
+    "gold_benefits": "Full Virgin Atlantic Flying Club Gold benefits on LHR–BGI: LHR Clubhouse, priority check-in/boarding, extra checked bag, Virgin Points & Tier Points (verify BGI return lounge access)",
+    "flight_stops": "direct",
+    "travel_time_from_london": "8h 30m – 9h 10m direct",
+    "onward_transfer": "15–25 min taxi to South Coast; 40–60 min to West Coast/Speightstown or East Coast",
+    "routing_from_london": "Direct LHR–BGI on Virgin Atlantic",
+    "visa_entry": "Visa-free for UK citizens (passport valid for stay, onward/return ticket, online immigration/customs form prior to arrival; departure tax usually included in ticket)"
+  },
+  "ocean_activities": {
+    "snorkelling_quality": "good",
+    "snorkelling_notes": "Carlisle Bay Marine Park (6 shallow shipwrecks + sea turtles; catamaran trips USD $80–$110), Paynes Bay (free shore turtle swimming), and Folkestone Marine Park (inshore reef off Holetown). Avoid East Coast for swimming/snorkelling.",
+    "other_attractions": "East Coast coastal hiking (Bathsheba, Cattlewash, Hackleton's Cliff), Hunte's Gardens, Andromeda Botanic Gardens, Harrison's Cave, St. Nicholas Abbey, Bridgetown UNESCO Garrison, Mount Gay & Foursquare rum distilleries."
+  },
+  "food_dining": {
+    "local_restaurant_scene": "strong",
+    "notes": "Excellent non-hotel dining: Oistins Friday Night Fish Fry, neighbourhood rum shops, roti shops, fish cutters, Worthing Square Food Garden, and local cafes in Speightstown."
+  },
+  "nut_allergy": {
+    "risk_level": "moderate",
+    "peanut_risk": "Low-to-moderate in main Bajan dishes (grilled fish, cou-cou, macaroni pie, rice & peas, roti are typically peanut-free), but peanuts are common in local snacks (nut cakes/sugar cakes, peanut punch) and street/rum-shop fryers may have cross-contamination.",
+    "tree_nut_risk": "Low-to-moderate: coconut is widely used; almonds, cashews, and hazelnut spreads/liqueurs appear in desserts, bakeries, and resort cocktails.",
+    "notes": "English-speaking staff make allergy discussions much easier than in non-English destinations, but Barbados lacks EU-style mandatory allergen labelling. Emergency care: Queen Elizabeth Hospital (Bridgetown, dial 511) and Sandy Crest Medical Centre (West Coast)."
+  },
+  "weather_seasons": {
+    "best_months": "December to April (dry, sunny, steady trade winds); May–June for lower prices",
+    "avoid_months": "August to October (peak hurricane/wet season and sargassum risk)",
+    "high_season": "Mid-December to mid-April",
+    "low_shoulder_season": "May–June and November (shoulder); July–October (low/wet)",
+    "weather_patterns": "Warm year-round (28–31°C) with cooling NE trade winds. Dry season Dec–Apr; wet/hurricane season Jun–Nov (Barbados sits slightly east of the main hurricane track, though tropical storms occur). Sargassum seaweed can affect East and South coasts May–Oct.",
+    "festivals_religious": "Holetown Festival (Feb), Oistins Fish Festival (Easter), Crop Over (Jul–early Aug, Grand Kadooment Day first Monday of Aug), Barbados Food & Rum Festival (Oct/Nov), Independence Day (30 Nov). Predominantly Christian; no Ramadan restrictions.",
+    "monthly_climate": [
+      { "month": 1, "high_c": 28, "low_c": 23, "rain_mm": 63, "rain_days": 13, "sea_c": 27, "season": "high", "note": "Peak prices; breezy trade winds" },
+      { "month": 2, "high_c": 29, "low_c": 23, "rain_mm": 39, "rain_days": 8, "sea_c": 26, "season": "high", "note": "Driest month; Holetown Festival" },
+      { "month": 3, "high_c": 30, "low_c": 23, "rain_mm": 37, "rain_days": 8, "sea_c": 27, "season": "high", "note": "Prime dry weather" },
+      { "month": 4, "high_c": 30, "low_c": 24, "rain_mm": 45, "rain_days": 7, "sea_c": 27, "season": "high", "note": "Oistins Fish Festival (Easter)" },
+      { "month": 5, "high_c": 31, "low_c": 25, "rain_mm": 57, "rain_days": 10, "sea_c": 28, "season": "shoulder", "note": "Lower hotel rates; sargassum can begin" },
+      { "month": 6, "high_c": 31, "low_c": 25, "rain_mm": 98, "rain_days": 15, "sea_c": 28, "season": "shoulder", "note": "Wet season begins; sargassum risk" },
+      { "month": 7, "high_c": 30, "low_c": 25, "rain_mm": 135, "rain_days": 18, "sea_c": 28, "season": "low", "note": "Crop Over festival; brief heavy showers" },
+      { "month": 8, "high_c": 31, "low_c": 25, "rain_mm": 154, "rain_days": 16, "sea_c": 28, "season": "avoid", "note": "Peak hurricane/sargassum window; Grand Kadooment" },
+      { "month": 9, "high_c": 30, "low_c": 25, "rain_mm": 159, "rain_days": 15, "sea_c": 29, "season": "avoid", "note": "Peak hurricane risk; warmest sea" },
+      { "month": 10, "high_c": 30, "low_c": 25, "rain_mm": 178, "rain_days": 15, "sea_c": 29, "season": "avoid", "note": "Wettest month; Food & Rum Festival late Oct" },
+      { "month": 11, "high_c": 29, "low_c": 24, "rain_mm": 177, "rain_days": 17, "sea_c": 28, "season": "shoulder", "note": "Drying out late Nov; Independence Day (30 Nov)" },
+      { "month": 12, "high_c": 29, "low_c": 24, "rain_mm": 96, "rain_days": 14, "sea_c": 28, "season": "high", "note": "Dry season returns; Christmas price surge" }
+    ]
+  },
+  "safety_logistics": {
+    "safety_notes": "FCDO does not advise against travel to any part of Barbados; exercise normal precautions against petty theft and isolated violent/gang crime, especially at night in unlit areas.",
+    "infrastructure": "Good roads (drive on the left like the UK), reliable tap water, frequent cheap buses/ZR vans, and solid mobile/hospital infrastructure."
+  },
+  "gaps": [
+    "Current 2027 Virgin Atlantic LHR–BGI return cash and Virgin Points fare benchmarks",
+    "Confirm BGI return partner lounge access for Virgin Atlantic Gold"
+  ]
+}
