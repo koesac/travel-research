@@ -10,26 +10,32 @@ let markerLayer = null;
 const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 const MONTH_LETTERS = ['J', 'F', 'M', 'A', 'M', 'J', 'J', 'A', 'S', 'O', 'N', 'D'];
 
-const FLAGS = {
-  'Portugal': '🇵🇹',
-  'Cabo Verde': '🇨🇻',
-  'India': '🇮🇳',
-  'Tanzania': '🇹🇿',
-  'Indonesia': '🇮🇩',
-  'Vietnam': '🇻🇳',
-  'Comoros': '🇰🇲',
-  'Malaysia': '🇲🇾',
-  'France': '🇫🇷',
-  'Philippines': '🇵🇭',
-  'Kenya': '🇰🇪',
-  'São Tomé and Príncipe': '🇸🇹',
-  'Jamaica': '🇯🇲',
-  'Sri Lanka': '🇱🇰',
-  'Madagascar': '🇲🇬',
-  'Mozambique': '🇲🇿',
-  'Equatorial Guinea': '🇬🇶',
-  'Seychelles': '🇸🇨'
+const COUNTRY_CODES = {
+  'Portugal': 'pt',
+  'Cabo Verde': 'cv',
+  'India': 'in',
+  'Tanzania': 'tz',
+  'Indonesia': 'id',
+  'Vietnam': 'vn',
+  'Comoros': 'km',
+  'Malaysia': 'my',
+  'France': 'fr',
+  'Philippines': 'ph',
+  'Kenya': 'ke',
+  'São Tomé and Príncipe': 'st',
+  'Jamaica': 'jm',
+  'Sri Lanka': 'lk',
+  'Madagascar': 'mg',
+  'Mozambique': 'mz',
+  'Equatorial Guinea': 'gq',
+  'Seychelles': 'sc'
 };
+
+function flagHtml(country) {
+  const code = COUNTRY_CODES[country];
+  if (!code) return '<span class="flag" aria-hidden="true">🌍</span>';
+  return `<img class="flag-img" src="https://flagcdn.com/${code}.svg" alt="${country} flag" width="22" height="16" loading="lazy" />`;
+}
 
 const COORDS_FALLBACK = {
   'azores-other': [38.722, -27.221],
@@ -326,7 +332,7 @@ function renderMap(rows) {
       iconAnchor: [14, 14]
     });
 
-    const flag = FLAGS[d.country] || '🌍';
+    const flag = flagHtml(d.country);
     const st = shortTime(d.flights_status.travel_time_from_london);
     const weatherLine = byMonth
       ? (md ? `${mName}: ${md.low_c}°–${md.high_c}°C · ${md.rain_mm}mm · <strong>${md.season}</strong>` : `${mName}: no climate data yet`)
@@ -334,7 +340,7 @@ function renderMap(rows) {
 
     const popupHtml = `
       <div class="map-popup">
-        <div class="map-popup-head">${flag} #${d.rank} ${d.name}</div>
+        <div class="map-popup-head">${flag} <span>#${d.rank} ${d.name}</span></div>
         <div class="map-popup-meta">
           ${STATUS_LABELS[d.status] || d.status} &middot; ${STOPS_LABELS[d.flights_status.flight_stops]}${st ? ' (' + st + ')' : ''}<br/>
           ${weatherLine}
@@ -377,7 +383,7 @@ function renderYearMatrix(rows) {
 
   const body = document.getElementById('yearBody');
   body.innerHTML = rows.map(d => {
-    const flag = FLAGS[d.country] || '🌍';
+    const flag = flagHtml(d.country);
     const arr = d.weather_seasons && d.weather_seasons.monthly_climate;
     const cells = MONTHS.map((_, i) => {
       const m = Array.isArray(arr) ? arr.find(x => x.month === i + 1) : null;
@@ -397,7 +403,7 @@ function renderYearMatrix(rows) {
       <tr class="${d.status === 'discounted' ? 'is-discounted' : ''}">
         <td data-id="${d.id}" style="cursor:pointer">
           <div class="dest-cell">
-            <span class="flag">${flag}</span>
+            ${flag}
             <div>
               <div class="dest-name">#${d.rank} ${d.name}</div>
               <div class="dest-region">${d.country}</div>
@@ -461,7 +467,7 @@ function render() {
   // Desktop table
   const tbody = document.getElementById('tableBody');
   tbody.innerHTML = rows.map(d => {
-    const flag = FLAGS[d.country] || '🌍';
+    const flag = flagHtml(d.country);
     const stopsTone = tagTone(d.flights_status.flight_stops, ['direct'], ['2_plus_stops'], ['1_stop']);
     const wineTone = tagTone(d.alcohol_wine.good_cheap_wine, ['yes'], ['no']);
     const skyTone = tagTone(d.flights_status.virgin_skyteam, ['direct_virgin'], [], ['skyteam_partner']);
@@ -473,7 +479,7 @@ function render() {
         <td><span class="rank-num">${d.rank}</span></td>
         <td>
           <div class="dest-cell">
-            <span class="flag">${flag}</span>
+            ${flag}
             <div>
               <div class="dest-name">${d.name}</div>
               <div class="dest-region">${d.country} &middot; ${d.region}</div>
@@ -499,7 +505,7 @@ function render() {
   // Mobile cards
   const mobile = document.getElementById('mobileView');
   mobile.innerHTML = rows.map(d => {
-    const flag = FLAGS[d.country] || '🌍';
+    const flag = flagHtml(d.country);
     const stopsTone = tagTone(d.flights_status.flight_stops, ['direct'], ['2_plus_stops'], ['1_stop']);
     const wineTone = tagTone(d.alcohol_wine.good_cheap_wine, ['yes'], ['no']);
     const skyTone = tagTone(d.flights_status.virgin_skyteam, ['direct_virgin'], [], ['skyteam_partner']);
@@ -525,7 +531,7 @@ function render() {
       <article class="dest-card ${d.status === 'discounted' ? 'is-discounted' : ''}" data-id="${d.id}">
         <div class="card-top">
           <div class="card-head">
-            <span class="flag">${flag}</span>
+            ${flag}
             <div>
               <div class="card-title">#${d.rank} ${d.name}</div>
               <div class="card-sub">${d.country} &middot; ${d.region}</div>
@@ -715,12 +721,12 @@ function showClimateMonthDetail(d, monthNum) {
 function openDrawer(id, focusMonth = null) {
   const d = DATA.destinations.find(x => x.id === id);
   if (!d) return;
-  const flag = FLAGS[d.country] || '🌍';
+  const flag = flagHtml(d.country);
 
   const statusEl = document.getElementById('drawerStatus');
   statusEl.className = `badge b-${d.status}`;
   statusEl.textContent = `#${d.rank} · ${STATUS_LABELS[d.status] || d.status}`;
-  document.getElementById('drawerTitle').textContent = `${flag} ${d.name}`;
+  document.getElementById('drawerTitle').innerHTML = `${flag} <span>${d.name}</span>`;
   document.getElementById('drawerSub').textContent = `${d.country} · ${d.region}`;
 
   const subs = d.sub_destinations.map(s => `

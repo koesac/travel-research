@@ -230,6 +230,15 @@ tbody tr.is-discounted { opacity: 0.55; }
 }
 .dest-cell { display: flex; align-items: center; gap: 10px; }
 .flag { font-size: 20px; line-height: 1; flex-shrink: 0; }
+.flag-img {
+  width: 22px;
+  height: 16px;
+  object-fit: cover;
+  border-radius: 3px;
+  box-shadow: 0 0 0 1px rgba(15, 23, 42, 0.12);
+  flex-shrink: 0;
+  vertical-align: middle;
+}
 .dest-name { font-weight: 650; color: var(--text); }
 .dest-region { font-size: 12px; color: var(--muted); }
 
@@ -473,7 +482,7 @@ tbody tr.is-discounted { opacity: 0.55; }
 .map-pin.is-discounted { opacity: 0.65; }
 
 .map-popup { min-width: 200px; font-family: inherit; }
-.map-popup-head { font-weight: 700; font-size: 14px; color: var(--text); margin-bottom: 3px; }
+.map-popup-head { display: flex; align-items: center; gap: 7px; font-weight: 700; font-size: 14px; color: var(--text); margin-bottom: 3px; }
 .map-popup-meta { font-size: 12px; color: var(--muted); margin-bottom: 8px; line-height: 1.4; }
 .map-popup-btn {
   display: inline-flex;
@@ -662,7 +671,14 @@ tbody tr.is-discounted { opacity: 0.55; }
   display: flex; justify-content: space-between; align-items: flex-start; gap: 14px;
   padding: 16px 18px; border-bottom: 1px solid var(--border); background: var(--surface);
 }
-.drawer-header h2 { margin: 6px 0 2px; font-size: 20px; line-height: 1.25; }
+.drawer-header h2 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 6px 0 2px;
+  font-size: 20px;
+  line-height: 1.25;
+}
 .drawer-sub { margin: 0; color: var(--muted); font-size: 13px; }
 .close-btn {
   background: var(--bg); border: 1px solid var(--border); color: var(--text);
