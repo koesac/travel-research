@@ -239,8 +239,8 @@ function updateFilterHighlights() {
 function ensureMap() {
   if (map || typeof L === 'undefined') return;
   map = L.map('map', { worldCopyJump: true, scrollWheelZoom: true }).setView([10, 25], 2);
-  L.tileLayer('https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png', {
-    attribution: '&copy; OpenStreetMap &copy; CARTO',
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
     maxZoom: 18
   }).addTo(map);
   markerLayer = L.layerGroup().addTo(map);
