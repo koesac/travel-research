@@ -273,6 +273,46 @@ tbody tr.is-discounted { opacity: 0.55; }
 }
 .ys-label { position: relative; z-index: 1; line-height: 1; }
 
+/* Year Matrix View */
+.year-wrap {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  box-shadow: var(--shadow);
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+#yearTable th, #yearTable td { padding: 8px 6px; text-align: center; }
+#yearTable th:first-child, #yearTable td:first-child {
+  position: sticky;
+  left: 0;
+  z-index: 2;
+  background: var(--surface);
+  text-align: left;
+  padding: 8px 12px;
+  min-width: 175px;
+  border-right: 1px solid var(--border);
+}
+#yearTable th:first-child { background: var(--surface-2); z-index: 3; }
+.ym-th { cursor: pointer; min-width: 56px; transition: background 0.12s, color 0.12s; }
+.ym-th:hover { background: var(--accent-soft); color: var(--accent); }
+.ym-th.is-active { background: var(--accent-soft); color: var(--accent); font-weight: 700; }
+.ym-cell {
+  border-radius: 8px;
+  padding: 5px 4px;
+  cursor: pointer;
+  transition: transform 0.1s;
+  line-height: 1.2;
+}
+.ym-cell:hover { transform: scale(1.04); }
+.ym-high { background: var(--green-soft); color: var(--green); }
+.ym-shoulder { background: var(--accent-soft); color: var(--accent); }
+.ym-low { background: var(--amber-soft); color: var(--amber); }
+.ym-avoid { background: var(--red-soft); color: var(--red); }
+.ym-temp { font-size: 12px; font-weight: 700; font-variant-numeric: tabular-nums; }
+.ym-rain { font-size: 10px; opacity: 0.85; font-variant-numeric: tabular-nums; }
+.ym-empty { color: var(--muted); font-size: 11px; }
+
 /* Inline SVG Combo Climate Chart */
 .climate-chart-card {
   background: var(--surface-2);

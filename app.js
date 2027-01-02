@@ -3,7 +3,7 @@ let sortKey = 'rank';
 let sortAsc = true;
 let hideDiscounted = false;
 let selectedMonth = 'all'; // 'all' or '1'..'12'
-let currentView = 'list'; // 'list' | 'map'
+let currentView = 'list'; // 'list' | 'map' | 'year'
 let map = null;
 let markerLayer = null;
 
@@ -338,21 +338,93 @@ function renderMap(rows) {
   }
 }
 
+function renderYearMatrix(rows) {
+  const head = document.getElementById('yearHead');
+  head.innerHTML = `<th>Destination</th>` + MONTHS.map((m, i) => {
+    const num = String(i + 1);
+    const active = selectedMonth === num && sortKey === 'month';
+    return `<th class="ym-th ${active ? 'is-active' : ''}" data-ym="${num}" title="Sort by best weather in ${m}">${m}</th>`;
+  }).join('');
+
+  head.querySelectorAll('.ym-th').forEach(th => {
+    th.addEventListener('click', () => {
+      selectedMonth = th.dataset.ym;
+      sortKey = 'month';
+      sortAsc = true;
+      document.getElementById('monthFilter').value = selectedMonth;
+      document.getElementById('sortSelect').value = 'month:asc';
+      render();
+    });
+  });
+
+  const body = document.getElementById('yearBody');
+  body.innerHTML = rows.map(d => {
+    const flag = FLAGS[d.country] || '🌍';
+    const arr = d.weather_seasons && d.weather_seasons.monthly_climate;
+    const cells = MONTHS.map((_, i) => {
+      const m = Array.isArray(arr) ? arr.find(x => x.month === i + 1) : null;
+      if (!m) return `<td><span class="ym-empty">—</span></td>`;
+      const tip = `${d.name} (${MONTHS[i]}): ${m.low_c}°–${m.high_c}°C · ${m.rain_mm}mm rain · ${m.season}`;
+      return `
+        <td>
+          <div class="ym-cell ym-${m.season}" data-id="${d.id}" data-month="${i + 1}" title="${tip}">
+            <div class="ym-temp">${m.high_c}°</div>
+            <div class="ym-rain">${m.rain_mm}mm</div>
+          </div>
+        </td>
+      `;
+    }).join('');
+
+    return `
+      <tr class="${d.status === 'discounted' ? 'is-discounted' : ''}">
+        <td data-id="${d.id}" style="cursor:pointer">
+          <div class="dest-cell">
+            <span class="flag">${flag}</span>
+            <div>
+              <div class="dest-name">#${d.rank} ${d.name}</div>
+              <div class="dest-region">${d.country}</div>
+            </div>
+          </div>
+        </td>
+        ${cells}
+      </tr>
+    `;
+  }).join('');
+
+  body.querySelectorAll('td[data-id]').forEach(td => {
+    td.addEventListener('click', () => openDrawer(td.dataset.id));
+  });
+  body.querySelectorAll('.ym-cell').forEach(cell => {
+    cell.addEventListener('click', () => {
+      openDrawer(cell.dataset.id, Number(cell.dataset.month));
+    });
+  });
+}
+
 function setView(mode) {
   currentView = mode;
+  const isList = mode === 'list';
   const isMap = mode === 'map';
-  document.getElementById('viewListBtn').classList.toggle('is-active', !isMap);
-  document.getElementById('viewListBtn').setAttribute('aria-pressed', String(!isMap));
+  const isYear = mode === 'year';
+
+  document.getElementById('viewListBtn').classList.toggle('is-active', isList);
+  document.getElementById('viewListBtn').setAttribute('aria-pressed', String(isList));
   document.getElementById('viewMapBtn').classList.toggle('is-active', isMap);
   document.getElementById('viewMapBtn').setAttribute('aria-pressed', String(isMap));
+  document.getElementById('viewYearBtn').classList.toggle('is-active', isYear);
+  document.getElementById('viewYearBtn').setAttribute('aria-pressed', String(isYear));
 
-  document.getElementById('desktopView').hidden = isMap;
-  document.getElementById('mobileView').hidden = isMap;
+  document.getElementById('desktopView').hidden = !isList;
+  document.getElementById('mobileView').hidden = !isList;
   document.getElementById('mapView').hidden = !isMap;
+  document.getElementById('yearView').hidden = !isYear;
 
+  const rows = getFiltered();
   if (isMap) {
-    renderMap(getFiltered());
+    renderMap(rows);
     setTimeout(() => { if (map) map.invalidateSize(); }, 50);
+  } else if (isYear) {
+    renderYearMatrix(rows);
   }
 }
 
@@ -364,6 +436,8 @@ function render() {
 
   if (currentView === 'map') {
     renderMap(rows);
+  } else if (currentView === 'year') {
+    renderYearMatrix(rows);
   }
 
   // Desktop table
@@ -553,7 +627,7 @@ function buildComboChartSvg(arr, activeM) {
   `;
 }
 
-function buildClimateWidget(d) {
+function buildClimateWidget(d, focusMonth = null) {
   const arr = d.weather_seasons && d.weather_seasons.monthly_climate;
   if (!Array.isArray(arr) || arr.length === 0) {
     return `<div class="climate-empty">Monthly climate chart ready — add <code>monthly_climate</code> (12 months of high/low °C, rain mm &amp; season) in <code>data/destinations.json</code> to display the visual breakdown.</div>`;
@@ -561,7 +635,7 @@ function buildClimateWidget(d) {
 
   const minAll = Math.min(...arr.map(x => x.low_c));
   const maxAll = Math.max(...arr.map(x => x.high_c));
-  const activeM = selectedMonth === 'all' ? null : Number(selectedMonth);
+  const activeM = focusMonth != null ? focusMonth : (selectedMonth === 'all' ? null : Number(selectedMonth));
   const md = activeM ? arr.find(x => x.month === activeM) : null;
 
   const summaryBadge = md
@@ -620,7 +694,7 @@ function showClimateMonthDetail(d, monthNum) {
   box.hidden = false;
 }
 
-function openDrawer(id) {
+function openDrawer(id, focusMonth = null) {
   const d = DATA.destinations.find(x => x.id === id);
   if (!d) return;
   const flag = FLAGS[d.country] || '🌍';
@@ -650,7 +724,7 @@ function openDrawer(id) {
 
     <div class="detail-section">
       <h3>${ICONS.calendar} Weather, Seasons &amp; Cultural Calendar</h3>
-      ${buildClimateWidget(d)}
+      ${buildClimateWidget(d, focusMonth)}
       <dl class="kv">
         <dt>Best months</dt><dd>${d.weather_seasons.best_months}</dd>
         <dt>Avoid months</dt><dd>${d.weather_seasons.avoid_months}</dd>
@@ -742,8 +816,9 @@ function openDrawer(id) {
   document.querySelectorAll('#climateList .climate-row, .chart-hit').forEach(el => {
     el.addEventListener('click', () => showClimateMonthDetail(d, Number(el.dataset.cmonth)));
   });
-  if (selectedMonth !== 'all') {
-    showClimateMonthDetail(d, Number(selectedMonth));
+  const initM = focusMonth != null ? focusMonth : (selectedMonth !== 'all' ? Number(selectedMonth) : null);
+  if (initM != null) {
+    showClimateMonthDetail(d, initM);
   }
 
   document.getElementById('drawerBackdrop').hidden = false;
@@ -783,6 +858,7 @@ function bindEvents() {
 
   document.getElementById('viewListBtn').addEventListener('click', () => setView('list'));
   document.getElementById('viewMapBtn').addEventListener('click', () => setView('map'));
+  document.getElementById('viewYearBtn').addEventListener('click', () => setView('year'));
 
   document.getElementById('resetFilters').addEventListener('click', () => {
     document.getElementById('searchInput').value = '';

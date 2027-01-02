@@ -22,6 +22,7 @@
         <div class="view-toggle" role="group" aria-label="View mode">
           <button class="view-btn is-active" id="viewListBtn" type="button" aria-pressed="true">List</button>
           <button class="view-btn" id="viewMapBtn" type="button" aria-pressed="false">Map</button>
+          <button class="view-btn" id="viewYearBtn" type="button" aria-pressed="false">Year</button>
         </div>
       </div>
     </div>
@@ -121,6 +122,13 @@
     <section class="map-wrap" id="mapView" hidden aria-label="Interactive destination map">
       <div id="map"></div>
       <div class="map-legend" id="mapLegend"></div>
+    </section>
+
+    <section class="year-wrap" id="yearView" hidden aria-label="Annual weather comparison matrix">
+      <table id="yearTable">
+        <thead><tr id="yearHead"></tr></thead>
+        <tbody id="yearBody"></tbody>
+      </table>
     </section>
 
     <p class="empty-state" id="emptyState" hidden>No destinations match your filters.</p>
