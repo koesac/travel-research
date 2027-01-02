@@ -3,6 +3,9 @@ let sortKey = 'rank';
 let sortAsc = true;
 let hideDiscounted = false;
 let selectedMonth = 'all'; // 'all' or '1'..'12'
+let currentView = 'list'; // 'list' | 'map'
+let map = null;
+let markerLayer = null;
 
 const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 
@@ -25,6 +28,47 @@ const FLAGS = {
   'Mozambique': '🇲🇿',
   'Equatorial Guinea': '🇬🇶',
   'Seychelles': '🇸🇨'
+};
+
+const COORDS_FALLBACK = {
+  'azores-other': [38.722, -27.221],
+  'madeira': [32.6669, -16.9241],
+  'cabo-verde': [16.8901, -24.9804],
+  'andamans': [11.9761, 92.9876],
+  'pemba': [-5.0319, 39.7756],
+  'indonesia-beyond-bali': [-8.4964, 119.8877],
+  'vietnam': [15.8801, 108.338],
+  'comoros': [-11.7172, 43.2473],
+  'malaysia': [6.35, 99.8],
+  'reunion': [-21.1151, 55.5364],
+  'mafia-island': [-7.9167, 39.6667],
+  'philippines': [9.1732, 124.7299],
+  'lamu': [-2.2717, 40.902],
+  'sao-tome': [0.3365, 6.7273],
+  'jamaica-south-coast': [17.8875, -77.7689],
+  'sri-lanka': [8.5874, 81.2152],
+  'madagascar': [-13.3333, 48.2667],
+  'bazaruto': [-21.65, 35.48],
+  'mayotte': [-12.8275, 45.1662],
+  'bioko': [3.7504, 8.7371],
+  'aldabra': [-9.4167, 46.3667]
+};
+
+const STATUS_COLORS = {
+  top_pick: '#059669',
+  strong: '#0284c7',
+  good: '#6d28d9',
+  maybe: '#d97706',
+  adventurous: '#d97706',
+  needs_research: '#d97706',
+  discounted: '#dc2626'
+};
+
+const SEASON_COLORS = {
+  high: '#059669',
+  shoulder: '#0284c7',
+  low: '#d97706',
+  avoid: '#dc2626'
 };
 
 const ICONS = {
@@ -192,11 +236,120 @@ function updateFilterHighlights() {
     selectedMonth === 'all' ? 'Weather / Best' : `${MONTHS[Number(selectedMonth) - 1]} Weather`;
 }
 
+function ensureMap() {
+  if (map || typeof L === 'undefined') return;
+  map = L.map('map', { worldCopyJump: true, scrollWheelZoom: true }).setView([10, 25], 2);
+  L.tileLayer('https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png', {
+    attribution: '&copy; OpenStreetMap &copy; CARTO',
+    maxZoom: 18
+  }).addTo(map);
+  markerLayer = L.layerGroup().addTo(map);
+}
+
+function renderMap(rows) {
+  ensureMap();
+  if (!map || !markerLayer) return;
+  markerLayer.clearLayers();
+
+  const byMonth = selectedMonth !== 'all';
+  const mName = byMonth ? MONTHS[Number(selectedMonth) - 1] : '';
+
+  const legend = document.getElementById('mapLegend');
+  if (byMonth) {
+    legend.innerHTML = `
+      <span>Pins coloured by <strong>${mName} season</strong>:</span>
+      <span class="legend-item"><span class="legend-dot" style="background:#059669"></span>High</span>
+      <span class="legend-item"><span class="legend-dot" style="background:#0284c7"></span>Shoulder</span>
+      <span class="legend-item"><span class="legend-dot" style="background:#d97706"></span>Low</span>
+      <span class="legend-item"><span class="legend-dot" style="background:#dc2626"></span>Avoid</span>
+      <span class="legend-item"><span class="legend-dot" style="background:#94a3b8"></span>No data</span>
+    `;
+  } else {
+    legend.innerHTML = `
+      <span>Pins coloured by <strong>status</strong>:</span>
+      <span class="legend-item"><span class="legend-dot" style="background:#059669"></span>Top Pick</span>
+      <span class="legend-item"><span class="legend-dot" style="background:#0284c7"></span>Strong</span>
+      <span class="legend-item"><span class="legend-dot" style="background:#6d28d9"></span>Good</span>
+      <span class="legend-item"><span class="legend-dot" style="background:#d97706"></span>Maybe / Research</span>
+      <span class="legend-item"><span class="legend-dot" style="background:#dc2626"></span>Discounted</span>
+    `;
+  }
+
+  const latLngs = [];
+  rows.forEach(d => {
+    const coords = d.coords || COORDS_FALLBACK[d.id];
+    if (!coords) return;
+    latLngs.push(coords);
+
+    const md = byMonth ? getMonthData(d, selectedMonth) : null;
+    const color = byMonth
+      ? (md ? (SEASON_COLORS[md.season] || '#94a3b8') : '#94a3b8')
+      : (STATUS_COLORS[d.status] || '#64748b');
+
+    const icon = L.divIcon({
+      className: '',
+      html: `<div class="map-pin ${d.status === 'discounted' ? 'is-discounted' : ''}" style="background:${color}">${d.rank}</div>`,
+      iconSize: [28, 28],
+      iconAnchor: [14, 14]
+    });
+
+    const flag = FLAGS[d.country] || '🌍';
+    const st = shortTime(d.flights_status.travel_time_from_london);
+    const weatherLine = byMonth
+      ? (md ? `${mName}: ${md.low_c}°–${md.high_c}°C · ${md.rain_mm}mm · <strong>${md.season}</strong>` : `${mName}: no climate data yet`)
+      : `Best: ${d.weather_seasons.best_months}`;
+
+    const popupHtml = `
+      <div class="map-popup">
+        <div class="map-popup-head">${flag} #${d.rank} ${d.name}</div>
+        <div class="map-popup-meta">
+          ${STATUS_LABELS[d.status] || d.status} &middot; ${STOPS_LABELS[d.flights_status.flight_stops]}${st ? ' (' + st + ')' : ''}<br/>
+          ${weatherLine}
+        </div>
+        <button class="map-popup-btn" data-open-id="${d.id}">View details &rarr;</button>
+      </div>
+    `;
+
+    const marker = L.marker(coords, { icon }).bindPopup(popupHtml);
+    marker.on('popupopen', e => {
+      const btn = e.popup.getElement().querySelector('[data-open-id]');
+      if (btn) btn.addEventListener('click', () => openDrawer(btn.dataset.openId));
+    });
+    marker.addTo(markerLayer);
+  });
+
+  if (latLngs.length > 0) {
+    map.fitBounds(latLngs, { padding: [36, 36], maxZoom: 6 });
+  }
+}
+
+function setView(mode) {
+  currentView = mode;
+  const isMap = mode === 'map';
+  document.getElementById('viewListBtn').classList.toggle('is-active', !isMap);
+  document.getElementById('viewListBtn').setAttribute('aria-pressed', String(!isMap));
+  document.getElementById('viewMapBtn').classList.toggle('is-active', isMap);
+  document.getElementById('viewMapBtn').setAttribute('aria-pressed', String(isMap));
+
+  document.getElementById('desktopView').hidden = isMap;
+  document.getElementById('mobileView').hidden = isMap;
+  document.getElementById('mapView').hidden = !isMap;
+
+  if (isMap) {
+    renderMap(getFiltered());
+    setTimeout(() => { if (map) map.invalidateSize(); }, 50);
+  }
+}
+
 function render() {
   updateFilterHighlights();
   const rows = getFiltered();
   document.getElementById('resultCount').textContent = `${rows.length}/${DATA.destinations.length}`;
   document.getElementById('emptyState').hidden = rows.length > 0;
+
+  if (currentView === 'map') {
+    renderMap(rows);
+  }
 
   // Desktop table
   const tbody = document.getElementById('tableBody');
@@ -521,6 +674,9 @@ function bindEvents() {
     e.currentTarget.setAttribute('aria-pressed', String(hideDiscounted));
     render();
   });
+
+  document.getElementById('viewListBtn').addEventListener('click', () => setView('list'));
+  document.getElementById('viewMapBtn').addEventListener('click', () => setView('map'));
 
   document.getElementById('resetFilters').addEventListener('click', () => {
     document.getElementById('searchInput').value = '';

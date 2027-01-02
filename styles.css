@@ -56,6 +56,32 @@ body {
 }
 
 .topbar-title { display: flex; align-items: center; gap: 8px; }
+.topbar-actions { display: flex; align-items: center; gap: 8px; }
+
+.view-toggle {
+  display: inline-flex;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  padding: 2px;
+}
+.view-btn {
+  border: none;
+  background: transparent;
+  color: var(--muted);
+  font-size: 12.5px;
+  font-weight: 600;
+  padding: 5px 12px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s;
+}
+.view-btn.is-active {
+  background: var(--surface);
+  color: var(--text);
+  box-shadow: var(--shadow);
+}
+
 .brand-icon {
   display: inline-flex;
   align-items: center;
@@ -295,6 +321,67 @@ tbody tr.is-discounted { opacity: 0.55; }
 .card-foot-item { display: inline-flex; align-items: center; gap: 5px; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .card-foot-item svg { width: 14px; height: 14px; flex-shrink: 0; color: var(--muted); }
 
+/* Interactive Map View */
+.map-wrap {
+  position: relative;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  box-shadow: var(--shadow);
+  overflow: hidden;
+}
+#map {
+  width: 100%;
+  height: calc(100vh - 195px);
+  min-height: 460px;
+  z-index: 1;
+}
+.map-legend {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 14px;
+  background: var(--surface);
+  border-top: 1px solid var(--border);
+  font-size: 12px;
+  color: var(--muted);
+}
+.legend-item { display: inline-flex; align-items: center; gap: 6px; font-weight: 600; color: var(--text); }
+.legend-dot { width: 10px; height: 10px; border-radius: 999px; flex-shrink: 0; }
+
+.map-pin {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 999px;
+  color: #fff;
+  font-size: 11.5px;
+  font-weight: 700;
+  border: 2.5px solid #fff;
+  box-shadow: 0 2px 6px rgba(15, 23, 42, 0.35);
+}
+.map-pin.is-discounted { opacity: 0.65; }
+
+.map-popup { min-width: 200px; font-family: inherit; }
+.map-popup-head { font-weight: 700; font-size: 14px; color: var(--text); margin-bottom: 3px; }
+.map-popup-meta { font-size: 12px; color: var(--muted); margin-bottom: 8px; line-height: 1.4; }
+.map-popup-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  background: var(--accent);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 6px 10px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
 /* Apple Weather-style inline & drawer climate bar */
 .mini-weather {
   display: flex;
@@ -510,4 +597,5 @@ tbody tr.is-discounted { opacity: 0.55; }
   .kv { grid-template-columns: 1fr; gap: 2px; }
   .kv dt { margin-top: 6px; font-size: 12px; }
   .climate-row { grid-template-columns: 30px 28px 1fr 28px 48px 56px; gap: 5px; font-size: 11.5px; }
+  #map { height: calc(100vh - 215px); min-height: 380px; }
 }
